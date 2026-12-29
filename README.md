@@ -10,7 +10,7 @@ Ik knipte alle documenten in korte stukken tekst: passages. De percentages hiero
 - **De training van GPT-NL helpt het meest bij Engelse vragen over Nederlandse documenten.** Bij bedrijfsdocumenten gaat de score van 67% naar 78%. Bij Nederlandse vragen is de winst kleiner: van 84% naar 88%.
 - **Zet hybrid search niet zomaar aan.** Hybrid search combineert een embedding model met zoeken op trefwoorden. Dat is een gangbaar advies, maar bij spreektaal over Kamerstukken daalt de score daardoor van 85% naar 69%. (Testopzet: embeddings en BM25, samengevoegd met reciprocal rank fusion.)
 - **Laat een LLM de vraag herschrijven en zoek met beide versies.** Bij spreektaal stijgt de score dan van 84% naar 88% bij Kamerstukken, en van 79% naar 82% bij bedrijfsdocumenten.
-- **Kies RobBERT-2026 voor lange passages uit overheidsstukken.** Bij vier keer zo lange passages haalt het 91%, tegen 84% voor e5-small. Je moet dan wel de limiet van 512 tokens verhogen naar 2.048.
+- **Kies GPT-NL RobBERT-2026 voor lange passages uit overheidsstukken.** Bij vier keer zo lange passages haalt het 91%, tegen 84% voor GPT-NL e5-small. Je moet dan wel de limiet van 512 tokens verhogen naar 2.048.
 
 ## Wat ik wilde weten
 
@@ -28,29 +28,47 @@ Voor een zoeksysteem is dat wel belangrijk. Klanten stellen hun vraag vaak in sp
 ## De opzet
 
 - **Documenten.** Ik gebruikte 365 Kamerstukken van 11 tot en met 23 december 2026, en 127 bedrijfsdocumenten: 28 polisvoorwaarden, 27 handleidingen, 28 contractvoorwaarden, 28 documenten voor personeel en leveranciers en 16 cao's. GPT-NL zette de modellen op 9 december op Hugging Face. De Kamerstukken zijn van daarna, dus de modellen zijn er niet op getraind. Bij de bedrijfsdocumenten kan dat wel. In deel 7 staat hoeveel overlap ik vond.
-- **Passages.** Ik knipte de documenten in stukken van hooguit 260 woorden. Dat gaf 3.347 passages uit de Kamerstukken en 6.134 uit de bedrijfsdocumenten. Vrijwel elke passage past in 512 tokens, het maximum van e5-small. Een token is een woord of een deel van een woord.
+- **Passages.** Ik knipte de documenten in stukken van hooguit 260 woorden. Dat gaf 3.347 passages uit de Kamerstukken en 6.134 uit de bedrijfsdocumenten. Vrijwel elke passage past in 512 tokens, het maximum van GPT-NL e5-small. Een token is een woord of een deel van een woord.
 - **Vragen.** Een LLM schreef 935 vragen: 300 over Kamerstukken en 635 over bedrijfsdocumenten. Vooraf lag vast in welke passage het antwoord staat. Een derde van de vragen is formeel, een derde gebruikt vakjargon en een derde is spreektaal. Elke vraag is er ook in het Engels. Daarnaast gebruikte ik 471 echte Kamervragen, met het antwoord van de minister als juiste passage.
 - **Dubbele antwoorden.** Soms staat het antwoord ook in een andere passage. Een LLM controleerde daarom de passages die de modellen hoog in de lijst zetten. Zo tellen 86 extra passages ook als goed.
-- **Modellen.** Ik testte de twee modellen van GPT-NL, negen andere open modellen en BM25. BM25 is een veelgebruikte methode die op trefwoorden zoekt. Sommige modellen zijn getraind met een vast woord of een vaste zin vóór de tekst, zodat ze een vraag van een passage kunnen onderscheiden. Bij e5-small is dat `query: ` voor een vraag en `passage: ` voor een passage, bij RobBERT-2026 `zoekvraag: ` en `document: `. Ik gebruikte bij elk model precies wat de makers opgeven. Drie modellen en BM25 hebben dit niet nodig.
-- **Versies.** GPT-NL publiceerde drie versies van e5-small en zes van RobBERT-2026. Ze verschillen alleen in het startgetal van de training, de seed. Ik testte alle negen versies en noem het gemiddelde per model. Op de Nederlandse vragen verschillen de versies van één model hooguit 1,3 procentpunt.
+- **Modellen.** Ik testte de twee modellen van GPT-NL, negen andere open modellen en BM25. BM25 is een veelgebruikte methode die op trefwoorden zoekt. Sommige modellen zijn getraind met een vast woord of een vaste zin vóór de tekst, zodat ze een vraag van een passage kunnen onderscheiden. Bij GPT-NL e5-small is dat `query: ` voor een vraag en `passage: ` voor een passage, bij GPT-NL RobBERT-2026 `zoekvraag: ` en `document: `. Ik gebruikte bij elk model precies wat de makers opgeven. Drie modellen en BM25 hebben dit niet nodig.
+- **Versies.** Van GPT-NL e5-small staan drie versies online en van GPT-NL RobBERT-2026 zes. Ze verschillen alleen in het startgetal van de training, de seed. Ik testte alle negen versies en noem het gemiddelde per model. Op de Nederlandse vragen verschillen de versies van één model hooguit 1,3 procentpunt.
 - **Score.** De score is het percentage vragen waarbij een juiste passage in de top 5 staat. Dat heet hit@5. In de tekst zijn de scores afgerond. De precieze getallen staan in [de map results](#zelf-narekenen).
-- **Foutmarge.** Een klein verschil tussen twee modellen kan toeval zijn. Daarom berekende ik bij elk verschil een foutmarge van 95%, met een paired bootstrap over de vragen. Ik noem een verschil alleen aantoonbaar als het groter is dan de foutmarge. Ik corrigeerde niet voor het aantal vergelijkingen. Een enkel aantoonbaar verschil kan dus alsnog toeval zijn.
+- **Toeval.** Met andere vragen waren de scores iets anders geweest. Een klein verschil tussen twee modellen kan dus toeval zijn. Daarom berekende ik bij elk verschil een foutmarge van 95%, met een paired bootstrap over de vragen. Is het verschil kleiner dan de foutmarge, dan schrijf ik dat het toeval kan zijn. Ik vergeleek veel modellen en corrigeerde daar niet voor. Een enkel groter verschil kan dus ook nog toeval zijn.
+
+**De geteste modellen**
+
+Alleen de eerste twee zijn van GPT-NL. De rest gebruik ik om mee te vergelijken.
+
+| Model | Gemaakt door | Parameters |
+|---|---|---|
+| **[GPT-NL e5-small](https://huggingface.co/GPT-NL/GPT-NL-fine-tuned-multilingual-e5-small-beta-release)** | **GPT-NL** | 118 miljoen |
+| **[GPT-NL RobBERT-2026](https://huggingface.co/GPT-NL/GPT-NL-fine-tuned-RobBERT-2026-beta-release)** | **GPT-NL** | 237 miljoen |
+| [multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small), het basismodel van GPT-NL e5-small | Microsoft | 118 miljoen |
+| [E5-NL small](https://huggingface.co/clips/e5-small-trm-nl) | Universiteit Antwerpen | 41 miljoen |
+| [RobBERT-2026 Retrieval](https://huggingface.co/pdelobelle/robbert-2026-retrieval) | De makers van RobBERT | 237 miljoen |
+| [MiniLM-L12](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2) | Sentence Transformers | 118 miljoen |
+| [gte-multilingual-base](https://huggingface.co/Alibaba-NLP/gte-multilingual-base) | Alibaba | 305 miljoen |
+| [multilingual-e5-large](https://huggingface.co/intfloat/multilingual-e5-large) | Microsoft | 560 miljoen |
+| [bge-m3](https://huggingface.co/BAAI/bge-m3) | BAAI | 568 miljoen |
+| [arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0) | Snowflake | 568 miljoen |
+| [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) | Alibaba | 596 miljoen |
 
 ## 1. Het kleine model scoort bijna gelijk aan een veel groter model
 
 ![Figuur 1. Score per model op Kamerstukken en op bedrijfsdocumenten.](figures/scores.png)
 
-GPT-NL e5-small haalt 94% op Kamerstukken en 88% op bedrijfsdocumenten. Het bekende model bge-m3 is bijna vijf keer zo groot en haalt 95% en 87%. Die verschillen zijn kleiner dan de foutmarge. Dat bewijst niet dat de modellen even goed zijn. Een verschil van een paar procentpunt kan deze test missen.
+GPT-NL e5-small haalt 94% op Kamerstukken en 88% op bedrijfsdocumenten. Het bekende model bge-m3 is bijna vijf keer zo groot en haalt 95% en 87%. Die verschillen zijn zo klein dat ze toeval kunnen zijn. Dat bewijst niet dat de modellen even goed zijn. Met meer vragen kan alsnog blijken dat één van de twee iets beter is.
 
-Het beste model in de test is arctic-embed, met 96% en 91%. Ook dat verschil met e5-small is niet aantoonbaar. Bij drie soorten vragen vond ik wel een aantoonbaar verschil:
+Het beste model in de test is arctic-embed, met 96% en 91%. Ook dat verschil met GPT-NL e5-small kan toeval zijn. Bij drie soorten vragen is het verschil groter dan de foutmarge:
 
-- **Echte Kamervragen:** arctic-embed haalt 88% en e5-small 85%.
-- **Spreektaal over bedrijfsdocumenten:** arctic-embed haalt 88%, bge-m3 85% en e5-small 79%.
-- **Vakjargon over bedrijfsdocumenten:** hier is e5-small juist beter dan bge-m3, met 96% tegen 89%.
+- **Echte Kamervragen:** arctic-embed haalt 88% en GPT-NL e5-small 85%.
+- **Spreektaal over bedrijfsdocumenten:** arctic-embed haalt 88%, bge-m3 85% en GPT-NL e5-small 79%.
+- **Vakjargon over bedrijfsdocumenten:** hier is GPT-NL e5-small juist beter dan bge-m3, met 96% tegen 89%.
 
-GPT-NL RobBERT-2026 haalt 93% op Kamerstukken, bijna evenveel als e5-small. Op bedrijfsdocumenten haalt het maar 78%. Zoeken op trefwoorden met BM25 haalt daar 76%, en dat verschil is niet aantoonbaar.
+GPT-NL RobBERT-2026 haalt 93% op Kamerstukken, bijna evenveel als GPT-NL e5-small. Op bedrijfsdocumenten haalt het maar 78%. Zoeken op trefwoorden met BM25 haalt daar 76%. Dat verschil is zo klein dat het toeval kan zijn.
 
-De makers vergelijken e5-small op de modelkaart met E5-NL, een Nederlandse versie van hetzelfde basismodel. Ik testte E5-NL small. Op bedrijfsdocumenten is GPT-NL beter: 88% tegen 82%. Op Kamerstukken is het 94% tegen 92%, en dat verschil is niet aantoonbaar. E5-NL small heeft wel maar een derde van de parameters.
+Nog een vergelijking: er bestaat ook een ander Nederlands model met dezelfde basis, E5-NL small. De naam lijkt erop, maar dit model is niet van GPT-NL. De Universiteit Antwerpen maakte het. Op bedrijfsdocumenten is GPT-NL e5-small beter: 88% tegen 82% voor E5-NL small. Op Kamerstukken is het 94% tegen 92%, en dat kan toeval zijn. E5-NL small is wel drie keer zo klein.
 
 ## 2. Bijtrainen helpt het meest bij Engelse vragen
 
@@ -62,17 +80,17 @@ Hier vergelijk ik GPT-NL e5-small met zijn basismodel, multilingual-e5-small. Zo
 - **Nederlandse vragen over Kamerstukken.** De winst zit hier bij spreektaal: van 77% naar 85%. Bij formele vragen vond het basismodel al elke juiste passage. Die score kon dus niet stijgen.
 - **Nederlandse vragen over bedrijfsdocumenten.** De score stijgt van 84% naar 88%. De winst verschilt per soort document.
 
-| Soort bedrijfsdocument | Basismodel | GPT-NL e5-small | Aantoonbaar verschil |
+| Soort bedrijfsdocument | Basismodel | GPT-NL e5-small | Kan het toeval zijn? |
 |---|---|---|---|
-| Cao's | 84% | 94% | Ja |
-| Contractvoorwaarden | 79% | 89% | Ja |
-| Personeel en leveranciers | 86% | 89% | Nee |
-| Polisvoorwaarden | 85% | 85% | Nee |
-| Handleidingen | 85% | 85% | Nee |
+| Cao's | 84% | 94% | Nee |
+| Contractvoorwaarden | 79% | 89% | Nee |
+| Personeel en leveranciers | 86% | 89% | Ja |
+| Polisvoorwaarden | 85% | 85% | Ja |
+| Handleidingen | 85% | 85% | Ja |
 
 Waarom juist cao's en contractvoorwaarden? Het zijn juridische teksten met artikelen, net als de wetten en besluiten in de trainingsdata. Dat kan de verklaring zijn. Maar polisvoorwaarden zijn ook juridische teksten, en daar is bijna geen winst. Van sommige cao's staat de tekst zelf in de bronnen van GPT-NL. Dat verklaart de winst niet: bij de acht cao's waarvan ik dat niet vond, is de winst niet kleiner.
 
-Van RobBERT-2026 testte ik het basismodel niet. Wel testte ik RobBERT-2026 Retrieval, een versie die de makers van RobBERT zelf voor zoeken trainden. De versie van GPT-NL is beter. Bij Engelse vragen over Kamerstukken haalt die 79% tegen 70%, en over bedrijfsdocumenten 51% tegen 37%. Toch raad ik RobBERT-2026 niet aan voor Engelse vragen, want e5-small haalt daar 93% en 78%.
+Van GPT-NL RobBERT-2026 testte ik het basismodel niet. Wel testte ik RobBERT-2026 Retrieval, een versie die de makers van RobBERT zelf voor zoeken trainden. De versie van GPT-NL is beter. Bij Engelse vragen over Kamerstukken haalt die 79% tegen 70%, en over bedrijfsdocumenten 51% tegen 37%. Toch raad ik GPT-NL RobBERT-2026 niet aan voor Engelse vragen, want GPT-NL e5-small haalt daar 93% en 78%.
 
 ## 3. De manier van vragen maakt meer uit dan de keuze tussen goede modellen
 
@@ -86,7 +104,7 @@ Vragen in spreektaal scoren lager. Dat kan toeval zijn, als ze net bij de moeili
 
 De passages en de antwoorden zijn steeds gelijk, alleen de formulering verandert. De modellen zoeken hier zonder hulp van BM25.
 
-GPT-NL e5-small vindt de juiste passage bij 84% van de vragen in spreektaal. Met één vakterm is dat 97% en bij formele vragen 99%. Het beste grote model, arctic-embed, haalt bij spreektaal 91%. Een betere formulering levert e5-small dus meer op dan de overstap naar een groter model.
+GPT-NL e5-small vindt de juiste passage bij 84% van de vragen in spreektaal. Met één vakterm is dat 97% en bij formele vragen 99%. Het beste grote model, arctic-embed, haalt bij spreektaal 91%. Een betere formulering levert GPT-NL e5-small dus meer op dan de overstap naar een groter model.
 
 De oorzaak is dat de vraag andere woorden gebruikt dan de tekst. In het vak heet dat vocabulary mismatch. Let hierop als je zelf een zoeksysteem test. Bij formele vragen haalt zelfs BM25 99%. Test je alleen met zulke vragen, dan zie je bijna geen verschil tussen de systemen.
 
@@ -104,9 +122,9 @@ Bij GPT-NL e5-small hangt het effect af van het soort vraag:
 
 Bij spreektaal en bij Engelse vragen staan de woorden uit de vraag vaak niet in de juiste passage. BM25 zet dan andere passages bovenaan. Die tellen even zwaar mee, en daardoor valt de juiste passage buiten de top 5. Bij spreektaal over Kamerstukken gebeurt dit bij elk goed model in de test.
 
-Bij Nederlandse vragen over bedrijfsdocumenten helpt hybrid search vooral de modellen die zonder BM25 laag scoren. RobBERT-2026 stijgt daar van 78% naar 85%.
+Bij Nederlandse vragen over bedrijfsdocumenten helpt hybrid search vooral de modellen die zonder BM25 laag scoren. GPT-NL RobBERT-2026 stijgt daar van 78% naar 85%.
 
-Je kunt BM25 ook minder zwaar laten meetellen. Met een kwart van het gewicht haalt e5-small 92% op Kamerstukken en 90% op bedrijfsdocumenten. Zonder BM25 is dat 94% en 88%. Ik probeerde dit gewicht uit op dezelfde vragen als waarmee ik de score mat. Neem het dus niet over zonder eigen test.
+Je kunt BM25 ook minder zwaar laten meetellen. Met een kwart van het gewicht haalt GPT-NL e5-small 92% op Kamerstukken en 90% op bedrijfsdocumenten. Zonder BM25 is dat 94% en 88%. Ik probeerde dit gewicht uit op dezelfde vragen als waarmee ik de score mat. Neem het dus niet over zonder eigen test.
 
 Dit is gewone hybrid search, geen contextual retrieval. Bij contextual retrieval schrijft een LLM eerst bij elke passage een korte uitleg over het document. Die uitleg telt dan mee bij het zoeken op betekenis en op trefwoorden. Dat heb ik niet getest.
 
@@ -122,7 +140,7 @@ In deel 3 kende de schrijver van de vraag de juiste passage. In een echt zoeksys
 | Alleen de herschreven vraag | 90% | 81% |
 | Beide vragen | 88% | 82% |
 
-Ik raad aan om met beide vragen te zoeken en de resultaten samen te voegen. Alleen dan is de winst bij beide soorten documenten aantoonbaar. Met alleen de herschreven vraag is dat bij bedrijfsdocumenten niet zo.
+Ik raad aan om met beide vragen te zoeken en de resultaten samen te voegen. Dan is de winst bij beide soorten documenten groter dan de foutmarge. Zoek je alleen met de herschreven vraag, dan kan de winst bij bedrijfsdocumenten toeval zijn.
 
 Een voorbeeld waarbij herschrijven hielp. De juiste passage ging van plek 10 naar plek 1:
 
@@ -138,11 +156,11 @@ Een voorbeeld waarbij het misging. De juiste passage ging van plek 2 naar plek 1
 
 **De winst van herschrijven verschilt per keer.** Hetzelfde LLM herschrijft een vraag elke keer anders. Op 57 dezelfde vragen verschilden twee rondes ruim 10 procentpunt. Daarom liet ik alle vragen drie keer herschrijven en noem ik het gemiddelde. In een eerdere versie van deze test, met 35 bedrijfsdocumenten, leek herschrijven daar 9 procentpunt op te leveren. Met 127 documenten is dat nog geen 2 procentpunt.
 
-## 6. RobBERT-2026 is beter bij lange passages uit overheidsstukken
+## 6. GPT-NL RobBERT-2026 is beter bij lange passages uit overheidsstukken
 
-RobBERT-2026 is twee keer zo groot als e5-small, maar scoort bij korte passages niet hoger. Waarom bestaat het dan? Volgens de modelkaart wilde GPT-NL weten of hun data een algemeen Nederlands taalmodel kan leren zoeken. Dat lukt: op bedrijfsdocumenten haalt het 78%, tegen 65% voor RobBERT-2026 Retrieval.
+GPT-NL RobBERT-2026 is twee keer zo groot als GPT-NL e5-small, maar scoort bij korte passages niet hoger. Waarom bestaat het dan? Volgens de modelkaart wilde GPT-NL weten of hun data een algemeen Nederlands taalmodel kan leren zoeken. Dat lukt: op bedrijfsdocumenten haalt het 78%, tegen 65% voor RobBERT-2026 Retrieval.
 
-Er is ook een praktisch verschil. RobBERT-2026 kan teksten tot 8.192 tokens lezen, e5-small tot 512. Bij korte passages maakt dat niet uit. Daarom maakte ik ook lange passages, door er steeds vier samen te voegen. Daarna stelde ik dezelfde vragen opnieuw:
+Er is ook een praktisch verschil. GPT-NL RobBERT-2026 kan teksten tot 8.192 tokens lezen, GPT-NL e5-small tot 512. Bij korte passages maakt dat niet uit. Daarom maakte ik ook lange passages, door er steeds vier samen te voegen. Daarna stelde ik dezelfde vragen opnieuw:
 
 | Score bij lange passages | Kamerstukken | Bedrijfsdocumenten |
 |---|---|---|
@@ -151,9 +169,9 @@ Er is ook een praktisch verschil. RobBERT-2026 kan teksten tot 8.192 tokens leze
 | GPT-NL RobBERT-2026, 2.048 tokens | 91% | 78% |
 | bge-m3, 2.048 tokens | 92% | 87% |
 
-Op Kamerstukken is RobBERT-2026 met 2.048 tokens aantoonbaar beter dan e5-small. Op bedrijfsdocumenten niet. Het model staat standaard ingesteld op 512 tokens. Je verhoogt dat met `max_seq_length = 2048`. bge-m3 scoort op Kamerstukken ongeveer gelijk en op bedrijfsdocumenten hoger, maar is meer dan twee keer zo groot als RobBERT-2026.
+Op Kamerstukken is GPT-NL RobBERT-2026 met 2.048 tokens duidelijk beter dan GPT-NL e5-small. Op bedrijfsdocumenten scoort het iets lager, maar dat kan toeval zijn. Het model staat standaard ingesteld op 512 tokens. Je verhoogt dat met `max_seq_length = 2048`. bge-m3 scoort op Kamerstukken ongeveer gelijk en op bedrijfsdocumenten hoger, maar is meer dan twee keer zo groot als GPT-NL RobBERT-2026.
 
-Mijn advies: knip documenten in korte passages en gebruik e5-small. Moet een passage lang blijven, zoals een hele brief? Dan is RobBERT-2026 een goede keuze voor overheidstekst. Van elk model testte ik hier maar één versie. Deze uitkomst is dus minder zeker dan de andere.
+Mijn advies: knip documenten in korte passages en gebruik GPT-NL e5-small. Moet een passage lang blijven, zoals een hele brief? Dan is GPT-NL RobBERT-2026 een goede keuze voor overheidstekst. Van elk model testte ik hier maar één versie. Deze uitkomst is dus minder zeker dan de andere.
 
 ## 7. Kende GPT-NL de testdocumenten al?
 
@@ -169,8 +187,8 @@ De trainingsset zelf is niet openbaar. De modelkaart noemt wel de bronnen, en ee
 Daarna liet ik die 26 documenten weg en berekende ik de scores opnieuw:
 
 - **De score van GPT-NL e5-small blijft gelijk:** 88%.
-- **Bijtrainen helpt nog steeds aantoonbaar.** Bij Nederlandse vragen gaat de score van 85% naar 88%, bij Engelse vragen van 69% naar 79%.
-- **Eén conclusie verandert.** arctic-embed is nu wel aantoonbaar beter dan e5-small, met 92% tegen 88%.
+- **Bijtrainen helpt nog steeds.** Bij Nederlandse vragen gaat de score van 85% naar 88%, bij Engelse vragen van 69% naar 79%.
+- **Eén conclusie verandert.** arctic-embed haalt nu 92% en GPT-NL e5-small 88%. Dat verschil is groter dan de foutmarge, dus hier is arctic-embed beter.
 
 Deze meting geeft geen zekerheid, om drie redenen:
 
@@ -196,7 +214,7 @@ Krijg je vooral vragen in spreektaal, bijvoorbeeld van klanten of burgers? Kies 
 
 **Voeg zoekvragen in spreektaal toe aan de trainingsdata.** Volgens de modelkaart is een deel van de zoekvragen synthetisch: een LLM schreef ze bij echte documenten. De kaart zegt niet in welke stijl. In deze test scoort bijna elk model het laagst op spreektaal. Laat het LLM daarom per document ook een vraag in spreektaal schrijven.
 
-**Vermeld bij RobBERT-2026 waar het goed in is: Nederlandse vragen over lange overheidsteksten.** De kaart noemt Nederlands en Engels, maar bij Engelse vragen is e5-small beter. Vermeld ook dat 2.048 tokens op lange Kamerstukken beter werkt dan de standaardinstelling van 512.
+**Vermeld bij GPT-NL RobBERT-2026 waar het goed in is: Nederlandse vragen over lange overheidsteksten.** De kaart noemt Nederlands en Engels, maar bij Engelse vragen is GPT-NL e5-small beter. Vermeld ook dat 2.048 tokens op lange Kamerstukken beter werkt dan de standaardinstelling van 512.
 
 De testset is ook geschikt voor de volgende bètaversie. Ik draai de test graag opnieuw.
 
