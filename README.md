@@ -1,6 +1,6 @@
 # GPT-NL embedding modellen getest
 
-**TL;DR:** het kleine embedding model van GPT-NL is goed bruikbaar voor RAG op Nederlandse documenten. Hieronder staat het hele onderzoek, voor wie zelf zoeksystemen bouwt. Met de opzet, de foutmarges en ook de uitkomsten die minder gunstig zijn. De code, de vragen en alle uitkomsten staan in deze repo. [Zo reken je het na](#zelf-narekenen).
+**TL;DR:** het kleine embedding model van GPT-NL is goed bruikbaar voor RAG op Nederlandse documenten. In deze repo vind je het hele onderzoek: de opzet, de code, de vragen, de foutmarges en alle uitkomsten, ook de minder gunstige. [Zo reken je het na](#zelf-narekenen).
 
 **De vijf uitkomsten**
 
