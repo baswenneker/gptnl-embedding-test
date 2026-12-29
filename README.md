@@ -132,15 +132,15 @@ Je kunt BM25 ook minder zwaar laten meetellen. Met een kwart van het gewicht haa
 
 Dit is gewone hybrid search, geen contextual retrieval. Bij contextual retrieval schrijft een LLM eerst bij elke passage een korte uitleg over het document. Die uitleg telt dan mee bij het zoeken op betekenis en op trefwoorden. Dat heb ik niet getest.
 
-## 5. Laat een vraag in spreektaal herschrijven, maar zoek ook met de oude vraag
+## 5. Laat een vraag in spreektaal herschrijven, maar zoek ook met de originele vraag
 
 In deel 3 kende de schrijver van de vraag de juiste passage. In een echt zoeksysteem kan dat niet. Daarom deed ik nog een test. Een klein LLM kreeg alleen de vraag en het soort document, en herschreef 309 vragen in spreektaal naar vaktaal.
 
-![Figuur 5. Spreektaalvragen: zoeken met de oude vraag, of met de oude en de herschreven vraag.](figures/rewrite.png)
+![Figuur 5. Spreektaalvragen: zoeken met de originele vraag, of met de originele en de herschreven vraag.](figures/rewrite.png)
 
 | GPT-NL e5-small zoekt met | Kamerstukken | Bedrijfsdocumenten |
 |---|---|---|
-| Alleen de oude vraag | 84% | 79% |
+| Alleen de originele vraag | 84% | 79% |
 | Alleen de herschreven vraag | 90% | 81% |
 | Beide vragen | 88% | 82% |
 
@@ -148,15 +148,15 @@ Ik raad aan om met beide vragen te zoeken en de resultaten samen te voegen. Dan 
 
 Een voorbeeld waarbij herschrijven hielp. De juiste passage ging van plek 10 naar plek 1:
 
-> **Oud:** "hoeveel duurder mag een anvr reisorganisatie mijn vakantie nog maken als ik al geboekt heb?"
+> **Origineel:** "hoeveel duurder mag een anvr reisorganisatie mijn vakantie nog maken als ik al geboekt heb?"
 >
-> **Nieuw:** "Hoeveel mag een ANVR-reisorganisatie de prijs van mijn reeds geboekte vakantie nog verhogen?"
+> **Herschreven:** "Hoeveel mag een ANVR-reisorganisatie de prijs van mijn reeds geboekte vakantie nog verhogen?"
 
 Een voorbeeld waarbij het misging. De juiste passage ging van plek 2 naar plek 14:
 
-> **Oud:** "[...] krijg ik de uren van die cursus volledig doorbetaald volgens de cao beroepsgoederenvervoer?"
+> **Origineel:** "[...] krijg ik de uren van die cursus volledig doorbetaald volgens de cao beroepsgoederenvervoer?"
 >
-> **Nieuw:** "Vallen de uren van een door de werkgever verplichte nascholing [...] volledig onder doorbetaling?"
+> **Herschreven:** "Vallen de uren van een door de werkgever verplichte nascholing [...] volledig onder doorbetaling?"
 
 **De winst van herschrijven verschilt per keer.** Hetzelfde LLM herschrijft een vraag elke keer anders. Op 57 dezelfde vragen verschilden twee rondes ruim 10 procentpunt. Daarom liet ik alle vragen drie keer herschrijven en noem ik het gemiddelde. In een eerdere versie van deze test, met 35 bedrijfsdocumenten, leek herschrijven daar 9 procentpunt op te leveren. Met 127 documenten is dat nog geen 2 procentpunt.
 
