@@ -12,7 +12,12 @@
 
 ## Wat ik wilde weten
 
-De modelkaart van GPT-NL meldt een gemiddelde van 54,00 op de Nederlandse MTEB-benchmark, tegen 51,02 voor het basismodel. Dat is een gemiddelde over 40 taken, en retrieval wint het meest. Het laat zien dat bijtrainen werkt, maar niet bij welke vragen.
+TNO, SURF en het NFI bouwen met GPT-NL aan Nederlandse AI. In december 2026 brachten ze twee embedding modellen uit, allebei als bètaversie met een MIT-licentie. Een embedding model zoekt in een RAG-systeem de passages waarin het antwoord op een vraag staat.
+
+- **[GPT-NL e5-small](https://huggingface.co/GPT-NL/GPT-NL-fine-tuned-multilingual-e5-small-beta-release)** is het kleine model, met 118 miljoen parameters. De basis is [multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small), een meertalig embedding model.
+- **[GPT-NL RobBERT-2026](https://huggingface.co/GPT-NL/GPT-NL-fine-tuned-RobBERT-2026-beta-release)** is twee keer zo groot, met 237 miljoen parameters. De basis is [RobBERT-2026](https://huggingface.co/pdelobelle/robbert-2026), een Nederlands taalmodel.
+
+GPT-NL trainde beide modellen bij op Nederlandse en Engelse teksten. De modelkaart van e5-small meldt een gemiddelde van 54,00 op de Nederlandse MTEB-benchmark, tegen 51,02 voor het basismodel. Dat is een gemiddelde over 40 taken, en retrieval wint het meest. Het laat zien dat bijtrainen werkt, maar niet bij welke vragen.
 
 Dat laatste wil je weten als je een zoeksysteem bouwt. Medewerkers vragen anders dan klanten, en een cao leest anders dan een Kamerbrief. Daarom varieerde ik twee dingen: het soort document en de manier van vragen.
 
