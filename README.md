@@ -4,11 +4,13 @@
 
 **De vijf uitkomsten**
 
-- **Bijtrainen helpt op beide soorten documenten.** GPT-NL e5-small wint op Nederlandse vragen 2,6 procentpunt op zijn basismodel bij Kamerstukken en 4,2 bij bedrijfsdocumenten. Bij Engelse vragen over dezelfde documenten is de winst het grootst: 8,6 en 11,4.
-- **Klein houdt groot bij, behalve bij spreektaal.** Op de Nederlandse vragensets meet ik geen verschil met bge-m3, dat bijna vijf keer zo groot is. Bij spreektaal over bedrijfsdocumenten zijn de grote modellen wel beter.
-- **Hybrid search met standaardinstellingen kan flink schaden.** Bij spreektaal over Kamerstukken kost het 15,3 procentpunt.
-- **Zoek met de vraag van de gebruiker én een herschreven versie.** Bij spreektaal levert dat 3,6 procentpunt op bij Kamerstukken en 2,7 bij bedrijfsdocumenten.
-- **RobBERT-2026 heeft een eigen toepassing: lange passages.** Dan moet je wel de ingestelde limiet van 512 tokens verhogen.
+De percentages zeggen bij hoeveel van de vragen de juiste passage in de top 5 stond. Staat die er niet bij, dan mist het LLM de informatie voor een goed antwoord.
+
+- **Voor Nederlandse vragen is een klein model meestal genoeg.** GPT-NL e5-small vindt de juiste passage bij 94% van de vragen over Kamerstukken en 88% over bedrijfsdocumenten. Het bekende bge-m3 is bijna vijf keer zo groot en haalt 95% en 87%. Bij spreektaal over bedrijfsdocumenten is het grote model wel duidelijk beter: 85% tegen 79%.
+- **De training van GPT-NL helpt het meest bij Engelse vragen over Nederlandse documenten.** Bij bedrijfsdocumenten gaat de score van 67% naar 78%. Bij Nederlandse vragen is de winst kleiner: van 84% naar 88%.
+- **Zet hybrid search niet zomaar aan.** Zoeken op trefwoorden toevoegen is een gangbaar advies. Maar bij spreektaal over Kamerstukken zakt de score daardoor van 85% naar 69%.
+- **Laat een LLM de vraag herschrijven en zoek met beide versies.** Bij spreektaal stijgt de score dan van 84% naar 88% bij Kamerstukken, en van 79% naar 82% bij bedrijfsdocumenten.
+- **Kies RobBERT-2026 voor lange passages uit overheidsstukken.** Bij vier keer zo lange passages haalt het 91%, tegen 84% voor e5-small. Je moet dan wel de limiet van 512 tokens verhogen naar 2.048.
 
 ## Wat ik wilde weten
 
