@@ -94,11 +94,15 @@ Van GPT-NL RobBERT-2026 testte ik het basismodel niet. Wel testte ik RobBERT-202
 
 ## 3. De manier van vragen maakt meer uit dan de keuze tussen goede modellen
 
-Vragen in spreektaal scoren lager. Dat kan toeval zijn, als ze net bij de moeilijke passages horen. Daarom stelde ik over 98 passages dezelfde vraag op drie manieren:
+Vragen in spreektaal scoren lager. Dat kan toeval zijn, als ze net bij de moeilijke passages horen. Daarom stelde ik over 98 passages dezelfde vraag op drie manieren. Een voorbeeld, met de plek waarop GPT-NL e5-small de juiste passage zet:
 
-- **Spreektaal:** in welke gemeente moesten de verkiezingen over omdat er gesjoemeld zou zijn met stemmen namens iemand anders?
-- **Met één vakterm:** in welke gemeente moesten de verkiezingen over omdat er gesjoemeld zou zijn met volmachten?
-- **Formeel:** In welke gemeente is een herstemming gehouden na signalen over het ronselen van volmachten?
+| Manier van vragen | Vraag | Plek |
+|---|---|---|
+| Spreektaal | in welke gemeente moesten de verkiezingen over omdat er gesjoemeld zou zijn met **stemmen namens iemand anders**? | 24 |
+| Met één vakterm | in welke gemeente moesten de verkiezingen over omdat er gesjoemeld zou zijn met **volmachten**? | 3 |
+| Formeel | In welke gemeente is een **herstemming** gehouden na signalen over het **ronselen van volmachten**? | 2 |
+
+In de Kamerbrief staat "ronselen van volmachten" en "herstemming". Gebruikt de vraag één van die woorden, dan komt de passage in de top 5. De plekken komen van de standaardversie van het model (seed 42).
 
 ![Figuur 3. Score als je dezelfde vraag op drie manieren stelt.](figures/wording.png)
 
