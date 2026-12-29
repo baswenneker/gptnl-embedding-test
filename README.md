@@ -171,6 +171,24 @@ De testset staat klaar voor de volgende bèta. Ik draai hem graag opnieuw.
 - **De modellen zijn bèta's.** GPT-NL noemt ze zelf vroege prototypes, getraind op een klein deel van de verzamelde data.
 - **Niet getest:** gesloten modellen, reranking, snelheid en de kwaliteit van het uiteindelijke antwoord.
 
+## Vervolgonderzoek
+
+Deze test meet alleen het zoeken, met vragen waarvan het antwoord in één passage staat. Twee stappen liggen voor de hand.
+
+**Multi-hop vragen.** Bij zo'n vraag staat het antwoord verspreid over twee of meer passages. Een voorbeeld: "Hoeveel vakantiedagen heb ik volgens de cao, en hoe vraag ik ze aan volgens het personeelshandboek?" Hit@5 is dan niet genoeg, want één gevonden passage telt al als goed. Je wilt weten of álle benodigde passages in de top 5 staan. Dat meet recall@5: het deel van de juiste passages dat het model vindt.
+
+**Een complete RAG-toepassing.** De juiste passage vinden is nog geen goed antwoord. Zet daarom een LLM achter elk embeddingmodel, geef steeds dezelfde prompt en beoordeel ook het antwoord. [DeepEval](https://deepeval.com/guides/guides-rag-evaluation), een open source framework voor het testen van LLM-toepassingen, heeft daar vijf metrics voor:
+
+| Metric | Vraag die hij beantwoordt |
+|---|---|
+| Contextual precision | Staan de relevante passages hoger dan de irrelevante? |
+| Contextual recall | Is alle informatie gevonden die voor het juiste antwoord nodig is? |
+| Contextual relevancy | Hoeveel van de gevonden tekst gaat echt over de vraag? |
+| Faithfulness | Klopt het antwoord met de gevonden passages? |
+| Answer relevancy | Gaat het antwoord in op de vraag? |
+
+De eerste drie gaan over het zoeken, de laatste twee over het antwoord. Zo zie je of een beter embeddingmodel ook betere antwoorden geeft, of dat het LLM het verschil opvangt. Standaard is een LLM de beoordelaar. Een mens moet dus een steekproef nakijken, net als hier bij de vragen.
+
 ## Zelf narekenen
 
 Alle scores staan in [results/summary.md](results/summary.md) (Kamerstukken), [results/bedrijf/summary.md](results/bedrijf/summary.md) (bedrijfsdocumenten), [results/extra.md](results/extra.md) (hybrid search en herschrijven) [results/long.json](results/long.json) (lange passages) en [results/bedrijf/overlap_effect.json](results/bedrijf/overlap_effect.json) (scores zonder de documenten die GPT-NL mogelijk kende).
