@@ -1,0 +1,30 @@
+{
+  "key": "bge-m3",
+  "base": "bge-m3",
+  "seed": "",
+  "kind": "dense",
+  "path": "models/BAAI__bge-m3",
+  "parameters": 567754752,
+  "dimension": 1024,
+  "device": "mps",
+  "max_tokens": 1024,
+  "max_tokens_model": 8192,
+  "prompts": {
+    "query": "",
+    "document": ""
+  },
+  "prompts_source": "model configuration",
+  "truncated_passages": 0.0,
+  "corpus_hash": "31172c9a2295",
+  "query_hashes": {
+    "defensie_en": "959a306e22db",
+    "defensie_nl": "c63c1faf7a1e",
+    "generated_en": "46c689658523",
+    "generated_nl": "4dd10816a671",
+    "kamervragen_nl": "51ab6a20a103",
+    "variant_formeel_nl": "747a3d0f335c",
+    "variant_spreektaal_nl": "315ea0edf07b",
+    "variant_tussen_nl": "6c9b11de075a"
+  },
+  "seconds": 9.7
+}

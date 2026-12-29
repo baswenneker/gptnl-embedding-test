@@ -1,0 +1,28 @@
+# Downloaded model weights (about 17 GB), fetched by scripts/download_models.sh
+models/
+
+# Original Word files from the Tweede Kamer API, re-fetched by scripts/01_fetch_documents.py
+data/raw/
+
+# Original PDF files of the business benchmark, re-fetched by scripts/15_fetch_business.py
+data/bedrijf/raw/
+
+.venv/
+__pycache__/
+.DS_Store
+
+# Cached corpus embeddings, rebuilt by scripts/06_run_models.py
+results/cache/
+
+# Logs of model runs, they hold local paths
+results/*.log
+
+# Text of the business documents. It belongs to others, so the repo holds only links;
+# scripts/15 to 17 fetch and rebuild these files.
+data/bedrijf/corpus.jsonl
+data/bedrijf/benchmark/corpus.jsonl
+data/bedrijf/generated/sample.jsonl
+data/bedrijf/generated/batches/
+data/bedrijf/pooling/candidates.jsonl
+data/bedrijf/pooling/batches/
+data/bedrijf/review/sample.json

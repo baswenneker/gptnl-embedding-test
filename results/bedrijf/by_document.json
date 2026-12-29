@@ -1,0 +1,110 @@
+[
+ {
+  "set": "bedrijf_nl",
+  "model": "gptnl-e5-small",
+  "versus": "multilingual-e5-small",
+  "documents": 127,
+  "mean": 0.04199475065616798,
+  "lo": 0.015223097112860892,
+  "hi": 0.06824146981627296
+ },
+ {
+  "set": "bedrijf_nl",
+  "model": "gptnl-e5-small",
+  "versus": "bge-m3",
+  "documents": 127,
+  "mean": 0.010498687664041993,
+  "lo": -0.019947506561679793,
+  "hi": 0.04146981627296588
+ },
+ {
+  "set": "bedrijf_nl",
+  "model": "gptnl-e5-small",
+  "versus": "snowflake-arctic-l-v2",
+  "documents": 127,
+  "mean": -0.02572178477690289,
+  "lo": -0.05721784776902888,
+  "hi": 0.004724409448818896
+ },
+ {
+  "set": "bedrijf_nl",
+  "model": "gptnl-e5-small",
+  "versus": "e5-nl-small",
+  "documents": 127,
+  "mean": 0.06089238845144357,
+  "lo": 0.03464566929133858,
+  "hi": 0.08871391076115485
+ },
+ {
+  "set": "bedrijf_nl",
+  "model": "gptnl-e5-small",
+  "versus": "bm25",
+  "documents": 127,
+  "mean": 0.11758530183727035,
+  "lo": 0.08136482939632546,
+  "hi": 0.15643044619422572
+ },
+ {
+  "set": "bedrijf_nl",
+  "model": "gptnl-robbert-2026",
+  "versus": "bm25",
+  "documents": 127,
+  "mean": 0.02047244094488189,
+  "lo": -0.015748031496062992,
+  "hi": 0.05774278215223097
+ },
+ {
+  "set": "bedrijf_en",
+  "model": "gptnl-e5-small",
+  "versus": "multilingual-e5-small",
+  "documents": 127,
+  "mean": 0.11391076115485564,
+  "lo": 0.08608923884514436,
+  "hi": 0.142257217847769
+ },
+ {
+  "set": "bedrijf_en",
+  "model": "gptnl-e5-small",
+  "versus": "bge-m3",
+  "documents": 127,
+  "mean": -0.046719160104986876,
+  "lo": -0.08031496062992126,
+  "hi": -0.011548556430446198
+ },
+ {
+  "set": "bedrijf_en",
+  "model": "gptnl-e5-small",
+  "versus": "snowflake-arctic-l-v2",
+  "documents": 127,
+  "mean": -0.09081364829396327,
+  "lo": -0.12125984251968504,
+  "hi": -0.05879265091863518
+ },
+ {
+  "set": "bedrijf_en",
+  "model": "gptnl-e5-small",
+  "versus": "e5-nl-small",
+  "documents": 127,
+  "mean": 0.07454068241469816,
+  "lo": 0.04461942257217848,
+  "hi": 0.10498687664041996
+ },
+ {
+  "set": "bedrijf_en",
+  "model": "gptnl-e5-small",
+  "versus": "bm25",
+  "documents": 127,
+  "mean": 0.6178477690288714,
+  "lo": 0.5795275590551181,
+  "hi": 0.6556430446194226
+ },
+ {
+  "set": "bedrijf_en",
+  "model": "gptnl-robbert-2026",
+  "versus": "bm25",
+  "documents": 127,
+  "mean": 0.3443569553805774,
+  "lo": 0.30026246719160105,
+  "hi": 0.3884514435695538
+ }
+]

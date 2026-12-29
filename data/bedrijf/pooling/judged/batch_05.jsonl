@@ -1,0 +1,120 @@
+{"qid": "g-handl-04-p050", "candidate": "handl-04-p002", "answers": false, "why": "alleen veiligheidsinformatie, niets over tijd en datum"}
+{"qid": "g-handl-04-p050", "candidate": "handl-04-p004", "answers": false, "why": "algemene productbeschrijving, niets over tijd en datum"}
+{"qid": "g-handl-04-p050", "candidate": "handl-04-p027", "answers": false, "why": "koelinstellingen, niets over tijd en datum"}
+{"qid": "g-handl-04-p050", "candidate": "handl-04-p028", "answers": false, "why": "koel- en ventilatie-instellingen, niets over tijd en datum"}
+{"qid": "g-handl-04-p055", "candidate": "handl-04-p056", "answers": false, "why": "noemt rode lamp terloops, niet de overgang van constant groen naar rood"}
+{"qid": "g-handl-04-p059", "candidate": "handl-04-p007", "answers": false, "why": "werking en bediening, geen wachttijd"}
+{"qid": "g-handl-04-p059", "candidate": "handl-04-p027", "answers": false, "why": "schakeltijd warm/koel, niet wachttijd na stoppen"}
+{"qid": "g-handl-04-p059", "candidate": "handl-04-p028", "answers": false, "why": "koel- en ventilatortijden, geen 30 minuten wachten"}
+{"qid": "g-handl-04-p059", "candidate": "handl-04-p055", "answers": false, "why": "alarm en storingen, geen wachttijd"}
+{"qid": "g-handl-04-p059", "candidate": "handl-04-p056", "answers": false, "why": "alarm resetten, geen wachttijd"}
+{"qid": "g-handl-04-p061", "candidate": "handl-04-p002", "answers": false, "why": "bronvloeistof alleen als invulveld, geen samenstelling"}
+{"qid": "g-handl-04-p061", "candidate": "handl-04-p004", "answers": false, "why": "productbeschrijving, niets over vloeistof in collector"}
+{"qid": "g-handl-04-p061", "candidate": "handl-04-p006", "answers": true, "why": "zegt dat antivriesvloeistof door slang/collector circuleert"}
+{"qid": "g-handl-04-p061", "candidate": "handl-04-p007", "answers": false, "why": "koudemiddel en verwarmingswater, niet de grondslangen"}
+{"qid": "g-handl-04-p061", "candidate": "handl-04-p012", "answers": false, "why": "noemt bronvloeistof, niet wat voor vloeistof het is"}
+{"qid": "g-handl-04-p061", "candidate": "handl-04-p013", "answers": false, "why": "druk en overstortventiel, geen soort vloeistof"}
+{"qid": "g-handl-04-p061", "candidate": "handl-04-p060", "answers": false, "why": "storingen, niets over bronvloeistof"}
+{"qid": "g-handl-04-p061", "candidate": "handl-04-p062", "answers": false, "why": "noemt bronvloeistof in slang, niet wat voor vloeistof"}
+{"qid": "g-handl-04-p061", "candidate": "handl-04-p064", "answers": false, "why": "noemt bronvloeistof, niet de samenstelling"}
+{"qid": "g-handl-04-p061", "candidate": "handl-04-p065", "answers": false, "why": "noemt bronvloeistof, niet de samenstelling"}
+{"qid": "g-handl-05-p009", "candidate": "handl-05-p006", "answers": false, "why": "geaard frame mag, maar geen maatregel tegen schok"}
+{"qid": "g-handl-05-p009", "candidate": "handl-05-p010", "answers": false, "why": "maatregelen bij aardlek en overspanning, niet verbinden en aarden"}
+{"qid": "g-handl-05-p009", "candidate": "handl-05-p095", "answers": false, "why": "maatregelen bij aardlek, niet verbinden en aarden"}
+{"qid": "g-handl-05-p009", "candidate": "handl-05-p099", "answers": false, "why": "isolatiemeting, niet verbinden en aarden"}
+{"qid": "g-handl-05-p048", "candidate": "handl-05-p053", "answers": false, "why": "ander toegangsadres met serienummer, niet 169.254.12.3"}
+{"qid": "g-handl-05-p073", "candidate": "handl-05-p074", "answers": true, "why": "bij opslaan/overnemen in bestand alleen apparaatparameters, niet de wachtwoorden"}
+{"qid": "g-handl-05-p073", "candidate": "handl-05-p090", "answers": false, "why": "foutmeldingen, niets over back-up"}
+{"qid": "g-handl-05-p077", "candidate": "handl-05-p006", "answers": false, "why": "beoogd gebruik, geen meetinstrument"}
+{"qid": "g-handl-05-p077", "candidate": "handl-05-p021", "answers": false, "why": "functies omvormer, geen meetinstrument"}
+{"qid": "g-handl-05-p077", "candidate": "handl-05-p036", "answers": false, "why": "eisen DC-aansluiting, geen ampèremeettang"}
+{"qid": "g-handl-05-p077", "candidate": "handl-05-p096", "answers": false, "why": "spanningsmeting voor aardlek, geen ampèremeettang"}
+{"qid": "g-handl-05-p077", "candidate": "handl-05-p099", "answers": false, "why": "isolatiemeting voor aardlek, geen ampèremeettang"}
+{"qid": "g-handl-05-p083", "candidate": "handl-05-p001", "answers": false, "why": "juridische bepalingen"}
+{"qid": "g-handl-05-p083", "candidate": "handl-05-p041", "answers": false, "why": "inbedrijfstelling, melding niet genoemd"}
+{"qid": "g-handl-05-p083", "candidate": "handl-05-p043", "answers": false, "why": "inbedrijfstelling en leds, melding niet genoemd"}
+{"qid": "g-handl-05-p083", "candidate": "handl-05-p079", "answers": false, "why": "netstoringen, andere meldingen"}
+{"qid": "g-handl-05-p083", "candidate": "handl-05-p085", "answers": false, "why": "andere meldingen, niet Instabiel bedrijf"}
+{"qid": "g-handl-05-p083", "candidate": "handl-05-p086", "answers": false, "why": "andere meldingen, niet Instabiel bedrijf"}
+{"qid": "g-handl-05-p083", "candidate": "handl-05-p087", "answers": false, "why": "updatemeldingen, niet Instabiel bedrijf"}
+{"qid": "g-handl-05-p083", "candidate": "handl-05-p089", "answers": false, "why": "andere meldingen, niet Instabiel bedrijf"}
+{"qid": "g-handl-05-p090", "candidate": "handl-05-p045", "answers": false, "why": "configuratie zonder Grid Guard-code"}
+{"qid": "g-handl-05-p090", "candidate": "handl-05-p046", "answers": false, "why": "handmatige configuratie zonder Grid Guard-code"}
+{"qid": "g-handl-05-p090", "candidate": "handl-05-p060", "answers": true, "why": "voor veranderen netrelevante parameters is SMA Grid Guard-code nodig"}
+{"qid": "g-handl-05-p090", "candidate": "handl-05-p063", "answers": false, "why": "code voor cruciale parameters, netparameters of vergrendeling niet genoemd"}
+{"qid": "g-handl-05-p090", "candidate": "handl-05-p064", "answers": true, "why": "parameters met slotsymbool: aanmelden met SMA Grid Guard-code"}
+{"qid": "g-handl-05-p090", "candidate": "handl-05-p067", "answers": false, "why": "landspecifieke instellingen, geen Grid Guard-code"}
+{"qid": "g-handl-05-p090", "candidate": "handl-05-p080", "answers": false, "why": "netspanning, geen Grid Guard-code"}
+{"qid": "g-handl-05-p090", "candidate": "handl-05-p081", "answers": false, "why": "netfrequentie, geen Grid Guard-code"}
+{"qid": "g-handl-05-p090", "candidate": "handl-05-p091", "answers": true, "why": "netparameter niet te wijzigen want beveiligd: voer Grid Guard-code in"}
+{"qid": "g-handl-06-p025", "candidate": "handl-06-p003", "answers": false, "why": "auteursrecht en doel, geen retourprocedure"}
+{"qid": "g-handl-06-p025", "candidate": "handl-06-p005", "answers": false, "why": "documentatie en symbolen, geen retourprocedure"}
+{"qid": "g-handl-06-p025", "candidate": "handl-06-p006", "answers": false, "why": "bedieningsvoorwaarden, geen retourprocedure"}
+{"qid": "g-handl-07-p013", "candidate": "handl-07-p001", "answers": false, "why": "inhoudsopgave en werking, geen grafieklegenda"}
+{"qid": "g-handl-07-p015", "candidate": "handl-07-p001", "answers": false, "why": "inhoudsopgave en werking, geen energierapport"}
+{"qid": "g-handl-07-p015", "candidate": "handl-07-p013", "answers": false, "why": "opslag en grafieken, geen maandelijks rapport"}
+{"qid": "g-handl-07-p015", "candidate": "handl-07-p014", "answers": false, "why": "bespaartips, geen energierapport"}
+{"qid": "g-handl-07-p016", "candidate": "handl-07-p004", "answers": false, "why": "algoritme-instellingen, geen efficiëntie-indicator"}
+{"qid": "g-handl-07-p016", "candidate": "handl-07-p012", "answers": false, "why": "afwezigfunctie, geen efficiëntie-indicator"}
+{"qid": "g-handl-07-p016", "candidate": "handl-07-p013", "answers": false, "why": "grafieken en bespaartips, geen efficiëntie-indicator"}
+{"qid": "g-handl-07-p016", "candidate": "handl-07-p015", "answers": false, "why": "noemt efficiëntie schema als onderdeel, niet de basis ervan"}
+{"qid": "g-handl-08-p038", "candidate": "handl-08-p023", "answers": false, "why": "uitschakelen na 10 minuten, geen snelheidsvoorwaarde"}
+{"qid": "g-handl-08-p038", "candidate": "handl-08-p025", "answers": true, "why": "Na controle: zelfde voorwaarde, tekst voor de 25 km/h-uitvoering"}
+{"qid": "g-handl-08-p038", "candidate": "handl-08-p035", "answers": true, "why": "weer actief zodra snelheid onder 25/45 km/h ligt"}
+{"qid": "g-handl-08-p038", "candidate": "handl-08-p044", "answers": true, "why": "weer geactiveerd als snelheid onder 25/45 km per uur daalt"}
+{"qid": "g-handl-08-p038", "candidate": "handl-08-p045", "answers": false, "why": "in- en uitschakelen, geen snelheidsvoorwaarde"}
+{"qid": "g-handl-08-p038", "candidate": "handl-08-p061", "answers": true, "why": "weer geactiveerd als snelheid onder 25/45 km per uur daalt"}
+{"qid": "g-handl-08-p038", "candidate": "handl-08-p107", "answers": false, "why": "duwhulp en verlichting, niet de gevraagde voorwaarde"}
+{"qid": "g-handl-08-p038", "candidate": "handl-08-p120", "answers": true, "why": "weer actief zodra snelheid onder 25/45 km/h ligt"}
+{"qid": "g-handl-08-p038", "candidate": "handl-08-p121", "answers": false, "why": "uitschakelen na 10 minuten, geen snelheidsvoorwaarde"}
+{"qid": "g-handl-08-p038", "candidate": "handl-08-p154", "answers": false, "why": "accu in- en uitschakelen, geen snelheidsvoorwaarde"}
+{"qid": "g-handl-08-p045", "candidate": "handl-08-p054", "answers": false, "why": "oplossingen bij foutcodes, niet inschakelen via fietsaccu"}
+{"qid": "g-handl-08-p062", "candidate": "handl-08-p023", "answers": false, "why": "uitschakelen systeem, geen tekstmelding"}
+{"qid": "g-handl-08-p062", "candidate": "handl-08-p051", "answers": false, "why": "foutcodes, melding niet genoemd"}
+{"qid": "g-handl-08-p062", "candidate": "handl-08-p074", "answers": false, "why": "foutcodes, melding niet genoemd"}
+{"qid": "g-handl-08-p062", "candidate": "handl-08-p102", "answers": false, "why": "noemt waarschuwing bij zwakke Nyon-accu, niet de tekst"}
+{"qid": "g-handl-08-p062", "candidate": "handl-08-p107", "answers": false, "why": "duwhulp en verlichting, melding niet genoemd"}
+{"qid": "g-handl-08-p062", "candidate": "handl-08-p138", "answers": false, "why": "foutoplossingen, melding niet genoemd"}
+{"qid": "g-handl-08-p062", "candidate": "handl-08-p154", "answers": false, "why": "accu inschakelen, melding niet genoemd"}
+{"qid": "g-handl-08-p163", "candidate": "handl-08-p019", "answers": false, "why": "gegevens aandrijfeenheid, geen netspanning oplader"}
+{"qid": "g-handl-08-p163", "candidate": "handl-08-p023", "answers": false, "why": "uitschakelen systeem, geen netspanning"}
+{"qid": "g-handl-08-p163", "candidate": "handl-08-p159", "answers": false, "why": "ingangsbereik 100-240 V, niet de 220 V-regel"}
+{"qid": "g-handl-08-p163", "candidate": "handl-08-p162", "answers": false, "why": "nominale spanning 230 V, geen 220 V genoemd"}
+{"qid": "g-handl-09-p001", "candidate": "handl-09-p002", "answers": false, "why": "veiligheidsregels, geen test van afgronddetectie"}
+{"qid": "g-handl-09-p001", "candidate": "handl-09-p013", "answers": false, "why": "barrière bij trap plaatsen, geen detectietest"}
+{"qid": "g-handl-09-p001", "candidate": "handl-09-p017", "answers": false, "why": "opladen en waterreservoir, geen trap"}
+{"qid": "g-handl-09-p001", "candidate": "handl-09-p019", "answers": false, "why": "kaart maken en schoonmaken, geen trap"}
+{"qid": "g-handl-09-p001", "candidate": "handl-09-p020", "answers": false, "why": "dweilen en pauzeren, geen trap"}
+{"qid": "g-handl-09-p001", "candidate": "handl-09-p029", "answers": false, "why": "storingen, geen test bij trap"}
+{"qid": "g-handl-09-p026", "candidate": "handl-09-p018", "answers": false, "why": "schoonmaakoplossing vullen, geen water aftappen"}
+{"qid": "g-handl-09-p026", "candidate": "handl-09-p019", "answers": false, "why": "schoonmaken starten, geen water aftappen"}
+{"qid": "g-handl-09-p031", "candidate": "handl-09-p005", "answers": false, "why": "veiligheidsregels, modus Niet storen ontbreekt"}
+{"qid": "g-handl-09-p031", "candidate": "handl-09-p027", "answers": false, "why": "andere storingen, modus Niet storen ontbreekt"}
+{"qid": "g-handl-09-p031", "candidate": "handl-09-p028", "answers": false, "why": "andere storingen, modus Niet storen ontbreekt"}
+{"qid": "g-handl-09-p031", "candidate": "handl-09-p030", "answers": false, "why": "zelfde storing, andere oorzaken; Niet storen ontbreekt"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p002", "answers": false, "why": "beschrijving onderdelen, geen fabriekstest"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p004", "answers": false, "why": "eerste gebruik en filter, geen koffieresten door fabriekstest"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p010", "answers": false, "why": "koffie zetten, geen fabriekstest"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p011", "answers": false, "why": "molen in fabriek ingesteld, niet dat tests resten achterlaten"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p012", "answers": false, "why": "sterkte en spoeling, geen fabriekstest"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p021", "answers": false, "why": "reiniging, geen fabriekstest"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p022", "answers": false, "why": "reiniging, geen fabriekstest"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p024", "answers": false, "why": "reiniging, geen fabriekstest"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p030", "answers": false, "why": "betekenis lampjes, geen fabriekstest"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p032", "answers": false, "why": "problemen met koffie, geen fabriekstest"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p033", "answers": false, "why": "problemen oplossen, geen fabriekstest"}
+{"qid": "g-handl-10-p003", "candidate": "handl-10-p035", "answers": false, "why": "technische gegevens, geen fabriekstest"}
+{"qid": "g-handl-10-p006", "candidate": "handl-10-p005", "answers": false, "why": "filterinstallatie, maar inhoud bakje niet genoemd"}
+{"qid": "g-handl-10-p006", "candidate": "handl-10-p007", "answers": false, "why": "filter vervangen, inhoud bakje niet genoemd"}
+{"qid": "g-handl-10-p006", "candidate": "handl-10-p008", "answers": false, "why": "waterhardheid en spoelen, inhoud bakje niet genoemd"}
+{"qid": "g-handl-10-p006", "candidate": "handl-10-p012", "answers": false, "why": "bakje van 100 ml voor spoeling, niet voor filter"}
+{"qid": "g-handl-10-p006", "candidate": "handl-10-p018", "answers": false, "why": "heet water, inhoud bakje niet genoemd"}
+{"qid": "g-handl-10-p006", "candidate": "handl-10-p027", "answers": false, "why": "bak van 2 liter voor ontkalken, niet voor filter"}
+{"qid": "g-handl-10-p006", "candidate": "handl-10-p031", "answers": false, "why": "betekenis lampjes, inhoud bakje niet genoemd"}
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p002", "answers": false, "why": "beschrijving onderdelen, geen aantal spoelingen"}
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p004", "answers": false, "why": "eerste gebruik en filter, geen aantal spoelingen"}
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p007", "answers": false, "why": "spoeling bij inschakelen, geen aantal na stilstand"}
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p009", "answers": false, "why": "3 spoelingen na lange stilstand, niet 2/3 na drie dagen"}
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p017", "answers": false, "why": "melkdranken en heet water, geen spoelingen"}
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p021", "answers": false, "why": "fabriekswaarden en reiniging, geen spoelingen"}
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p022", "answers": false, "why": "reiniging bakjes, geen spoelingen"}

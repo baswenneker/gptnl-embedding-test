@@ -1,0 +1,635 @@
+{"id": "g-cao-01-p095", "soort": "cao", "register": "formeel", "doc": "cao-01", "answer_span": "alleen op de bankrekening van de uitzendkracht"}
+{"id": "g-handl-01-p057", "soort": "handleiding", "register": "formeel", "doc": "handl-01", "answer_span": "De code is 125"}
+{"id": "g-polis-01-p006", "soort": "polis", "register": "formeel", "doc": "polis-01", "answer_span": "korting op reparaties van niet-gedekte schade"}
+{"id": "g-cao-02-p030", "soort": "cao", "register": "spreektaal", "doc": "cao-02", "answer_span": "3 aaneengesloten weken"}
+{"id": "g-handl-02-p036", "soort": "handleiding", "register": "spreektaal", "doc": "handl-02", "answer_span": "kort na afloop van het programma"}
+{"id": "g-polis-02-p006", "soort": "polis", "register": "spreektaal", "doc": "polis-02", "answer_span": "het huurdersbelang of eigenaarsbelang van verzekerde ook verzekerd"}
+{"id": "g-cao-03-p122", "soort": "cao", "register": "jargon", "doc": "cao-03", "answer_span": "HBO werk- en denkniveau"}
+{"id": "g-handl-03-p013", "soort": "handleiding", "register": "jargon", "doc": "handl-03", "answer_span": "eens per 76 uur"}
+{"id": "g-polis-03-p004", "soort": "polis", "register": "jargon", "doc": "polis-03", "answer_span": "door het gebruik van gezond verstand"}
+{"id": "g-cao-04-p044", "soort": "cao", "register": "formeel", "doc": "cao-04", "answer_span": "1,5 uur vrije tijd"}
+{"id": "g-handl-04-p003", "soort": "handleiding", "register": "formeel", "doc": "handl-04", "answer_span": "rechtsonder op het voorpaneel, in het infomenu (menu 3.1)"}
+{"id": "g-polis-04-p015", "soort": "polis", "register": "formeel", "doc": "polis-04", "answer_span": "maximaal 7 dagen"}
+{"id": "g-cao-05-p107", "soort": "cao", "register": "spreektaal", "doc": "cao-05", "answer_span": "in de 13 weken direct voorafgaand"}
+{"id": "g-handl-05-p090", "soort": "handleiding", "register": "spreektaal", "doc": "handl-05", "answer_span": "aanmelden met de SMA Grid Guard-code"}
+{"id": "g-polis-05-p010", "soort": "polis", "register": "spreektaal", "doc": "polis-05", "answer_span": "maximaal € 25.000,- per gebeurtenis"}
+{"id": "g-cao-06-p024", "soort": "cao", "register": "jargon", "doc": "cao-06", "answer_span": "het laagste en het hoogste bedrag in iedere salarisgroep"}
+{"id": "g-handl-06-p005", "soort": "handleiding", "register": "jargon", "doc": "handl-06", "answer_span": "Device/Upload new firmware"}
+{"id": "g-polis-06-p003", "soort": "polis", "register": "jargon", "doc": "polis-06", "answer_span": "Dan geldt wat in de clausule staat."}
+{"id": "g-cao-07-p162", "soort": "cao", "register": "formeel", "doc": "cao-07", "answer_span": "minimaal 2 jaar"}
+{"id": "g-handl-07-p002", "soort": "handleiding", "register": "formeel", "doc": "handl-07", "answer_span": "3 AAA batterijen"}
+{"id": "g-polis-07-p020", "soort": "polis", "register": "formeel", "doc": "polis-07", "answer_span": "Stichting MRT Rechtsbijstand"}
+{"id": "g-cao-01-p017", "soort": "cao", "register": "spreektaal", "doc": "cao-01", "answer_span": "kunnen ten gunste van de uitzendkracht afwijken van de fasesystematiek"}
+{"id": "g-handl-08-p088", "soort": "handleiding", "register": "spreektaal", "doc": "handl-08", "answer_span": "Het bedieningssysteem Nyon bestaat uit drie componenten"}
+{"id": "g-polis-08-p029", "soort": "polis", "register": "spreektaal", "doc": "polis-08", "answer_span": "de helft van deze second opinion kosten"}
+{"id": "g-cao-02-p084", "soort": "cao", "register": "jargon", "doc": "cao-02", "answer_span": "ten minste het wettelijke minimum (jeugd)loon"}
+{"id": "g-handl-09-p026", "soort": "handleiding", "register": "jargon", "doc": "handl-09", "answer_span": "Apparaat verhuizen"}
+{"id": "g-polis-09-p021", "soort": "polis", "register": "jargon", "doc": "polis-09", "answer_span": "€ 1,40 per maand"}
+{"id": "g-cao-03-p010", "soort": "cao", "register": "formeel", "doc": "cao-03", "answer_span": "vermenigvuldigd met 12 en gedeeld door 52 maal gemiddelde contractuele arbeidsduur"}
+{"id": "g-handl-10-p011", "soort": "handleiding", "register": "formeel", "doc": "handl-10", "answer_span": "2/3 spoelingen"}
+{"id": "g-polis-10-p023", "soort": "polis", "register": "formeel", "doc": "polis-10", "answer_span": "uiterlijk 31 januari 2026"}
+{"id": "g-cao-04-p054", "soort": "cao", "register": "spreektaal", "doc": "cao-04", "answer_span": "de cursustijd a 100% vergoeden"}
+{"id": "g-handl-11-p013", "soort": "handleiding", "register": "spreektaal", "doc": "handl-11", "answer_span": "gedurende 5 minuten"}
+{"id": "g-cao-05-p039", "soort": "cao", "register": "jargon", "doc": "cao-05", "answer_span": "van 1 juni tot en met 31 mei"}
+{"id": "g-handl-12-p005", "soort": "handleiding", "register": "jargon", "doc": "handl-12", "answer_span": "Ook enige tijd na het uitschakelen bestaat er nog een risico"}
+{"id": "g-polis-12-p045", "soort": "polis", "register": "jargon", "doc": "polis-12", "answer_span": "Nee. Aanvaarden betekent dat de begunstiging vaststaat."}
+{"id": "g-cao-06-p084", "soort": "cao", "register": "formeel", "doc": "cao-06", "answer_span": "overleg met de ondernemingsraad"}
+{"id": "g-handl-13-p007", "soort": "handleiding", "register": "formeel", "doc": "handl-13", "answer_span": "identiek zijn aan de oorspronkelijke banden"}
+{"id": "g-polis-13-p005", "soort": "polis", "register": "formeel", "doc": "polis-13", "answer_span": "een arts op basis van regulier medisch onderzoek heeft vastgesteld"}
+{"id": "g-cao-07-p038", "soort": "cao", "register": "spreektaal", "doc": "cao-07", "answer_span": "maximaal 4 werkdagen per kalenderjaar"}
+{"id": "g-handl-14-p013", "soort": "handleiding", "register": "spreektaal", "doc": "handl-14", "answer_span": "van voren gezien naar binnen draaien"}
+{"id": "g-polis-14-p043", "soort": "polis", "register": "spreektaal", "doc": "polis-14", "answer_span": "uiterlijk binnen 30 dagen"}
+{"id": "g-handl-01-p019", "soort": "handleiding", "register": "jargon", "doc": "handl-01", "answer_span": "met het laatste spoelwater"}
+{"id": "g-polis-01-p038", "soort": "polis", "register": "jargon", "doc": "polis-01", "answer_span": "jonger dan 3 jaar"}
+{"id": "g-cao-02-p045", "soort": "cao", "register": "formeel", "doc": "cao-02", "answer_span": "de Wet Meer Zekerheid voor flexwerkers"}
+{"id": "g-handl-02-p045", "soort": "handleiding", "register": "formeel", "doc": "handl-02", "answer_span": "De apparaatdeur is gesloten."}
+{"id": "g-polis-02-p052", "soort": "polis", "register": "formeel", "doc": "polis-02", "answer_span": "spullen die makkelijk nagemaakt kunnen worden, zoals horloges en tassen"}
+{"id": "g-cao-03-p113", "soort": "cao", "register": "spreektaal", "doc": "cao-03", "answer_span": "MBO-opleiding (opleiding tot Apothekersassistent)"}
+{"id": "g-handl-03-p016", "soort": "handleiding", "register": "spreektaal", "doc": "handl-03", "answer_span": "per balkje 20% vermogen"}
+{"id": "g-polis-03-p016", "soort": "polis", "register": "spreektaal", "doc": "polis-03", "answer_span": "Schade door vorst is dan niet verzekerd"}
+{"id": "g-cao-04-p083", "soort": "cao", "register": "jargon", "doc": "cao-04", "answer_span": "een schadevergoeding van € 25.000,--"}
+{"id": "g-handl-04-p012", "soort": "handleiding", "register": "jargon", "doc": "handl-04", "answer_span": "doorgaans niet verbruikt, maar slechts rondgepompt"}
+{"id": "g-polis-04-p007", "soort": "polis", "register": "jargon", "doc": "polis-04", "answer_span": "artikel 6:96 lid 5 en 6 BW"}
+{"id": "g-cao-05-p104", "soort": "cao", "register": "formeel", "doc": "cao-05", "answer_span": "ten minste het voor jou geldende wettelijke minimumloon"}
+{"id": "g-handl-05-p009", "soort": "handleiding", "register": "formeel", "doc": "handl-05", "answer_span": "volledig geleidend met elkaar verbonden en geaard zijn"}
+{"id": "g-polis-05-p033", "soort": "polis", "register": "formeel", "doc": "polis-05", "answer_span": "ZLM Verzekeringen, antwoordnummer 172, 4460 VB Goes"}
+{"id": "g-cao-06-p149", "soort": "cao", "register": "spreektaal", "doc": "cao-06", "answer_span": "431 - 480 punten"}
+{"id": "g-handl-06-p019", "soort": "handleiding", "register": "spreektaal", "doc": "handl-06", "answer_span": "3 keer rood; 1 keer langzaam, 2 keer kort"}
+{"id": "g-polis-06-p009", "soort": "polis", "register": "spreektaal", "doc": "polis-06", "answer_span": "maximaal 2.000 euro"}
+{"id": "g-cao-07-p070", "soort": "cao", "register": "jargon", "doc": "cao-07", "answer_span": "vakantietoeslag en eindejaarsuitkering"}
+{"id": "g-handl-07-p006", "soort": "handleiding", "register": "jargon", "doc": "handl-07", "answer_span": "een klein uitroepteken"}
+{"id": "g-polis-07-p025", "soort": "polis", "register": "jargon", "doc": "polis-07", "answer_span": "maximaal € 500,-"}
+{"id": "g-cao-01-p109", "soort": "cao", "register": "formeel", "doc": "cao-01", "answer_span": "vanaf het moment dat de nieuwe wet- en regelgeving in werking treedt"}
+{"id": "g-handl-08-p163", "soort": "handleiding", "register": "formeel", "doc": "handl-08", "answer_span": "220 V"}
+{"id": "g-polis-08-p008", "soort": "polis", "register": "formeel", "doc": "polis-08", "answer_span": "de behandeldatum"}
+{"id": "g-cao-02-p103", "soort": "cao", "register": "spreektaal", "doc": "cao-02", "answer_span": "een oproepovereenkomst"}
+{"id": "g-handl-09-p014", "soort": "handleiding", "register": "spreektaal", "doc": "handl-09", "answer_span": "de onderste 14 cm"}
+{"id": "g-polis-09-p048", "soort": "polis", "register": "spreektaal", "doc": "polis-09", "answer_span": "mag deze zorg ook worden verleend door een doktersassistente"}
+{"id": "g-cao-03-p078", "soort": "cao", "register": "jargon", "doc": "cao-03", "answer_span": "uiterlijk binnen een termijn van 6 weken"}
+{"id": "g-handl-10-p016", "soort": "handleiding", "register": "jargon", "doc": "handl-10", "answer_span": "de extractieknop (E5)"}
+{"id": "g-polis-10-p013", "soort": "polis", "register": "jargon", "doc": "polis-10", "answer_span": "8 jaar"}
+{"id": "g-cao-04-p061", "soort": "cao", "register": "formeel", "doc": "cao-04", "answer_span": "het tweevoudige van het jaarinkomen"}
+{"id": "g-handl-11-p039", "soort": "handleiding", "register": "formeel", "doc": "handl-11", "answer_span": "ongeveer twee à drie jaar en/of 500 cycli"}
+{"id": "g-polis-11-p015", "soort": "polis", "register": "formeel", "doc": "polis-11", "answer_span": "90% van het op dat tijdstip verzekerde bedrag"}
+{"id": "g-cao-05-p019", "soort": "cao", "register": "spreektaal", "doc": "cao-05", "answer_span": "maximaal 6 aaneengesloten nachtdiensten"}
+{"id": "g-handl-12-p069", "soort": "handleiding", "register": "spreektaal", "doc": "handl-12", "answer_span": "een luchtspleet van minstens 4 mm"}
+{"id": "g-polis-12-p043", "soort": "polis", "register": "spreektaal", "doc": "polis-12", "answer_span": "niet eerder dan op de 1e dag van de volgende maand"}
+{"id": "g-cao-06-p193", "soort": "cao", "register": "jargon", "doc": "cao-06", "answer_span": "de ROM"}
+{"id": "g-handl-13-p044", "soort": "handleiding", "register": "jargon", "doc": "handl-13", "answer_span": "de kentekenplaatverlichting"}
+{"id": "g-polis-13-p036", "soort": "polis", "register": "jargon", "doc": "polis-13", "answer_span": "minstens 2 maanden voor de wijzigingsdatum"}
+{"id": "g-cao-07-p159", "soort": "cao", "register": "formeel", "doc": "cao-07", "answer_span": "voor 12.00 uur"}
+{"id": "g-handl-14-p002", "soort": "handleiding", "register": "formeel", "doc": "handl-14", "answer_span": "euro 500"}
+{"id": "g-polis-14-p022", "soort": "polis", "register": "formeel", "doc": "polis-14", "answer_span": "vaste-VoIP- en mobiele telefonie"}
+{"id": "g-cao-01-p039", "soort": "cao", "register": "spreektaal", "doc": "cao-01", "answer_span": "voor aanvang van de werkzaamheden"}
+{"id": "g-handl-01-p022", "soort": "handleiding", "register": "spreektaal", "doc": "handl-01", "answer_span": "boven 55 °C"}
+{"id": "g-polis-01-p033", "soort": "polis", "register": "spreektaal", "doc": "polis-01", "answer_span": "€ 400"}
+{"id": "g-cao-02-p096", "soort": "cao", "register": "jargon", "doc": "cao-02", "answer_span": "overeenkomstig het overeengekomen aantal uren"}
+{"id": "g-handl-02-p008", "soort": "handleiding", "register": "jargon", "doc": "handl-02", "answer_span": "minstens 5 cm"}
+{"id": "g-polis-02-p051", "soort": "polis", "register": "jargon", "doc": "polis-02", "answer_span": "een woonhuisverzekering"}
+{"id": "g-cao-03-p115", "soort": "cao", "register": "formeel", "doc": "cao-03", "answer_span": "farmaceutische patiëntenzorg en medicatieveiligheid"}
+{"id": "g-handl-03-p038", "soort": "handleiding", "register": "formeel", "doc": "handl-03", "answer_span": "de hoofdwaterkraan"}
+{"id": "g-polis-03-p014", "soort": "polis", "register": "formeel", "doc": "polis-03", "answer_span": "artikel 3.2"}
+{"id": "g-cao-04-p017", "soort": "cao", "register": "spreektaal", "doc": "cao-04", "answer_span": "in het voorafgaande kalenderjaar"}
+{"id": "g-handl-04-p061", "soort": "handleiding", "register": "spreektaal", "doc": "handl-04", "answer_span": "Antivriesvloeistof, bijv. ethanol of glycol vermengd met water"}
+{"id": "g-polis-04-p025", "soort": "polis", "register": "spreektaal", "doc": "polis-04", "answer_span": "binnen drie jaar"}
+{"id": "g-cao-05-p055", "soort": "cao", "register": "jargon", "doc": "cao-05", "answer_span": "voor 07.00 uur"}
+{"id": "g-handl-05-p031", "soort": "handleiding", "register": "jargon", "doc": "handl-05", "answer_span": "8 mm tot 13 mm"}
+{"id": "g-polis-05-p028", "soort": "polis", "register": "jargon", "doc": "polis-05", "answer_span": "de plaatselijke Deken van de Orde van Advocaten"}
+{"id": "g-cao-06-p189", "soort": "cao", "register": "formeel", "doc": "cao-06", "answer_span": "Vereniging FME"}
+{"id": "g-handl-06-p020", "soort": "handleiding", "register": "formeel", "doc": "handl-06", "answer_span": "Laadpunt start op"}
+{"id": "g-polis-06-p015", "soort": "polis", "register": "formeel", "doc": "polis-06", "answer_span": "dit eigen risico én uw maximale eigen bijdrage"}
+{"id": "g-cao-07-p082", "soort": "cao", "register": "spreektaal", "doc": "cao-07", "answer_span": "op 31 december 2009"}
+{"id": "g-handl-07-p013", "soort": "handleiding", "register": "spreektaal", "doc": "handl-07", "answer_span": "de kamertemperatuur geschiedenis"}
+{"id": "g-polis-07-p008", "soort": "polis", "register": "spreektaal", "doc": "polis-07", "answer_span": "altijd met een tweede slot worden vastgemaakt"}
+{"id": "g-cao-01-p035", "soort": "cao", "register": "jargon", "doc": "cao-01", "answer_span": "één jaar of minder"}
+{"id": "g-handl-08-p062", "soort": "handleiding", "register": "jargon", "doc": "handl-08", "answer_span": "Met fiets verbinden"}
+{"id": "g-polis-08-p034", "soort": "polis", "register": "jargon", "doc": "polis-08", "answer_span": "twee jaar"}
+{"id": "g-handl-09-p030", "soort": "handleiding", "register": "formeel", "doc": "handl-09", "answer_span": "zelfstandig terug te laten keren naar het OMNI-station"}
+{"id": "g-polis-09-p136", "soort": "polis", "register": "formeel", "doc": "polis-09", "answer_span": "Als wij u toestemming geven om naar een bepaalde zorgaanbieder of instelling"}
+{"id": "g-handl-10-p003", "soort": "handleiding", "register": "spreektaal", "doc": "handl-10", "answer_span": "het gevolg van de tests van de werking in de fabriek"}
+{"id": "g-polis-10-p014", "soort": "polis", "register": "spreektaal", "doc": "polis-10", "answer_span": "De opzegtermijn is één maand"}
+{"id": "g-handl-11-p009", "soort": "handleiding", "register": "jargon", "doc": "handl-11", "answer_span": "ACCESS POINT OK"}
+{"id": "g-polis-11-p003", "soort": "polis", "register": "jargon", "doc": "polis-11", "answer_span": "in gelijke delen"}
+{"id": "g-handl-12-p026", "soort": "handleiding", "register": "formeel", "doc": "handl-12", "answer_span": "minstens 10°C hoger"}
+{"id": "g-polis-12-p056", "soort": "polis", "register": "formeel", "doc": "polis-12", "answer_span": "als met de uitkering (een deel van) de schuld wordt afgelost"}
+{"id": "g-handl-13-p040", "soort": "handleiding", "register": "spreektaal", "doc": "handl-13", "answer_span": "één of meerdere gloeilampen aan de betreffende defect zijn"}
+{"id": "g-polis-13-p037", "soort": "polis", "register": "spreektaal", "doc": "polis-13", "answer_span": "tot 2 maanden na de datum van ons wijzigingsbericht"}
+{"id": "g-handl-14-p005", "soort": "handleiding", "register": "jargon", "doc": "handl-14", "answer_span": "een slang van achteren naar voren worden aangelegd"}
+{"id": "g-polis-14-p018", "soort": "polis", "register": "jargon", "doc": "polis-14", "answer_span": "voor het inschakelen van een adviseur"}
+{"id": "g-handl-01-p023", "soort": "handleiding", "register": "formeel", "doc": "handl-01", "answer_span": "bij de volgende wasbeurt krimpen of afgeven"}
+{"id": "g-polis-01-p035", "soort": "polis", "register": "formeel", "doc": "polis-01", "answer_span": "Allrisk autoverzekering"}
+{"id": "g-handl-02-p050", "soort": "handleiding", "register": "spreektaal", "doc": "handl-02", "answer_span": "na elke afwasbeurt"}
+{"id": "g-polis-02-p044", "soort": "polis", "register": "spreektaal", "doc": "polis-02", "answer_span": "eerst een beroep te doen op de garantie"}
+{"id": "g-handl-03-p031", "soort": "handleiding", "register": "jargon", "doc": "handl-03", "answer_span": "2 keer per jaar"}
+{"id": "g-polis-03-p030", "soort": "polis", "register": "jargon", "doc": "polis-03", "answer_span": "verschil tussen de verkoopwaarde van de woning direct voor en direct na"}
+{"id": "g-handl-04-p019", "soort": "handleiding", "register": "formeel", "doc": "handl-04", "answer_span": "keert de ventilatiesnelheid terug naar de normale instelling"}
+{"id": "g-polis-04-p038", "soort": "polis", "register": "formeel", "doc": "polis-04", "answer_span": "niet binnen twee werkdagen"}
+{"id": "g-handl-05-p077", "soort": "handleiding", "register": "spreektaal", "doc": "handl-05", "answer_span": "met een ampèremeettang"}
+{"id": "g-polis-05-p003", "soort": "polis", "register": "spreektaal", "doc": "polis-05", "answer_span": "alleen als hun aansprakelijkheid niet wordt verzekerd door een andere verzekering"}
+{"id": "g-handl-06-p004", "soort": "handleiding", "register": "jargon", "doc": "handl-06", "answer_span": "ernstig of dodelijk letsel tot gevolg zal hebben"}
+{"id": "g-polis-06-p028", "soort": "polis", "register": "jargon", "doc": "polis-06", "answer_span": "kopie van het trouwboekje meesturen, of een uittreksel uit de burgerlijke stand"}
+{"id": "g-handl-07-p016", "soort": "handleiding", "register": "formeel", "doc": "handl-07", "answer_span": "aanbevelingen van Europese milieuorganisaties"}
+{"id": "g-polis-07-p019", "soort": "polis", "register": "formeel", "doc": "polis-07", "answer_span": "tot maximaal € 100,-"}
+{"id": "g-handl-08-p151", "soort": "handleiding", "register": "spreektaal", "doc": "handl-08", "answer_span": "de contacten van de vrije aansluiting met de meegeleverde afdekkap 10 af"}
+{"id": "g-polis-08-p038", "soort": "polis", "register": "spreektaal", "doc": "polis-08", "answer_span": "telt mee voor de maximale vergoeding per verzekeringsjaar"}
+{"id": "g-handl-09-p031", "soort": "handleiding", "register": "jargon", "doc": "handl-09", "answer_span": "modus Niet storen"}
+{"id": "g-polis-09-p128", "soort": "polis", "register": "jargon", "doc": "polis-09", "answer_span": "maximaal 30 dagen"}
+{"id": "g-handl-10-p025", "soort": "handleiding", "register": "formeel", "doc": "handl-10", "answer_span": "ongeveer 5 minuten"}
+{"id": "g-polis-10-p063", "soort": "polis", "register": "formeel", "doc": "polis-10", "answer_span": "binnen 1 jaar na het ongeval"}
+{"id": "g-handl-11-p016", "soort": "handleiding", "register": "spreektaal", "doc": "handl-11", "answer_span": "Vervang in dat geval de printrol en druk de rapporten opnieuw af"}
+{"id": "g-polis-11-p014", "soort": "polis", "register": "spreektaal", "doc": "polis-11", "answer_span": "tot maximaal € 3.768 per overlijden"}
+{"id": "g-handl-12-p039", "soort": "handleiding", "register": "jargon", "doc": "handl-12", "answer_span": "Email wordt bij zeer hoge temperaturen ingebrand"}
+{"id": "g-polis-12-p010", "soort": "polis", "register": "jargon", "doc": "polis-12", "answer_span": "minimaal 18 jaar"}
+{"id": "g-handl-13-p032", "soort": "handleiding", "register": "formeel", "doc": "handl-13", "answer_span": "wordt het instrumentenpaneel uitgeschakeld"}
+{"id": "g-polis-13-p035", "soort": "polis", "register": "formeel", "doc": "polis-13", "answer_span": "tot 3 maanden na de datum van ons wijzigingsbericht"}
+{"id": "g-handl-14-p020", "soort": "handleiding", "register": "spreektaal", "doc": "handl-14", "answer_span": "om de 20 bedrijfsuren"}
+{"id": "g-polis-14-p008", "soort": "polis", "register": "spreektaal", "doc": "polis-14", "answer_span": "inschakeling van een extern callcenter"}
+{"id": "g-handl-01-p051", "soort": "handleiding", "register": "jargon", "doc": "handl-01", "answer_span": "kan de slang tot 2,5 m worden verlengd"}
+{"id": "g-polis-01-p051", "soort": "polis", "register": "jargon", "doc": "polis-01", "answer_span": "binnen een uur te repareren"}
+{"id": "g-handl-02-p055", "soort": "handleiding", "register": "formeel", "doc": "handl-02", "answer_span": "Zeven zijn vuil of verstopt"}
+{"id": "g-polis-02-p023", "soort": "polis", "register": "formeel", "doc": "polis-02", "answer_span": "schade door dieren die onverwachts de woning binnenkomen, zoals een vogel"}
+{"id": "g-handl-03-p004", "soort": "handleiding", "register": "spreektaal", "doc": "handl-03", "answer_span": "de fabrikant zelf, zijn dealer of vergelijkbare bekwame personen"}
+{"id": "g-polis-03-p034", "soort": "polis", "register": "spreektaal", "doc": "polis-03", "answer_span": "Dan geldt alleen het hoogste eigen risico"}
+{"id": "g-handl-04-p055", "soort": "handleiding", "register": "jargon", "doc": "handl-04", "answer_span": "van constant groen nu constant rood gaat branden"}
+{"id": "g-polis-04-p026", "soort": "polis", "register": "jargon", "doc": "polis-04", "answer_span": "als de kosten van rechtsbijstand het financieel belang van verzekerde overstijgen"}
+{"id": "g-handl-05-p083", "soort": "handleiding", "register": "formeel", "doc": "handl-05", "answer_span": "De voeding aan de DC-ingang van de omvormer is niet voldoende"}
+{"id": "g-polis-05-p030", "soort": "polis", "register": "formeel", "doc": "polis-05", "answer_span": "21 dagen"}
+{"id": "g-handl-06-p011", "soort": "handleiding", "register": "spreektaal", "doc": "handl-06", "answer_span": "5 x 4 mm2"}
+{"id": "g-polis-06-p002", "soort": "polis", "register": "spreektaal", "doc": "polis-06", "answer_span": "op het moment dat het conflict is ontstaan"}
+{"id": "g-handl-07-p011", "soort": "handleiding", "register": "jargon", "doc": "handl-07", "answer_span": "in alle periodes die dit gebruiken"}
+{"id": "g-polis-07-p032", "soort": "polis", "register": "jargon", "doc": "polis-07", "answer_span": "maximaal 1 jaar oud"}
+{"id": "g-handl-08-p038", "soort": "handleiding", "register": "formeel", "doc": "handl-08", "answer_span": "Daalt de snelheid onder 25/45 km/h"}
+{"id": "g-polis-08-p005", "soort": "polis", "register": "formeel", "doc": "polis-08", "answer_span": "AGILA Haustierversicherung AG"}
+{"id": "g-handl-09-p001", "soort": "handleiding", "register": "spreektaal", "doc": "handl-09", "answer_span": "dat het deze afgrond detecteert zonder over de rand te vallen"}
+{"id": "g-polis-09-p123", "soort": "polis", "register": "spreektaal", "doc": "polis-09", "answer_span": "zolang u hierop bent aangewezen en zolang u bij ons bent verzekerd"}
+{"id": "g-handl-10-p013", "soort": "handleiding", "register": "jargon", "doc": "handl-10", "answer_span": "door de drank Hot water (heet water) te bereiden"}
+{"id": "g-polis-10-p052", "soort": "polis", "register": "jargon", "doc": "polis-10", "answer_span": "orthopedisch(e) schoenmaker(ij) (SEMH-OSB) of werkplaats (SEMH-OIM)"}
+{"id": "g-handl-11-p021", "soort": "handleiding", "register": "formeel", "doc": "handl-11", "answer_span": "kan per acquirer en betaalkaart verschillen"}
+{"id": "g-polis-11-p018", "soort": "polis", "register": "formeel", "doc": "polis-11", "answer_span": "drie maanden of langer"}
+{"id": "g-handl-12-p014", "soort": "handleiding", "register": "spreektaal", "doc": "handl-12", "answer_span": "daalt de temperatuur na ca. 20 minuten tot ca. 250°C"}
+{"id": "g-polis-12-p016", "soort": "polis", "register": "spreektaal", "doc": "polis-12", "answer_span": "Over de hele wereld"}
+{"id": "g-handl-13-p014", "soort": "handleiding", "register": "jargon", "doc": "handl-13", "answer_span": "max. 40 kg voor incidenteel gebruik"}
+{"id": "g-polis-13-p053", "soort": "polis", "register": "jargon", "doc": "polis-13", "answer_span": "NN Group of bedrijfsonderdelen van Nationale-Nederlanden"}
+{"id": "g-handl-14-p027", "soort": "handleiding", "register": "formeel", "doc": "handl-14", "answer_span": "niet langer dan 5-6 jaar"}
+{"id": "g-polis-14-p024", "soort": "polis", "register": "formeel", "doc": "polis-14", "answer_span": "de kosten voor u van de frauduleuze gesprekken"}
+{"id": "g-polis-11-p013", "soort": "polis", "register": "jargon", "doc": "polis-11", "answer_span": "binnen drie maanden"}
+{"id": "g-polis-25-p002", "soort": "polis", "register": "formeel", "doc": "polis-25", "answer_span": "maximumdagloon vermenigvuldigd met 261"}
+{"id": "g-polis-25-p017", "soort": "polis", "register": "spreektaal", "doc": "polis-25", "answer_span": "het gebied niet op tijd kon verlaten of vermijden"}
+{"id": "g-polis-25-p022", "soort": "polis", "register": "jargon", "doc": "polis-25", "answer_span": "u zorgt voor de re-integratie van de (ex-)werknemer"}
+{"id": "g-polis-25-p027", "soort": "polis", "register": "formeel", "doc": "polis-25", "answer_span": "betaalt u ons de uitkering (of een deel ervan) terug"}
+{"id": "g-polis-25-p001", "soort": "polis", "register": "spreektaal", "doc": "polis-25", "answer_span": "Het Nederlandse bijkantoor staat in Hoofddorp"}
+{"id": "g-handl-16-p014", "soort": "handleiding", "register": "spreektaal", "doc": "handl-16", "answer_span": "~ 2 seconden ingedrukt totdat u een pieptoon hoort"}
+{"id": "g-handl-16-p018", "soort": "handleiding", "register": "jargon", "doc": "handl-16", "answer_span": "ten minste elke 2 jaar"}
+{"id": "g-handl-16-p004", "soort": "handleiding", "register": "formeel", "doc": "handl-16", "answer_span": "personeel dat door Otolift is opgeleid"}
+{"id": "g-handl-16-p019", "soort": "handleiding", "register": "spreektaal", "doc": "handl-16", "answer_span": "één C2032-knoopcelbatterij"}
+{"id": "g-handl-16-p002", "soort": "handleiding", "register": "jargon", "doc": "handl-16", "answer_span": "kan niet verantwoordelijk worden gehouden voor persoonlijk letsel"}
+{"id": "g-pers-22-p003", "soort": "personeel", "register": "jargon", "doc": "pers-22", "answer_span": "VCA** en de Safety Culture Ladder (SCL)"}
+{"id": "g-pers-22-p014", "soort": "personeel", "register": "formeel", "doc": "pers-22", "answer_span": "LMRA (laatste minuut risicoinventarisatie)"}
+{"id": "g-pers-22-p025", "soort": "personeel", "register": "spreektaal", "doc": "pers-22", "answer_span": "dient de kleding gewassen of vervangen te worden"}
+{"id": "g-pers-22-p010", "soort": "personeel", "register": "jargon", "doc": "pers-22", "answer_span": "Digitaal Veiligheidspaspoort uitgegeven door RailAlert"}
+{"id": "g-pers-22-p036", "soort": "personeel", "register": "formeel", "doc": "pers-22", "answer_span": "een omstandigheid is die extra zorgvuldigheid vereist"}
+{"id": "g-cao-16-p012", "soort": "cao", "register": "formeel", "doc": "cao-16", "answer_span": "58 jaar en ouder"}
+{"id": "g-cao-16-p009", "soort": "cao", "register": "spreektaal", "doc": "cao-16", "answer_span": "maximaal 100 overuren"}
+{"id": "g-cao-16-p004", "soort": "cao", "register": "jargon", "doc": "cao-16", "answer_span": "116 uur"}
+{"id": "g-cao-16-p023", "soort": "cao", "register": "formeel", "doc": "cao-16", "answer_span": "vijf jaar"}
+{"id": "g-cao-16-p022", "soort": "cao", "register": "spreektaal", "doc": "cao-16", "answer_span": "minimaal 2 uur per keer"}
+{"id": "g-voorw-02-p023", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-02", "answer_span": "Wij mogen dat uitsluitend doen op basis van een of meer redenen"}
+{"id": "g-voorw-02-p002", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-02", "answer_span": "groter dan 3 x 80 Ampère"}
+{"id": "g-voorw-02-p015", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-02", "answer_span": "nadat wij expliciet hebben ingestemd met uw verzoek tot verrekening"}
+{"id": "g-voorw-02-p025", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-02", "answer_span": "eigendom van de Distributiesysteembeheerder"}
+{"id": "g-voorw-02-p007", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-02", "answer_span": "variabele Tarieven"}
+{"id": "g-polis-24-p022", "soort": "polis", "register": "jargon", "doc": "polis-24", "answer_span": "onze Gebeurtenissenadministratie en ons Intern Verwijzingsregister (IVR)"}
+{"id": "g-polis-24-p013", "soort": "polis", "register": "formeel", "doc": "polis-24", "answer_span": "tot 6 maanden na ontdekking"}
+{"id": "g-polis-24-p017", "soort": "polis", "register": "spreektaal", "doc": "polis-24", "answer_span": "meer dan 10% van uw personeel"}
+{"id": "g-polis-24-p018", "soort": "polis", "register": "jargon", "doc": "polis-24", "answer_span": "binnen 30 dagen"}
+{"id": "g-polis-24-p004", "soort": "polis", "register": "formeel", "doc": "polis-24", "answer_span": "via het meldloket averoverzuim.nl"}
+{"id": "g-handl-21-p018", "soort": "handleiding", "register": "formeel", "doc": "handl-21", "answer_span": "vervalt de garantie"}
+{"id": "g-handl-21-p008", "soort": "handleiding", "register": "spreektaal", "doc": "handl-21", "answer_span": "minimum doorsnede van 2,5 mm²"}
+{"id": "g-handl-21-p010", "soort": "handleiding", "register": "jargon", "doc": "handl-21", "answer_span": "door de drukschakelaar uitgeschakeld"}
+{"id": "g-handl-21-p016", "soort": "handleiding", "register": "formeel", "doc": "handl-21", "answer_span": "het gaat om glycerine"}
+{"id": "g-handl-21-p002", "soort": "handleiding", "register": "spreektaal", "doc": "handl-21", "answer_span": "klasse FFP 2 of hoger"}
+{"id": "g-pers-05-p016", "soort": "personeel", "register": "spreektaal", "doc": "pers-05", "answer_span": "niet toegestaan tenzij er een legitieme reden is"}
+{"id": "g-pers-05-p011", "soort": "personeel", "register": "jargon", "doc": "pers-05", "answer_span": "Take Care"}
+{"id": "g-pers-05-p006", "soort": "personeel", "register": "formeel", "doc": "pers-05", "answer_span": "het beleid en de gedragscode van Ballast Nedam"}
+{"id": "g-pers-05-p015", "soort": "personeel", "register": "spreektaal", "doc": "pers-05", "answer_span": "Een voordeel hoeft geen financiële waarde te hebben"}
+{"id": "g-pers-05-p003", "soort": "personeel", "register": "jargon", "doc": "pers-05", "answer_span": "Gedragscode voor Onderaannemers en Leveranciers (Deelcode 1)"}
+{"id": "g-pers-20-p014", "soort": "personeel", "register": "jargon", "doc": "pers-20", "answer_span": "minimaal klasse 2"}
+{"id": "g-pers-20-p011", "soort": "personeel", "register": "formeel", "doc": "pers-20", "answer_span": "attesten van wettelijke controles"}
+{"id": "g-pers-20-p026", "soort": "personeel", "register": "spreektaal", "doc": "pers-20", "answer_span": "2268 kg (5000 lb) per gezekerde werknemer"}
+{"id": "g-pers-20-p030", "soort": "personeel", "register": "jargon", "doc": "pers-20", "answer_span": "Eén keer per jaar"}
+{"id": "g-pers-20-p002", "soort": "personeel", "register": "formeel", "doc": "pers-20", "answer_span": "binnen 24 uur"}
+{"id": "g-pers-11-p013", "soort": "personeel", "register": "formeel", "doc": "pers-11", "answer_span": "of publicatie op persoonlijke titel of namens OGVO gedaan wordt"}
+{"id": "g-pers-11-p014", "soort": "personeel", "register": "spreektaal", "doc": "pers-11", "answer_span": "Het is medewerkers niet toegestaan"}
+{"id": "g-pers-11-p012", "soort": "personeel", "register": "jargon", "doc": "pers-11", "answer_span": "bekende én beveiligde draadloze netwerken"}
+{"id": "g-pers-11-p002", "soort": "personeel", "register": "formeel", "doc": "pers-11", "answer_span": "ook voor uitzendkrachten, stagiaires, LIO’s en tijdelijke werknemers"}
+{"id": "g-pers-11-p017", "soort": "personeel", "register": "spreektaal", "doc": "pers-11", "answer_span": "op basis van steekproefsgewijze content-filtering"}
+{"id": "g-pers-26-p020", "soort": "personeel", "register": "spreektaal", "doc": "pers-26", "answer_span": "volgens de regels van het ADR"}
+{"id": "g-pers-26-p006", "soort": "personeel", "register": "jargon", "doc": "pers-26", "answer_span": "testrapporten, interne controlerapporten, keuringsverslagen"}
+{"id": "g-pers-26-p023", "soort": "personeel", "register": "formeel", "doc": "pers-26", "answer_span": "dat je je CO2-uitstoot ook publiceert"}
+{"id": "g-pers-26-p003", "soort": "personeel", "register": "spreektaal", "doc": "pers-26", "answer_span": "organisaties als Fira of Ecovadis"}
+{"id": "g-pers-26-p013", "soort": "personeel", "register": "jargon", "doc": "pers-26", "answer_span": "tenzij de werknemer daar uitdrukkelijke toestemming voor heeft gegeven"}
+{"id": "g-pers-28-p008", "soort": "personeel", "register": "jargon", "doc": "pers-28", "answer_span": "temperatuur, inrichting werkplek, overzichtelijkheid, verlichting"}
+{"id": "g-pers-28-p011", "soort": "personeel", "register": "formeel", "doc": "pers-28", "answer_span": "een schriftelijk verslag"}
+{"id": "g-pers-28-p009", "soort": "personeel", "register": "spreektaal", "doc": "pers-28", "answer_span": "het tegengaan van zwangerschapsdiscriminatie"}
+{"id": "g-pers-28-p012", "soort": "personeel", "register": "jargon", "doc": "pers-28", "answer_span": "zo snel mogelijk bij aanvang van de werkzaamheden"}
+{"id": "g-pers-28-p016", "soort": "personeel", "register": "formeel", "doc": "pers-28", "answer_span": "Een personeelsmanager, leidinggevende, OR-lid of bedrijfsarts"}
+{"id": "g-voorw-05-p004", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-05", "answer_span": "het register van de AFM"}
+{"id": "g-voorw-05-p057", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-05", "answer_span": "kan jouw ex-partner geen gebruikmaken van de verhuisregeling"}
+{"id": "g-voorw-05-p046", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-05", "answer_span": "Als er eerder een bod komt"}
+{"id": "g-voorw-05-p026", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-05", "answer_span": "Jouw huis verhuren mag niet"}
+{"id": "g-voorw-05-p063", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-05", "answer_span": "eindigt na 24 maanden"}
+{"id": "g-handl-25-p018", "soort": "handleiding", "register": "spreektaal", "doc": "handl-25", "answer_span": "de manchet te strak of te los is aangebracht"}
+{"id": "g-handl-25-p020", "soort": "handleiding", "register": "jargon", "doc": "handl-25", "answer_span": "systolisch 50-280 mmHg"}
+{"id": "g-handl-25-p015", "soort": "handleiding", "register": "formeel", "doc": "handl-25", "answer_span": "≥ 180"}
+{"id": "g-handl-25-p010", "soort": "handleiding", "register": "spreektaal", "doc": "handl-25", "answer_span": "Als de uurweergave 12 h is ingesteld"}
+{"id": "g-handl-25-p019", "soort": "handleiding", "register": "jargon", "doc": "handl-25", "answer_span": "ca. 700 metingen"}
+{"id": "g-polis-26-p002", "soort": "polis", "register": "jargon", "doc": "polis-26", "answer_span": "Dan vindt u een toelichting in de begrippenlijst"}
+{"id": "g-polis-26-p007", "soort": "polis", "register": "formeel", "doc": "polis-26", "answer_span": "langer dan zes uur achter elkaar"}
+{"id": "g-polis-26-p009", "soort": "polis", "register": "spreektaal", "doc": "polis-26", "answer_span": "alleen dekking als er sporen van braak zijn"}
+{"id": "g-polis-26-p001", "soort": "polis", "register": "jargon", "doc": "polis-26", "answer_span": "is dat geregeld in de Branchevoorwaarden"}
+{"id": "g-polis-26-p010", "soort": "polis", "register": "formeel", "doc": "polis-26", "answer_span": "maximaal 100% van het verzekerd bedrag"}
+{"id": "g-voorw-04-p004", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-04", "answer_span": "vanaf een niet-SEPA IBAN bankrekening"}
+{"id": "g-voorw-04-p010", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-04", "answer_span": "betalen wij de Card-bijdrage voor de rest van het jaar terug"}
+{"id": "g-voorw-04-p019", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-04", "answer_span": "U kunt een betaling niet betwisten met als reden dat een Acceptant"}
+{"id": "g-voorw-04-p009", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-04", "answer_span": "moet u telefonisch aan ons melden"}
+{"id": "g-voorw-04-p015", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-04", "answer_span": "De opslag is 2%"}
+{"id": "g-pers-24-p030", "soort": "personeel", "register": "spreektaal", "doc": "pers-24", "answer_span": "de meest recente versie GLOBALGAP"}
+{"id": "g-pers-24-p024", "soort": "personeel", "register": "jargon", "doc": "pers-24", "answer_span": "maximaal 60 (zestig) werkdagen"}
+{"id": "g-pers-24-p023", "soort": "personeel", "register": "formeel", "doc": "pers-24", "answer_span": "als de lading akkoord is bevonden door de betreffende controleur"}
+{"id": "g-pers-24-p014", "soort": "personeel", "register": "spreektaal", "doc": "pers-24", "answer_span": "Van overmacht van de leverancier is geen sprake bij gebrek aan personeel"}
+{"id": "g-pers-24-p009", "soort": "personeel", "register": "jargon", "doc": "pers-24", "answer_span": "zal geen goederen voorzien van enig merk toebehorend aan Hoogvliet aan derden"}
+{"id": "g-voorw-09-p009", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-09", "answer_span": "vóór de eerste van de maand"}
+{"id": "g-voorw-09-p007", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-09", "answer_span": "vanaf het moment dat de huurovereenkomst ingaat"}
+{"id": "g-voorw-09-p001", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-09", "answer_span": "Dan geldt wat er in uw huurovereenkomst staat"}
+{"id": "g-voorw-09-p010", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-09", "answer_span": "3 maanden achter elkaar"}
+{"id": "g-voorw-09-p021", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-09", "answer_span": "tussen 8.00 en 18.00 uur"}
+{"id": "g-voorw-07-p041", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-07", "answer_span": "de gezamenlijke termijnbedragen die u zonder de opzegging nog zou moeten betalen"}
+{"id": "g-voorw-07-p024", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-07", "answer_span": "Dan kan schade op u worden verhaald"}
+{"id": "g-voorw-07-p049", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-07", "answer_span": "maximaal €3.000 per geschil"}
+{"id": "g-voorw-07-p025", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-07", "answer_span": "maar één keer de eigen bijdrage"}
+{"id": "g-voorw-07-p033", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-07", "answer_span": "op naam van de leasemaatschappij"}
+{"id": "g-polis-15-p028", "soort": "polis", "register": "spreektaal", "doc": "polis-15", "answer_span": "Derhalve is onder andere geen brand: schade ontstaan door hitte zonder vlammen"}
+{"id": "g-polis-15-p022", "soort": "polis", "register": "jargon", "doc": "polis-15", "answer_span": "maximaal € 1.000,– inclusief BTW"}
+{"id": "g-polis-15-p006", "soort": "polis", "register": "formeel", "doc": "polis-15", "answer_span": "vanaf € 20.000,– inclusief BTW en BPM"}
+{"id": "g-polis-15-p014", "soort": "polis", "register": "spreektaal", "doc": "polis-15", "answer_span": "Eventuele premieverhogingen worden in mindering gebracht op de schade-uitkering"}
+{"id": "g-polis-15-p012", "soort": "polis", "register": "jargon", "doc": "polis-15", "answer_span": "dat in Nederland is gevestigd"}
+{"id": "g-polis-16-p006", "soort": "polis", "register": "jargon", "doc": "polis-16", "answer_span": "U mag dus niet zelf hulp inschakelen"}
+{"id": "g-polis-16-p027", "soort": "polis", "register": "formeel", "doc": "polis-16", "answer_span": "binnen 2 maanden nadat wij dit hebben ontdekt"}
+{"id": "g-polis-16-p030", "soort": "polis", "register": "spreektaal", "doc": "polis-16", "answer_span": "2 jaar of later nadat de NHT heeft beslist"}
+{"id": "g-polis-16-p041", "soort": "polis", "register": "jargon", "doc": "polis-16", "answer_span": "conform de SODA methode"}
+{"id": "g-polis-16-p020", "soort": "polis", "register": "formeel", "doc": "polis-16", "answer_span": "Deze waardevermindering vergoeden wij niet"}
+{"id": "g-voorw-24-p006", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-24", "answer_span": "voor rekening van Huurder"}
+{"id": "g-voorw-24-p001", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-24", "answer_span": "door Huurder gehanteerde algemene voorwaarden wordt uitdrukkelijk uitgesloten"}
+{"id": "g-voorw-24-p002", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-24", "answer_span": "nadat met Huurder een definitieve Overeenkomst tot stand is gekomen"}
+{"id": "g-voorw-24-p020", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-24", "answer_span": "rechter te Midden-Nederland, locatie Utrecht"}
+{"id": "g-voorw-24-p017", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-24", "answer_span": "tenzij hij daarvoor expliciete toestemming in overeenstemming met de AVG heeft verkregen"}
+{"id": "g-voorw-14-p022", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-14", "answer_span": "is de opdrachtgever aansprakelijk voor alle gevolgkosten"}
+{"id": "g-voorw-14-p034", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-14", "answer_span": "8,33 SDR per beschadigde of verloren kilogrammen"}
+{"id": "g-voorw-14-p003", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-14", "answer_span": "de Hague-Visby Rules (1968)"}
+{"id": "g-voorw-14-p027", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-14", "answer_span": "binnen 8 dagen na ontvangst van de factuur"}
+{"id": "g-voorw-14-p008", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-14", "answer_span": "15 europallets (=1 palletplaats)"}
+{"id": "g-voorw-11-p018", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-11", "answer_span": "kopie identiteitsbewijs en de vereiste vergunningen (zoals een GVVA)"}
+{"id": "g-voorw-11-p005", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-11", "answer_span": "08:00 - 18:00 uur op een werkdag"}
+{"id": "g-voorw-11-p014", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-11", "answer_span": "2 maanden nadat wij dit aan je hebben gemeld"}
+{"id": "g-voorw-11-p033", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-11", "answer_span": "direct schriftelijk op de hoogte van elke loonvordering"}
+{"id": "g-voorw-11-p036", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-11", "answer_span": "De bevoegde rechter in Den Haag"}
+{"id": "g-pers-12-p029", "soort": "personeel", "register": "formeel", "doc": "pers-12", "answer_span": "tot een bedrag van € 500, -"}
+{"id": "g-pers-12-p023", "soort": "personeel", "register": "spreektaal", "doc": "pers-12", "answer_span": "Gedurende de eerste twee maanden van arbeidsongeschiktheid"}
+{"id": "g-pers-12-p014", "soort": "personeel", "register": "jargon", "doc": "pers-12", "answer_span": "binnen 24 uur"}
+{"id": "g-pers-12-p018", "soort": "personeel", "register": "formeel", "doc": "pers-12", "answer_span": "ten hoogte van € 150,-"}
+{"id": "g-pers-12-p011", "soort": "personeel", "register": "spreektaal", "doc": "pers-12", "answer_span": "maximaal 10% overschrijden"}
+{"id": "g-cao-23-p018", "soort": "cao", "register": "spreektaal", "doc": "cao-23", "answer_span": "binnen twee weken niet schriftelijk heeft gereageerd"}
+{"id": "g-cao-23-p041", "soort": "cao", "register": "jargon", "doc": "cao-23", "answer_span": "5 mei in lustrumjaren"}
+{"id": "g-cao-23-p014", "soort": "cao", "register": "formeel", "doc": "cao-23", "answer_span": "tot maximaal 23.00 uur"}
+{"id": "g-cao-23-p006", "soort": "cao", "register": "spreektaal", "doc": "cao-23", "answer_span": "Dit geldt ook nadat je arbeidsovereenkomst is beëindigd"}
+{"id": "g-cao-23-p024", "soort": "cao", "register": "jargon", "doc": "cao-23", "answer_span": "minimaal twee maanden vooraf"}
+{"id": "g-pers-16-p007", "soort": "personeel", "register": "jargon", "doc": "pers-16", "answer_span": "het verschil tussen de cumulatieve pensioengrondslag tot en met de huidige periode"}
+{"id": "g-pers-16-p008", "soort": "personeel", "register": "formeel", "doc": "pers-16", "answer_span": "Het is niet mogelijk om op hetzelfde moment deelnemer te zijn"}
+{"id": "g-pers-16-p073", "soort": "personeel", "register": "spreektaal", "doc": "pers-16", "answer_span": "kan zonder toestemming van diens partner niet bij overeenkomst"}
+{"id": "g-pers-16-p083", "soort": "personeel", "register": "jargon", "doc": "pers-16", "answer_span": "bedraagt vijftien jaar"}
+{"id": "g-pers-16-p025", "soort": "personeel", "register": "formeel", "doc": "pers-16", "answer_span": "de eerste dag van de maand waarin de (gewezen) deelnemer 70 jaar"}
+{"id": "g-voorw-10-p021", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-10", "answer_span": "Huurder zal verhuurder in de gelegenheid stellen"}
+{"id": "g-voorw-10-p038", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-10", "answer_span": "De kosten hiervan zijn voor rekening van huurder"}
+{"id": "g-voorw-10-p010", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-10", "answer_span": "huurder te allen tijde de in vorige zin bedoelde bedragen verschuldigd"}
+{"id": "g-voorw-10-p047", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-10", "answer_span": "een minimum van € 300 per maand"}
+{"id": "g-voorw-10-p034", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-10", "answer_span": "een door verhuurder geraadpleegd bedrijf"}
+{"id": "g-pers-09-p017", "soort": "personeel", "register": "spreektaal", "doc": "pers-09", "answer_span": "de voorzitter van de Raad van Toezicht"}
+{"id": "g-pers-09-p016", "soort": "personeel", "register": "jargon", "doc": "pers-09", "answer_span": "vijf jaar"}
+{"id": "g-pers-09-p003", "soort": "personeel", "register": "formeel", "doc": "pers-09", "answer_span": "De ondernemingsraad heeft instemmingsrecht"}
+{"id": "g-pers-09-p012", "soort": "personeel", "register": "spreektaal", "doc": "pers-09", "answer_span": "hoort ter zitting de klager en de aangeklaagde apart"}
+{"id": "g-pers-09-p009", "soort": "personeel", "register": "jargon", "doc": "pers-09", "answer_span": "De klachtencommissie oordeelt over de ontvankelijkheid"}
+{"id": "g-pers-23-p005", "soort": "personeel", "register": "jargon", "doc": "pers-23", "answer_span": "toestemming van de terreinbeheerder"}
+{"id": "g-pers-23-p002", "soort": "personeel", "register": "formeel", "doc": "pers-23", "answer_span": "geen personen werkbak worden bevestigd"}
+{"id": "g-pers-23-p014", "soort": "personeel", "register": "spreektaal", "doc": "pers-23", "answer_span": "minimale afstand van 2 meter"}
+{"id": "g-pers-23-p004", "soort": "personeel", "register": "jargon", "doc": "pers-23", "answer_span": "De afstand van hart draaikrans tot hart last"}
+{"id": "g-pers-23-p017", "soort": "personeel", "register": "formeel", "doc": "pers-23", "answer_span": "de RWE installatieverantwoordelijke"}
+{"id": "g-voorw-13-p004", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-13", "answer_span": "door één der partijen als zodanig zijn aangeduid"}
+{"id": "g-voorw-13-p036", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-13", "answer_span": "medewerking voor de Klant"}
+{"id": "g-voorw-13-p046", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-13", "answer_span": "zonder schriftelijke toestemming van Eudonet wijzigingen in de SaaS-dienst aanbrengt"}
+{"id": "g-voorw-13-p017", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-13", "answer_span": "zo gedetailleerd mogelijke schriftelijke ingebrekestelling"}
+{"id": "g-voorw-13-p040", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-13", "answer_span": "Het staat Klant niet vrij derden gebruik te laten maken"}
+{"id": "g-pers-21-p031", "soort": "personeel", "register": "spreektaal", "doc": "pers-21", "answer_span": "Bij windkracht 6 of hoger"}
+{"id": "g-pers-21-p011", "soort": "personeel", "register": "jargon", "doc": "pers-21", "answer_span": "De inlener is in de Arbowet wettelijk verplicht gesteld"}
+{"id": "g-pers-21-p018", "soort": "personeel", "register": "formeel", "doc": "pers-21", "answer_span": "Maximaal 50 Volt wisselspanning"}
+{"id": "g-pers-21-p022", "soort": "personeel", "register": "spreektaal", "doc": "pers-21", "answer_span": "Niet meer tillen dan 23 kg"}
+{"id": "g-pers-21-p037", "soort": "personeel", "register": "jargon", "doc": "pers-21", "answer_span": "niet verboden, maar wordt sterk afgeraden"}
+{"id": "g-pers-19-p018", "soort": "personeel", "register": "jargon", "doc": "pers-19", "answer_span": "minimaal 72 uur van tevoren"}
+{"id": "g-pers-19-p025", "soort": "personeel", "register": "formeel", "doc": "pers-19", "answer_span": "BHV en Opdrachtgever"}
+{"id": "g-pers-19-p009", "soort": "personeel", "register": "spreektaal", "doc": "pers-19", "answer_span": "zonder voorafgaande toestemming niet toegestaan om beeldmateriaal te maken"}
+{"id": "g-pers-19-p017", "soort": "personeel", "register": "jargon", "doc": "pers-19", "answer_span": "in overleg met en ter beoordeling van Opdrachtgever"}
+{"id": "g-pers-19-p006", "soort": "personeel", "register": "formeel", "doc": "pers-19", "answer_span": "De firmanaam van Opdrachtnemer/werkgever"}
+{"id": "g-voorw-27-p052", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-27", "answer_span": "info@shurgard.nl"}
+{"id": "g-voorw-27-p024", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-27", "answer_span": "binnen de 30 dagen na de overeengekomen betaaldatum"}
+{"id": "g-voorw-27-p031", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-27", "answer_span": "geen opslagkosten en -vergoeding verschuldigd"}
+{"id": "g-voorw-27-p006", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-27", "answer_span": "goedgekeurde beschermingsbak of beschermingsmat"}
+{"id": "g-voorw-27-p002", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-27", "answer_span": "niet toegestaan de gehuurde Storage Unit een andere bestemming te geven"}
+{"id": "g-polis-23-p033", "soort": "polis", "register": "spreektaal", "doc": "polis-23", "answer_span": "binnen één maand"}
+{"id": "g-polis-23-p029", "soort": "polis", "register": "jargon", "doc": "polis-23", "answer_span": "het moment waarop de aanspraak tegen een verzekerde is ingesteld"}
+{"id": "g-polis-23-p015", "soort": "polis", "register": "formeel", "doc": "polis-23", "answer_span": "een periode van negentig (90) dagen"}
+{"id": "g-polis-23-p028", "soort": "polis", "register": "spreektaal", "doc": "polis-23", "answer_span": "door verloop van drie jaren"}
+{"id": "g-polis-23-p035", "soort": "polis", "register": "jargon", "doc": "polis-23", "answer_span": "15% van het balanstotaal"}
+{"id": "g-voorw-16-p017", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-16", "answer_span": "Een pedagogisch beleidsplan"}
+{"id": "g-voorw-16-p019", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-16", "answer_span": "prijsvorming en prijswijziging in de kinderopvang maatwerk"}
+{"id": "g-voorw-16-p013", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-16", "answer_span": "40 dagen voor en 14 dagen na de ingangsdatum"}
+{"id": "g-voorw-16-p003", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-16", "answer_span": "evenredig aan de reeds genoten Kinderopvang"}
+{"id": "g-voorw-16-p014", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-16", "answer_span": "binnen 15 kalenderdagen na ontvangst"}
+{"id": "g-handl-18-p016", "soort": "handleiding", "register": "formeel", "doc": "handl-18", "answer_span": "ongeveer 500 mm boven de grond"}
+{"id": "g-handl-18-p002", "soort": "handleiding", "register": "spreektaal", "doc": "handl-18", "answer_span": "een Beheerder of het Servicecentrum"}
+{"id": "g-handl-18-p008", "soort": "handleiding", "register": "jargon", "doc": "handl-18", "answer_span": "Schuif de hendel naar links"}
+{"id": "g-handl-18-p025", "soort": "handleiding", "register": "formeel", "doc": "handl-18", "answer_span": "selecteert u \"CLR\""}
+{"id": "g-handl-18-p031", "soort": "handleiding", "register": "spreektaal", "doc": "handl-18", "answer_span": "30% voor 3 ploegen per dag"}
+{"id": "g-pers-15-p042", "soort": "personeel", "register": "spreektaal", "doc": "pers-15", "answer_span": "vervalt daardoor het recht op bijzonder partnerpensioen"}
+{"id": "g-pers-15-p057", "soort": "personeel", "register": "jargon", "doc": "pers-15", "answer_span": "artikel 134 Pensioenwet"}
+{"id": "g-pers-15-p011", "soort": "personeel", "register": "formeel", "doc": "pers-15", "answer_span": "de 18-jarige leeftijd"}
+{"id": "g-pers-15-p044", "soort": "personeel", "register": "spreektaal", "doc": "pers-15", "answer_span": "waarin de (gewezen) deelnemer 60 jaar wordt"}
+{"id": "g-pers-15-p014", "soort": "personeel", "register": "jargon", "doc": "pers-15", "answer_span": "een solidaire premieovereenkomst"}
+{"id": "g-pers-02-p045", "soort": "personeel", "register": "jargon", "doc": "pers-02", "answer_span": "uiterlijk vóór 10.00 uur"}
+{"id": "g-pers-02-p021", "soort": "personeel", "register": "formeel", "doc": "pers-02", "answer_span": "alleen een verwijzing naar het toepasselijke rooster"}
+{"id": "g-pers-02-p044", "soort": "personeel", "register": "spreektaal", "doc": "pers-02", "answer_span": "088 126 99 60"}
+{"id": "g-pers-02-p031", "soort": "personeel", "register": "jargon", "doc": "pers-02", "answer_span": "rond de 21e van de maand volgend op de maand"}
+{"id": "g-pers-02-p042", "soort": "personeel", "register": "formeel", "doc": "pers-02", "answer_span": "70% van je loon"}
+{"id": "g-pers-18-p010", "soort": "personeel", "register": "formeel", "doc": "pers-18", "answer_span": "maximaal één schaal lager"}
+{"id": "g-pers-18-p022", "soort": "personeel", "register": "spreektaal", "doc": "pers-18", "answer_span": "maandelijks voortgangsgesprekken"}
+{"id": "g-pers-18-p027", "soort": "personeel", "register": "jargon", "doc": "pers-18", "answer_span": "de eerste 6 weken na het bevallingsverlof"}
+{"id": "g-pers-18-p040", "soort": "personeel", "register": "formeel", "doc": "pers-18", "answer_span": "geen effect op de hoogte van de vergoeding"}
+{"id": "g-pers-18-p020", "soort": "personeel", "register": "jargon", "doc": "pers-18", "answer_span": "zal omgekeerd afgespiegeld worden"}
+{"id": "g-handl-24-p007", "soort": "handleiding", "register": "spreektaal", "doc": "handl-24", "answer_span": "een verwachte levensduur van vijf jaar"}
+{"id": "g-handl-24-p024", "soort": "handleiding", "register": "jargon", "doc": "handl-24", "answer_span": "vervang deze dan onmiddellijk door een nieuwe"}
+{"id": "g-handl-24-p018", "soort": "handleiding", "register": "formeel", "doc": "handl-24", "answer_span": "gelijk aan of groter dan 15 dB"}
+{"id": "g-handl-24-p001", "soort": "handleiding", "register": "spreektaal", "doc": "handl-24", "answer_span": "is geen training nodig"}
+{"id": "g-handl-24-p008", "soort": "handleiding", "register": "jargon", "doc": "handl-24", "answer_span": "de cerumenfilter"}
+{"id": "g-voorw-03-p035", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-03", "answer_span": "gebruik hiervoor de ABN AMRO app of bel de bank"}
+{"id": "g-voorw-03-p010", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-03", "answer_span": "vervalt voor het resterende bedrag de reservering"}
+{"id": "g-voorw-03-p020", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-03", "answer_span": "per maand of per kwartaal"}
+{"id": "g-voorw-03-p009", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-03", "answer_span": "ongeacht of het bedrag definitief is bepaald"}
+{"id": "g-voorw-03-p026", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-03", "answer_span": "Dit kan alleen met iOS"}
+{"id": "g-polis-20-p012", "soort": "polis", "register": "formeel", "doc": "polis-20", "answer_span": "binnen 30 dagen voor de reis"}
+{"id": "g-polis-20-p007", "soort": "polis", "register": "spreektaal", "doc": "polis-20", "answer_span": "langer dan veertien dagen vóór de ingangsdatum"}
+{"id": "g-polis-20-p030", "soort": "polis", "register": "jargon", "doc": "polis-20", "answer_span": "drie gemiste reisdagen"}
+{"id": "g-polis-20-p004", "soort": "polis", "register": "formeel", "doc": "polis-20", "answer_span": "dan stopt de verzekering"}
+{"id": "g-polis-20-p024", "soort": "polis", "register": "spreektaal", "doc": "polis-20", "answer_span": "Dan trekken wij die af van het bedrag"}
+{"id": "g-polis-28-p006", "soort": "polis", "register": "spreektaal", "doc": "polis-28", "answer_span": "bij het laden van de levende have"}
+{"id": "g-polis-28-p015", "soort": "polis", "register": "jargon", "doc": "polis-28", "answer_span": "Ook de voorraad geproduceerde melk en eieren"}
+{"id": "g-polis-28-p002", "soort": "polis", "register": "formeel", "doc": "polis-28", "answer_span": "minimaal 14 meter per seconde"}
+{"id": "g-polis-28-p016", "soort": "polis", "register": "spreektaal", "doc": "polis-28", "answer_span": "vanaf de oogst tot 7 dagen na de oogst"}
+{"id": "g-polis-28-p010", "soort": "polis", "register": "jargon", "doc": "polis-28", "answer_span": "als de brandweer eist dat de (lucht)ramen opengaan bij een brandalarm"}
+{"id": "g-cao-22-p021", "soort": "cao", "register": "jargon", "doc": "cao-22", "answer_span": "een maximumperiode van zes maanden"}
+{"id": "g-cao-22-p020", "soort": "cao", "register": "formeel", "doc": "cao-22", "answer_span": "in april"}
+{"id": "g-cao-22-p078", "soort": "cao", "register": "spreektaal", "doc": "cao-22", "answer_span": "een maatwerkoplossing"}
+{"id": "g-cao-22-p080", "soort": "cao", "register": "jargon", "doc": "cao-22", "answer_span": "90% van het loon"}
+{"id": "g-cao-22-p002", "soort": "cao", "register": "formeel", "doc": "cao-22", "answer_span": "23.00 uur"}
+{"id": "g-pers-13-p012", "soort": "personeel", "register": "formeel", "doc": "pers-13", "answer_span": "zoals laptop en smartphone"}
+{"id": "g-pers-13-p004", "soort": "personeel", "register": "spreektaal", "doc": "pers-13", "answer_span": "Er is instemmingsrecht"}
+{"id": "g-pers-13-p014", "soort": "personeel", "register": "jargon", "doc": "pers-13", "answer_span": "een module in de RI&E"}
+{"id": "g-pers-13-p016", "soort": "personeel", "register": "formeel", "doc": "pers-13", "answer_span": "een vragenlijst laten invullen over de arbeidsomstandigheden thuis"}
+{"id": "g-pers-13-p003", "soort": "personeel", "register": "spreektaal", "doc": "pers-13", "answer_span": "€ 2,- netto per thuis gewerkte dag"}
+{"id": "g-voorw-28-p018", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-28", "answer_span": "enkel met schriftelijke of elektronisch gegeven toestemming van de Ondernemer"}
+{"id": "g-voorw-28-p019", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-28", "answer_span": "bij de levering van het Kampeermiddel door de Recreant"}
+{"id": "g-voorw-28-p038", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-28", "answer_span": "1 januari 2027"}
+{"id": "g-voorw-28-p001", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-28", "answer_span": "eerst samen met de ondernemer na te gaan"}
+{"id": "g-voorw-28-p014", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-28", "answer_span": "niet hoger dan 10%"}
+{"id": "g-pers-25-p018", "soort": "personeel", "register": "jargon", "doc": "pers-25", "answer_span": "De Allergen Risk Calculator (van het Allergenen Consultancy), laatste versie"}
+{"id": "g-pers-25-p004", "soort": "personeel", "register": "formeel", "doc": "pers-25", "answer_span": "Wijn waarvan het merkeigendom bij de leverancier of producent ligt"}
+{"id": "g-pers-25-p056", "soort": "personeel", "register": "spreektaal", "doc": "pers-25", "answer_span": "Verwerkte AGF"}
+{"id": "g-pers-25-p037", "soort": "personeel", "register": "jargon", "doc": "pers-25", "answer_span": "maximaal 10% andere ingrediënten"}
+{"id": "g-pers-25-p030", "soort": "personeel", "register": "formeel", "doc": "pers-25", "answer_span": "50% in 2030 ten opzichte van 2022"}
+{"id": "g-cao-17-p002", "soort": "cao", "register": "formeel", "doc": "cao-17", "answer_span": "Het is efficiënter dan individuele afspraken"}
+{"id": "g-cao-17-p026", "soort": "cao", "register": "spreektaal", "doc": "cao-17", "answer_span": "een toeslag van 100%"}
+{"id": "g-cao-17-p008", "soort": "cao", "register": "jargon", "doc": "cao-17", "answer_span": "tenminste drie aaneengesloten uren"}
+{"id": "g-cao-17-p011", "soort": "cao", "register": "formeel", "doc": "cao-17", "answer_span": "een halfjaar"}
+{"id": "g-cao-17-p028", "soort": "cao", "register": "spreektaal", "doc": "cao-17", "answer_span": "kan niet verplicht worden tot het werken op gesplitste werktijden"}
+{"id": "g-handl-22-p006", "soort": "handleiding", "register": "spreektaal", "doc": "handl-22", "answer_span": "Stop de werking en schakel de voeding UIT"}
+{"id": "g-handl-22-p022", "soort": "handleiding", "register": "jargon", "doc": "handl-22", "answer_span": "675"}
+{"id": "g-handl-22-p024", "soort": "handleiding", "register": "formeel", "doc": "handl-22", "answer_span": "om de 2 weken"}
+{"id": "g-handl-22-p025", "soort": "handleiding", "register": "spreektaal", "doc": "handl-22", "answer_span": "in de stand alleen ventilator"}
+{"id": "g-handl-22-p023", "soort": "handleiding", "register": "jargon", "doc": "handl-22", "answer_span": "aan de aansluitklemmen van de condensatoren van de hoofdkring"}
+{"id": "g-pers-17-p033", "soort": "personeel", "register": "jargon", "doc": "pers-17", "answer_span": "betaalt de werkgever"}
+{"id": "g-pers-17-p047", "soort": "personeel", "register": "formeel", "doc": "pers-17", "answer_span": "gelijk aan de vertrekvergoeding als bedoeld in 6.2"}
+{"id": "g-pers-17-p036", "soort": "personeel", "register": "spreektaal", "doc": "pers-17", "answer_span": "€ 0,15 per extra kilometer enkele reis"}
+{"id": "g-pers-17-p032", "soort": "personeel", "register": "jargon", "doc": "pers-17", "answer_span": "binnen één maand na beëindiging van je arbeidsovereenkomst"}
+{"id": "g-pers-17-p030", "soort": "personeel", "register": "formeel", "doc": "pers-17", "answer_span": "vermenigvuldigd met 1,7"}
+{"id": "g-polis-17-p014", "soort": "polis", "register": "formeel", "doc": "polis-17", "answer_span": "50% van de totale kosten"}
+{"id": "g-polis-17-p005", "soort": "polis", "register": "spreektaal", "doc": "polis-17", "answer_span": "tot maximaal € 250,-"}
+{"id": "g-polis-17-p003", "soort": "polis", "register": "jargon", "doc": "polis-17", "answer_span": "volledig casco is verzekerd of je hebt de pechhulpverzekering"}
+{"id": "g-polis-17-p031", "soort": "polis", "register": "formeel", "doc": "polis-17", "answer_span": "Geen inventaris is: reisbagage, betaalmiddelen, vaartuigen, fietsen"}
+{"id": "g-polis-17-p033", "soort": "polis", "register": "spreektaal", "doc": "polis-17", "answer_span": "van de opbouw van de camper vallen hier niet onder"}
+{"id": "g-pers-01-p027", "soort": "personeel", "register": "spreektaal", "doc": "pers-01", "answer_span": "40% van de totale premie"}
+{"id": "g-pers-01-p001", "soort": "personeel", "register": "jargon", "doc": "pers-01", "answer_span": "in een schriftelijke overeenkomst tussen werkgever en werknemer"}
+{"id": "g-pers-01-p035", "soort": "personeel", "register": "formeel", "doc": "pers-01", "answer_span": "langer duren dan één dag"}
+{"id": "g-pers-01-p037", "soort": "personeel", "register": "spreektaal", "doc": "pers-01", "answer_span": "meer dan € 50 in waarde"}
+{"id": "g-pers-01-p008", "soort": "personeel", "register": "jargon", "doc": "pers-01", "answer_span": "22 april tot en met 27 juni 2025"}
+{"id": "g-polis-21-p028", "soort": "polis", "register": "jargon", "doc": "polis-21", "answer_span": "de datum waarop wij de eerste schriftelijke melding van de aanspraak"}
+{"id": "g-polis-21-p005", "soort": "polis", "register": "formeel", "doc": "polis-21", "answer_span": "onder uw uitdrukkelijke zeggenschap activiteiten voor uw organisatie verricht"}
+{"id": "g-polis-21-p026", "soort": "polis", "register": "spreektaal", "doc": "polis-21", "answer_span": "niet meer dan 3kW of 4pk"}
+{"id": "g-polis-21-p019", "soort": "polis", "register": "jargon", "doc": "polis-21", "answer_span": "geen werkzaamheden hebt verricht, zoals installatie- of reparatiewerkzaamheden"}
+{"id": "g-polis-21-p034", "soort": "polis", "register": "formeel", "doc": "polis-21", "answer_span": "binnen 36 maanden"}
+{"id": "g-pers-03-p013", "soort": "personeel", "register": "formeel", "doc": "pers-03", "answer_span": "maximaal één keer per 12 maanden"}
+{"id": "g-pers-03-p035", "soort": "personeel", "register": "spreektaal", "doc": "pers-03", "answer_span": "ten minste twee weken van tevoren"}
+{"id": "g-pers-03-p001", "soort": "personeel", "register": "jargon", "doc": "pers-03", "answer_span": "een cao-contract, functiecontract en een individueel contract"}
+{"id": "g-pers-03-p058", "soort": "personeel", "register": "formeel", "doc": "pers-03", "answer_span": "indien de treinreis meer dan 8 uur duurt"}
+{"id": "g-pers-03-p050", "soort": "personeel", "register": "spreektaal", "doc": "pers-03", "answer_span": "en/of je woning te verduurzamen"}
+{"id": "g-cao-20-p004", "soort": "cao", "register": "spreektaal", "doc": "cao-20", "answer_span": "14 verschillende functiegroepen"}
+{"id": "g-cao-20-p018", "soort": "cao", "register": "jargon", "doc": "cao-20", "answer_span": "oplopen tot 3,5%"}
+{"id": "g-cao-20-p028", "soort": "cao", "register": "formeel", "doc": "cao-20", "answer_span": "krijgen geen overnachtingsvergoeding"}
+{"id": "g-cao-20-p022", "soort": "cao", "register": "spreektaal", "doc": "cao-20", "answer_span": "de manager van het bedrijfsonderdeel, de HR Business Partner van het bedrijfsonderdeel"}
+{"id": "g-cao-20-p003", "soort": "cao", "register": "jargon", "doc": "cao-20", "answer_span": "gedeeld door het middelpunt van de salarisschaal"}
+{"id": "g-cao-21-p016", "soort": "cao", "register": "jargon", "doc": "cao-21", "answer_span": "vijf jaar na afloop van het jaar"}
+{"id": "g-cao-21-p019", "soort": "cao", "register": "formeel", "doc": "cao-21", "answer_span": "minimaal 6 maanden in dienst"}
+{"id": "g-cao-21-p008", "soort": "cao", "register": "spreektaal", "doc": "cao-21", "answer_span": "binnen 8 maanden"}
+{"id": "g-cao-21-p002", "soort": "cao", "register": "jargon", "doc": "cao-21", "answer_span": "een proeftijd van 2 maanden"}
+{"id": "g-cao-21-p017", "soort": "cao", "register": "formeel", "doc": "cao-21", "answer_span": "functiewaarderingssysteem ORBA-PM"}
+{"id": "g-polis-27-p010", "soort": "polis", "register": "formeel", "doc": "polis-27", "answer_span": "eindigt deze na einde van de verzekerde reis"}
+{"id": "g-polis-27-p036", "soort": "polis", "register": "spreektaal", "doc": "polis-27", "answer_span": "na een redelijke tijd niets meer wordt vernomen van het vervoermiddel"}
+{"id": "g-polis-27-p043", "soort": "polis", "register": "jargon", "doc": "polis-27", "answer_span": "maximaal 1 miljard euro per kalenderjaar"}
+{"id": "g-polis-27-p030", "soort": "polis", "register": "formeel", "doc": "polis-27", "answer_span": "de verzekerde som van de verzekerde goederen voor deze reis"}
+{"id": "g-polis-27-p008", "soort": "polis", "register": "spreektaal", "doc": "polis-27", "answer_span": "zijn geen verzekerden"}
+{"id": "g-pers-27-p016", "soort": "personeel", "register": "spreektaal", "doc": "pers-27", "answer_span": "tegen 2040"}
+{"id": "g-pers-27-p010", "soort": "personeel", "register": "jargon", "doc": "pers-27", "answer_span": "onmiddellijk op de hoogte stellen"}
+{"id": "g-pers-27-p018", "soort": "personeel", "register": "formeel", "doc": "pers-27", "answer_span": "een mechanisme bieden waarmee medewerkers anoniem zorgen kunnen melden"}
+{"id": "g-pers-27-p004", "soort": "personeel", "register": "spreektaal", "doc": "pers-27", "answer_span": "met inbegrip van het doen van faciliteringsbetalingen"}
+{"id": "g-pers-27-p014", "soort": "personeel", "register": "jargon", "doc": "pers-27", "answer_span": "jonger zijn dan de wettelijke minimumleeftijd voor tewerkstelling"}
+{"id": "g-voorw-21-p007", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-21", "answer_span": "een redelijke vergoeding op basis van de administratieve kosten"}
+{"id": "g-voorw-21-p025", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-21", "answer_span": "binnen 7 dagen na het overlijden"}
+{"id": "g-voorw-21-p010", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-21", "answer_span": "binnen veertien dagen"}
+{"id": "g-voorw-21-p027", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-21", "answer_span": "24 uur de tijd om de aanwezige eigendommen te verwijderen"}
+{"id": "g-voorw-21-p042", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-21", "answer_span": "binnen vijf werkdagen na aanvang van de zorg"}
+{"id": "g-handl-15-p021", "soort": "handleiding", "register": "formeel", "doc": "handl-15", "answer_span": "de toets Instellingen (12)"}
+{"id": "g-handl-15-p003", "soort": "handleiding", "register": "spreektaal", "doc": "handl-15", "answer_span": "Handgeschreven wijzigingen en toevoegingen hebben geen waarde"}
+{"id": "g-handl-15-p004", "soort": "handleiding", "register": "jargon", "doc": "handl-15", "answer_span": "SecuriFire release package SRP2.03"}
+{"id": "g-handl-15-p001", "soort": "handleiding", "register": "formeel", "doc": "handl-15", "answer_span": "detecteert en signaleert branden of beginnende branden"}
+{"id": "g-handl-15-p006", "soort": "handleiding", "register": "spreektaal", "doc": "handl-15", "answer_span": "lage toon (800 Hz), continue aan"}
+{"id": "g-voorw-22-p022", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-22", "answer_span": "op het rekeningafschrift dat begint met “NLOV”"}
+{"id": "g-voorw-22-p024", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-22", "answer_span": "een termijn van 2 weken"}
+{"id": "g-voorw-22-p005", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-22", "answer_span": "eindigt de volgende dag om 03.05 uur"}
+{"id": "g-voorw-22-p023", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-22", "answer_span": "maximaal 60 dagen"}
+{"id": "g-voorw-22-p021", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-22", "answer_span": "binnen 31 dagen nadat je hebt gereisd"}
+{"id": "g-handl-27-p009", "soort": "handleiding", "register": "jargon", "doc": "handl-27", "answer_span": "aan de linkerzijde van de batterij"}
+{"id": "g-handl-27-p017", "soort": "handleiding", "register": "formeel", "doc": "handl-27", "answer_span": "maar 1 P1-meter benodigd"}
+{"id": "g-handl-27-p011", "soort": "handleiding", "register": "spreektaal", "doc": "handl-27", "answer_span": "Zelfconsumptiemodel"}
+{"id": "g-handl-27-p022", "soort": "handleiding", "register": "jargon", "doc": "handl-27", "answer_span": "als je installatie is goedgekeurd door een elektricien"}
+{"id": "g-handl-27-p004", "soort": "handleiding", "register": "formeel", "doc": "handl-27", "answer_span": "als je meerdere P1-apparaten tegelijk gebruikt (met een splitter)"}
+{"id": "g-voorw-17-p005", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-17", "answer_span": "4 jaar"}
+{"id": "g-voorw-17-p029", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-17", "answer_span": "langer dan 6 maanden onafgebroken duurt"}
+{"id": "g-voorw-17-p008", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-17", "answer_span": "90% van de zwemlessen"}
+{"id": "g-voorw-17-p019", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-17", "answer_span": "minimaal 30 minuten"}
+{"id": "g-voorw-17-p016", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-17", "answer_span": "gedurende twee weken na dagtekening"}
+{"id": "g-handl-26-p001", "soort": "handleiding", "register": "spreektaal", "doc": "handl-26", "answer_span": "op de productpagina van de fiets"}
+{"id": "g-handl-26-p036", "soort": "handleiding", "register": "jargon", "doc": "handl-26", "answer_span": "vijf jaar garantie"}
+{"id": "g-handl-26-p011", "soort": "handleiding", "register": "formeel", "doc": "handl-26", "answer_span": "maximaal 20 kg"}
+{"id": "g-handl-26-p033", "soort": "handleiding", "register": "spreektaal", "doc": "handl-26", "answer_span": "tenminste 1 millimeter"}
+{"id": "g-handl-26-p034", "soort": "handleiding", "register": "jargon", "doc": "handl-26", "answer_span": "de inbusbouten van de motorbevestigingsbeugel"}
+{"id": "g-cao-15-p044", "soort": "cao", "register": "jargon", "doc": "cao-15", "answer_span": "Overleg met jouw leidinggevende"}
+{"id": "g-cao-15-p032", "soort": "cao", "register": "formeel", "doc": "cao-15", "answer_span": "40 vakantie-uren"}
+{"id": "g-cao-15-p058", "soort": "cao", "register": "spreektaal", "doc": "cao-15", "answer_span": "36 nachtdiensten"}
+{"id": "g-cao-15-p027", "soort": "cao", "register": "jargon", "doc": "cao-15", "answer_span": "een toeslag van 9,62%"}
+{"id": "g-cao-15-p019", "soort": "cao", "register": "formeel", "doc": "cao-15", "answer_span": "in twee stappen"}
+{"id": "g-voorw-25-p013", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-25", "answer_span": "waarvan de verzegeling na levering is verbroken"}
+{"id": "g-voorw-25-p014", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-25", "answer_span": "beperkt nimmer de wettelijke rechten en vorderingen"}
+{"id": "g-voorw-25-p003", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-25", "answer_span": "kan worden opgeslagen op een duurzame gegevensdrager"}
+{"id": "g-voorw-25-p008", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-25", "answer_span": "binnen 14 dagen vanaf de dag volgend op"}
+{"id": "g-voorw-25-p020", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-25", "answer_span": "binnen een termijn van 14 dagen"}
+{"id": "g-polis-22-p015", "soort": "polis", "register": "spreektaal", "doc": "polis-22", "answer_span": "geen dekking voor het honorarium, de courtage, de provisie"}
+{"id": "g-polis-22-p043", "soort": "polis", "register": "jargon", "doc": "polis-22", "answer_span": "buiten Nederland gevestigde geldverstrekkers is niet verzekerd"}
+{"id": "g-polis-22-p065", "soort": "polis", "register": "formeel", "doc": "polis-22", "answer_span": "in drie landelijk verschijnende dagbladen"}
+{"id": "g-polis-22-p029", "soort": "polis", "register": "spreektaal", "doc": "polis-22", "answer_span": "een korting van 10%"}
+{"id": "g-polis-22-p028", "soort": "polis", "register": "jargon", "doc": "polis-22", "answer_span": "14 dagen nadat verzekeringnemer, van verzekeraar, een aanmaning heeft ontvangen"}
+{"id": "g-voorw-23-p015", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-23", "answer_span": "nimmer een recht op verrekening"}
+{"id": "g-voorw-23-p013", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-23", "answer_span": "binnen drie dagen"}
+{"id": "g-voorw-23-p007", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-23", "answer_span": "binnen zijn account meerdere kentekens registreren"}
+{"id": "g-voorw-23-p019", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-23", "answer_span": "82005915"}
+{"id": "g-voorw-23-p017", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-23", "answer_span": "een maximum van € 1.000,- per jaar"}
+{"id": "g-polis-18-p036", "soort": "polis", "register": "formeel", "doc": "polis-18", "answer_span": "het consumentenprijsindexcijfer op 1 januari"}
+{"id": "g-polis-18-p008", "soort": "polis", "register": "spreektaal", "doc": "polis-18", "answer_span": "als de herstelkosten hoger zijn dan de geldende waarde"}
+{"id": "g-polis-18-p031", "soort": "polis", "register": "jargon", "doc": "polis-18", "answer_span": "komen voor onze rekening"}
+{"id": "g-polis-18-p039", "soort": "polis", "register": "formeel", "doc": "polis-18", "answer_span": "politieke en/of religieuze en/of ideologische doelen"}
+{"id": "g-polis-18-p007", "soort": "polis", "register": "spreektaal", "doc": "polis-18", "answer_span": "hulpverleners, experts en herstelbedrijven"}
+{"id": "g-voorw-20-p006", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-20", "answer_span": "komen de kosten van correctie voor rekening van de Opdrachtgever"}
+{"id": "g-voorw-20-p010", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-20", "answer_span": "binnen een termijn van veertien (14) dagen"}
+{"id": "g-voorw-20-p002", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-20", "answer_span": "uitdrukkelijk een inspanningsverplichting en geen resultaatsverplichting"}
+{"id": "g-voorw-20-p011", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-20", "answer_span": "door de Uitvaartverzorger aan Opdrachtgever doorberekend"}
+{"id": "g-voorw-20-p012", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-20", "answer_span": "niet aansprakelijk voor vermissing en/of beschadiging van sieraden"}
+{"id": "g-pers-04-p015", "soort": "personeel", "register": "jargon", "doc": "pers-04", "answer_span": "onze handleiding ‘Geschenken en invitaties’"}
+{"id": "g-pers-04-p004", "soort": "personeel", "register": "formeel", "doc": "pers-04", "answer_span": "veiligheid, duurzaamheid en integriteit"}
+{"id": "g-pers-04-p019", "soort": "personeel", "register": "spreektaal", "doc": "pers-04", "answer_span": "jouw leidinggevende, jouw Vertrouwenspersoon, de Centrale Compliance Officer of de Vertrouwenslijn"}
+{"id": "g-pers-04-p011", "soort": "personeel", "register": "jargon", "doc": "pers-04", "answer_span": "voorafgaande schriftelijke toestemming van je eigen (financieel) directeur"}
+{"id": "g-pers-04-p013", "soort": "personeel", "register": "formeel", "doc": "pers-04", "answer_span": "onder de grens van € 100,- per relatie per jaar"}
+{"id": "g-voorw-08-p012", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-08", "answer_span": "uiterlijk binnen 24 uur na het voorval"}
+{"id": "g-voorw-08-p019", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-08", "answer_span": "dat Alphabet gegevens bij het BKR opvraagt"}
+{"id": "g-voorw-08-p009", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-08", "answer_span": "langer dan drie (3) maanden achter elkaar"}
+{"id": "g-voorw-08-p022", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-08", "answer_span": "haar dienstverlening op te schorten"}
+{"id": "g-voorw-08-p013", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-08", "answer_span": "Reguliere onderhoudskosten vallen binnen het Huurcontract"}
+{"id": "g-voorw-15-p003", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-15", "answer_span": "de extra kosten aan u in rekening"}
+{"id": "g-voorw-15-p021", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-15", "answer_span": "minimaal één maand de tijd"}
+{"id": "g-voorw-15-p010", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-15", "answer_span": "komen voor uw rekening"}
+{"id": "g-voorw-15-p018", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-15", "answer_span": "10 jaar bij een ernstig gebrek"}
+{"id": "g-voorw-15-p006", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-15", "answer_span": "kwaliteitsborger is vereist, moet u hiervoor zorgen"}
+{"id": "g-voorw-01-p001", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-01", "answer_span": "vaste en mobiele telecommunicatiediensten van KPN B.V."}
+{"id": "g-voorw-01-p033", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-01", "answer_span": "als die schade met opzet of door roekeloosheid is ontstaan"}
+{"id": "g-voorw-01-p028", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-01", "answer_span": "abonnementskosten over de resterende looptijd van uw overeenkomst in rekening brengen"}
+{"id": "g-voorw-01-p043", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-01", "answer_span": "Een mobiele Prepaid dienst kan niet worden geblokkeerd"}
+{"id": "g-voorw-01-p049", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-01", "answer_span": "minimaal een maand van tevoren"}
+{"id": "g-pers-08-p011", "soort": "personeel", "register": "formeel", "doc": "pers-08", "answer_span": "schriftelijk aan de melder stellen via de vertrouwenspersoon"}
+{"id": "g-pers-08-p009", "soort": "personeel", "register": "spreektaal", "doc": "pers-08", "answer_span": "binnen zeven dagen na ontvangst van de melding"}
+{"id": "g-pers-08-p010", "soort": "personeel", "register": "jargon", "doc": "pers-08", "answer_span": "verstuurd aan de vertrouwenspersoon"}
+{"id": "g-pers-08-p002", "soort": "personeel", "register": "formeel", "doc": "pers-08", "answer_span": "een natuurlijk persoon die in de context van diens werk gerelateerde activiteiten"}
+{"id": "g-pers-08-p006", "soort": "personeel", "register": "spreektaal", "doc": "pers-08", "answer_span": "in beginsel voor eigen rekening en risico"}
+{"id": "g-pers-06-p019", "soort": "personeel", "register": "spreektaal", "doc": "pers-06", "answer_span": "Contante betalingen accepteren wij niet"}
+{"id": "g-pers-06-p025", "soort": "personeel", "register": "jargon", "doc": "pers-06", "answer_span": "via de Speak Up Meldlijn (anoniem)"}
+{"id": "g-pers-06-p005", "soort": "personeel", "register": "formeel", "doc": "pers-06", "answer_span": "op hun prestaties en hun bewezen kwaliteiten"}
+{"id": "g-pers-06-p015", "soort": "personeel", "register": "spreektaal", "doc": "pers-06", "answer_span": "ook dat is bedrijfsgevoelige informatie"}
+{"id": "g-pers-06-p008", "soort": "personeel", "register": "jargon", "doc": "pers-06", "answer_span": "in het Social Media protocol van Van Wijnen"}
+{"id": "g-voorw-19-p019", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-19", "answer_span": "binnen twaalf maanden na het indienen van de klacht"}
+{"id": "g-voorw-19-p009", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-19", "answer_span": "met een maximum van € 50,-"}
+{"id": "g-voorw-19-p002", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-19", "answer_span": "administratiekosten, IT-kosten, marketingkosten, personeelskosten"}
+{"id": "g-voorw-19-p014", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-19", "answer_span": "de maximale levertijd 30 dagen"}
+{"id": "g-voorw-19-p006", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-19", "answer_span": "een redelijke vergoeding voor de reeds verrichte werkzaamheden waaronder de Opstartkosten"}
+{"id": "g-voorw-26-p005", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-26", "answer_span": "beperkt tot ten hoogste € 1.400,-"}
+{"id": "g-voorw-26-p007", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-26", "answer_span": "op of rond de 27ste van de maand"}
+{"id": "g-voorw-26-p014", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-26", "answer_span": "zijn de eventuele extra kosten daarvan voor uw rekening"}
+{"id": "g-voorw-26-p001", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-26", "answer_span": "+31 (0)88 8455 000"}
+{"id": "g-voorw-26-p019", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-26", "answer_span": "automatisch omgezet naar het abonnement ‘Hybride Warmtepomp Service en Onderhoud Basis’"}
+{"id": "g-cao-19-p057", "soort": "cao", "register": "spreektaal", "doc": "cao-19", "answer_span": "5,0% van jouw pensioengrondslag"}
+{"id": "g-cao-19-p062", "soort": "cao", "register": "jargon", "doc": "cao-19", "answer_span": "jaarlijks met 2% geïndexeerd"}
+{"id": "g-cao-19-p060", "soort": "cao", "register": "formeel", "doc": "cao-19", "answer_span": "minimaal eenmaal per jaar"}
+{"id": "g-cao-19-p070", "soort": "cao", "register": "spreektaal", "doc": "cao-19", "answer_span": "van 1 januari 2025 tot en met 31 december 2027"}
+{"id": "g-cao-19-p022", "soort": "cao", "register": "jargon", "doc": "cao-19", "answer_span": "tot een maximum van € 2.000,-"}
+{"id": "g-polis-19-p005", "soort": "polis", "register": "jargon", "doc": "polis-19", "answer_span": "Het ongeval is wel verzekerd als u zichzelf terecht heeft verdedigd"}
+{"id": "g-polis-19-p007", "soort": "polis", "register": "formeel", "doc": "polis-19", "answer_span": "Guides to the Evaluation of Permanent Impairment"}
+{"id": "g-polis-19-p015", "soort": "polis", "register": "spreektaal", "doc": "polis-19", "answer_span": "door het nuttigen van etenswaren en het drinken van zoete dranken"}
+{"id": "g-polis-19-p014", "soort": "polis", "register": "jargon", "doc": "polis-19", "answer_span": "€ 20.000 per ongeval"}
+{"id": "g-polis-19-p003", "soort": "polis", "register": "formeel", "doc": "polis-19", "answer_span": "maximaal 12 maanden achter elkaar"}
+{"id": "g-voorw-12-p014", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-12", "answer_span": "geacht stilzwijgend te zijn aanvaard"}
+{"id": "g-voorw-12-p032", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-12", "answer_span": "zonder uitdrukkelijke schriftelijke toestemming van de Opdrachtnemer"}
+{"id": "g-voorw-12-p031", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-12", "answer_span": "in ieder geval niet aansprakelijk"}
+{"id": "g-voorw-12-p004", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-12", "answer_span": "niet meer omvatten dan een visuele inspectie"}
+{"id": "g-voorw-12-p005", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-12", "answer_span": "voor eigen rekening herstellen"}
+{"id": "g-handl-17-p032", "soort": "handleiding", "register": "spreektaal", "doc": "handl-17", "answer_span": "wacht 18 minuten"}
+{"id": "g-handl-17-p007", "soort": "handleiding", "register": "jargon", "doc": "handl-17", "answer_span": "stel dan de tillift buiten gebruik"}
+{"id": "g-handl-17-p024", "soort": "handleiding", "register": "formeel", "doc": "handl-17", "answer_span": "niet hoger zijn dan 90 °C (194 °F)"}
+{"id": "g-handl-17-p019", "soort": "handleiding", "register": "spreektaal", "doc": "handl-17", "answer_span": "door een kussen worden ondersteund"}
+{"id": "g-handl-17-p027", "soort": "handleiding", "register": "jargon", "doc": "handl-17", "answer_span": "zoals rollen en persen, moet worden vermeden"}
+{"id": "g-voorw-06-p020", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-06", "answer_span": "met minimaal 10% of een veelvoud daarvan"}
+{"id": "g-voorw-06-p009", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-06", "answer_span": "bijvoorbeeld aandelen, vastgoed en grondstoffen"}
+{"id": "g-voorw-06-p022", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-06", "answer_span": "Je moet dit binnen één maand doen"}
+{"id": "g-voorw-06-p012", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-06", "answer_span": "minimaal EUR 100,-- (aan beleggingen)"}
+{"id": "g-voorw-06-p021", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-06", "answer_span": "Aegon Levensverzekering N.V."}
+{"id": "g-handl-19-p031", "soort": "handleiding", "register": "formeel", "doc": "handl-19", "answer_span": "max. 3,5 Nm"}
+{"id": "g-handl-19-p011", "soort": "handleiding", "register": "spreektaal", "doc": "handl-19", "answer_span": "niet beschermd tegen vocht"}
+{"id": "g-handl-19-p008", "soort": "handleiding", "register": "jargon", "doc": "handl-19", "answer_span": "eerst een functietest"}
+{"id": "g-handl-19-p024", "soort": "handleiding", "register": "formeel", "doc": "handl-19", "answer_span": "'Vervangen met Chip-ID'"}
+{"id": "g-handl-19-p025", "soort": "handleiding", "register": "spreektaal", "doc": "handl-19", "answer_span": "'install_CommNodeSvr.bat'"}
+{"id": "g-handl-23-p013", "soort": "handleiding", "register": "spreektaal", "doc": "handl-23", "answer_span": "2 x 45 º PVC-bocht in de afvoerbuis"}
+{"id": "g-handl-23-p009", "soort": "handleiding", "register": "jargon", "doc": "handl-23", "answer_span": "maximaal 16 Ampère"}
+{"id": "g-handl-23-p025", "soort": "handleiding", "register": "formeel", "doc": "handl-23", "answer_span": "langer dan een week"}
+{"id": "g-handl-23-p011", "soort": "handleiding", "register": "spreektaal", "doc": "handl-23", "answer_span": "onderbreek dan de leiding na de aftakking"}
+{"id": "g-handl-23-p006", "soort": "handleiding", "register": "jargon", "doc": "handl-23", "answer_span": "een hiervoor deskundig persoon"}
+{"id": "g-pers-07-p007", "soort": "personeel", "register": "jargon", "doc": "pers-07", "answer_span": "(de voorzitter van) het bestuur"}
+{"id": "g-pers-07-p011", "soort": "personeel", "register": "formeel", "doc": "pers-07", "answer_span": "Onder leiding van de directie"}
+{"id": "g-pers-07-p012", "soort": "personeel", "register": "spreektaal", "doc": "pers-07", "answer_span": "Het directiesecretariaat"}
+{"id": "g-pers-07-p003", "soort": "personeel", "register": "jargon", "doc": "pers-07", "answer_span": "de directeur van de Vereniging"}
+{"id": "g-pers-07-p014", "soort": "personeel", "register": "formeel", "doc": "pers-07", "answer_span": "in de maand september"}
+{"id": "g-pers-10-p013", "soort": "personeel", "register": "formeel", "doc": "pers-10", "answer_span": "stel je samen met je leidinggevende het reïntegratieverslag op"}
+{"id": "g-pers-10-p001", "soort": "personeel", "register": "spreektaal", "doc": "pers-10", "answer_span": "Vastgesteld op 1 juni 2026"}
+{"id": "g-pers-10-p018", "soort": "personeel", "register": "jargon", "doc": "pers-10", "answer_span": "uiterlijk in de zesde week van het verzuim"}
+{"id": "g-pers-10-p004", "soort": "personeel", "register": "formeel", "doc": "pers-10", "answer_span": "Bij een te verwachten langdurige afwezigheid"}
+{"id": "g-pers-10-p002", "soort": "personeel", "register": "spreektaal", "doc": "pers-10", "answer_span": "Passend werk, aangepaste werkzaamheden en interventies worden, indien aangeboden, geaccepteerd"}
+{"id": "g-pers-14-p022", "soort": "personeel", "register": "spreektaal", "doc": "pers-14", "answer_span": "reiskosten die in Hoorn gemaakt zijn, niet vergoed"}
+{"id": "g-pers-14-p013", "soort": "personeel", "register": "jargon", "doc": "pers-14", "answer_span": "een minimum van één keer per jaar"}
+{"id": "g-pers-14-p019", "soort": "personeel", "register": "formeel", "doc": "pers-14", "answer_span": "Alle vrijwilligers die met vertrouwelijke informatie werken"}
+{"id": "g-pers-14-p010", "soort": "personeel", "register": "spreektaal", "doc": "pers-14", "answer_span": "Deze verklaring wordt door stichting Netwerk vergoed"}
+{"id": "g-pers-14-p001", "soort": "personeel", "register": "jargon", "doc": "pers-14", "answer_span": "meer dan 850 mensen"}
+{"id": "g-cao-18-p015", "soort": "cao", "register": "jargon", "doc": "cao-18", "answer_span": "160 uren"}
+{"id": "g-cao-18-p063", "soort": "cao", "register": "formeel", "doc": "cao-18", "answer_span": "bedraagt één jaar"}
+{"id": "g-cao-18-p062", "soort": "cao", "register": "spreektaal", "doc": "cao-18", "answer_span": "Maximaal 14 dagen per 4 weken"}
+{"id": "g-cao-18-p040", "soort": "cao", "register": "jargon", "doc": "cao-18", "answer_span": "controleert steekproefsgewijs"}
+{"id": "g-cao-18-p067", "soort": "cao", "register": "formeel", "doc": "cao-18", "answer_span": "binnen 14 dagen na verzending door het secretariaat"}
+{"id": "g-handl-20-p001", "soort": "handleiding", "register": "formeel", "doc": "handl-20", "answer_span": "ruimtes met overmatige trillingen"}
+{"id": "g-handl-20-p006", "soort": "handleiding", "register": "spreektaal", "doc": "handl-20", "answer_span": "is uw garantie niet meer geldig"}
+{"id": "g-handl-20-p015", "soort": "handleiding", "register": "jargon", "doc": "handl-20", "answer_span": "is de printerrol bijna leeg"}
+{"id": "g-handl-20-p018", "soort": "handleiding", "register": "formeel", "doc": "handl-20", "answer_span": "Weeg individuele biljetten om het apparaat te trainen"}
+{"id": "g-handl-20-p002", "soort": "handleiding", "register": "spreektaal", "doc": "handl-20", "answer_span": "zal de gebruiker de interferentie op eigen kosten moeten corrigeren"}
+{"id": "g-voorw-18-p024", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-18", "answer_span": "binnen vierentwintig (24) maanden"}
+{"id": "g-voorw-18-p043", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-18", "answer_span": "uiterlijk 24 uur na de bevestiging van de boeking"}
+{"id": "g-voorw-18-p049", "soort": "voorwaarden", "register": "formeel", "doc": "voorw-18", "answer_span": "aanvaardt de organisator in het algemeen geen aansprakelijkheid"}
+{"id": "g-voorw-18-p010", "soort": "voorwaarden", "register": "spreektaal", "doc": "voorw-18", "answer_span": "maximaal 8%"}
+{"id": "g-voorw-18-p009", "soort": "voorwaarden", "register": "jargon", "doc": "voorw-18", "answer_span": "binnen 24 uur"}

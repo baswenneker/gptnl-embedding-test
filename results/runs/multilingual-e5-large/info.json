@@ -1,0 +1,30 @@
+{
+  "key": "multilingual-e5-large",
+  "base": "multilingual-e5-large",
+  "seed": "",
+  "kind": "dense",
+  "path": "models/intfloat__multilingual-e5-large",
+  "parameters": 559890432,
+  "dimension": 1024,
+  "device": "mps",
+  "max_tokens": 512,
+  "max_tokens_model": 512,
+  "prompts": {
+    "query": "query: ",
+    "document": "passage: "
+  },
+  "prompts_source": "model card",
+  "truncated_passages": 0.0003,
+  "corpus_hash": "31172c9a2295",
+  "query_hashes": {
+    "defensie_en": "959a306e22db",
+    "defensie_nl": "c63c1faf7a1e",
+    "generated_en": "46c689658523",
+    "generated_nl": "4dd10816a671",
+    "kamervragen_nl": "51ab6a20a103",
+    "variant_formeel_nl": "747a3d0f335c",
+    "variant_spreektaal_nl": "315ea0edf07b",
+    "variant_tussen_nl": "6c9b11de075a"
+  },
+  "seconds": 9.9
+}

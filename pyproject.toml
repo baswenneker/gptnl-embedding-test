@@ -1,0 +1,24 @@
+[project]
+name = "gptnl-embedding-test"
+version = "0.1.0"
+description = "Retrieval benchmark of the GPT-NL embedding models on Dutch government text published after their release"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "sentence-transformers>=6.2",
+    "torch",
+    "numpy",
+    "bm25s",
+    "PyStemmer",
+    "matplotlib",
+]
+
+[tool.uv]
+package = false
+
+# models/ holds downloaded weights and the architecture code that two models ship.
+# That code is not part of this project, so it is not linted or type-checked here.
+[tool.ruff]
+extend-exclude = ["models"]
+
+[tool.pyright]
+exclude = ["models", ".venv", "data", "results"]

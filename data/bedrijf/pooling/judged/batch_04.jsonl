@@ -1,0 +1,120 @@
+{"qid": "g-handl-01-p022", "candidate": "handl-01-p040", "answers": false, "why": "Gaat over stank en trillen; geen temperatuurgrens voor bijvullen."}
+{"qid": "g-handl-01-p022", "candidate": "handl-01-p041", "answers": false, "why": "Gaat over wasmiddellade en capsules; geen temperatuurgrens voor bijvullen."}
+{"qid": "g-handl-01-p022", "candidate": "handl-01-p043", "answers": false, "why": "55 °C geldt hier voor deur na afgebroken programma, niet voor bijvullen."}
+{"qid": "g-handl-01-p022", "candidate": "handl-01-p049", "answers": false, "why": "Gaat over installatie; geen temperatuurgrens voor bijvullen."}
+{"qid": "g-handl-01-p022", "candidate": "handl-01-p050", "answers": false, "why": "Gaat over watertoevoer; geen temperatuurgrens voor bijvullen."}
+{"qid": "g-handl-01-p022", "candidate": "handl-01-p051", "answers": false, "why": "Gaat over slangen en waterafvoer; geen temperatuurgrens voor bijvullen."}
+{"qid": "g-handl-01-p022", "candidate": "handl-01-p059", "answers": false, "why": "Noemt 80 °C bij grote hoogte, niet de grens voor bijvullen."}
+{"qid": "g-handl-01-p022", "candidate": "handl-01-p060", "answers": false, "why": "Gaat over spoelniveau en afkoeling; geen temperatuurgrens voor bijvullen."}
+{"qid": "g-handl-01-p023", "candidate": "handl-01-p006", "answers": false, "why": "Veiligheidsinstructies; niets over achtergebleven wasgoed."}
+{"qid": "g-handl-01-p023", "candidate": "handl-01-p010", "answers": false, "why": "Gaat over bediening en verpakking; niets over achtergebleven wasgoed."}
+{"qid": "g-handl-01-p023", "candidate": "handl-01-p018", "answers": false, "why": "Gaat over trommel vullen; niets over achtergebleven wasgoed."}
+{"qid": "g-handl-01-p023", "candidate": "handl-01-p029", "answers": false, "why": "Gaat over extra functies; niets over achtergebleven wasgoed."}
+{"qid": "g-handl-01-p023", "candidate": "handl-01-p031", "answers": false, "why": "Gaat over programmaverloop en stoppen; niets over achtergebleven wasgoed."}
+{"qid": "g-handl-01-p023", "candidate": "handl-01-p061", "answers": false, "why": "Gaat over kreukbeveiliging en instellingen; niet over krimpen of afgeven."}
+{"qid": "g-handl-01-p029", "candidate": "handl-01-p004", "answers": false, "why": "Veiligheidsinstructies; niets over nabehandelen na impregneren."}
+{"qid": "g-handl-01-p029", "candidate": "handl-01-p007", "answers": false, "why": "Gaat over verf, wasmiddel en ontkalken; niets over impregneren."}
+{"qid": "g-handl-01-p029", "candidate": "handl-01-p041", "answers": false, "why": "Gaat over storingen wasmiddellade; niets over impregneren."}
+{"qid": "g-handl-01-p029", "candidate": "handl-01-p049", "answers": false, "why": "Gaat over installatie; niets over impregneren."}
+{"qid": "g-handl-01-p029", "candidate": "handl-01-p051", "answers": false, "why": "Gaat over slangen en afvoer; niets over impregneren."}
+{"qid": "g-handl-01-p029", "candidate": "handl-01-p059", "answers": false, "why": "Gaat over programmeerfuncties; niets over impregneren."}
+{"qid": "g-handl-01-p029", "candidate": "handl-01-p067", "answers": false, "why": "Gaat over onderhoudsmiddelen en contact; niets over nabehandelen na impregneren."}
+{"qid": "g-handl-01-p051", "candidate": "handl-01-p046", "answers": false, "why": "Gaat over plaatsing; geen verlenging van de afvoerslang."}
+{"qid": "g-handl-01-p051", "candidate": "handl-01-p060", "answers": false, "why": "Noemt afvoerslang in wasbak, maar geen maximale verlenging."}
+{"qid": "g-handl-01-p057", "candidate": "handl-01-p001", "answers": false, "why": "Algemene veiligheidsinleiding; geen code."}
+{"qid": "g-handl-01-p057", "candidate": "handl-01-p003", "answers": false, "why": "Gaat over technische veiligheid; geen code."}
+{"qid": "g-handl-01-p057", "candidate": "handl-01-p014", "answers": false, "why": "Gaat over wifi en eerste ingebruikname; geen code."}
+{"qid": "g-handl-01-p057", "candidate": "handl-01-p018", "answers": false, "why": "Gaat over MobileStart en trommel vullen; geen code."}
+{"qid": "g-handl-01-p057", "candidate": "handl-01-p053", "answers": false, "why": "Gaat over elektrische aansluiting; geen code."}
+{"qid": "g-handl-02-p006", "candidate": "handl-02-p009", "answers": false, "why": "Gaat over waterslangen en gebruik; niets over kapot snoer."}
+{"qid": "g-handl-02-p006", "candidate": "handl-02-p013", "answers": false, "why": "Gaat over aansluiten; niets over kapot snoer."}
+{"qid": "g-handl-02-p006", "candidate": "handl-02-p052", "answers": false, "why": "Alleen inleiding op storingen; niets over kapot snoer."}
+{"qid": "g-handl-02-p006", "candidate": "handl-02-p053", "answers": false, "why": "Kraan sluiten hoort bij storing watertoevoer; bij kapotte kabel alleen vervangen."}
+{"qid": "g-handl-02-p006", "candidate": "handl-02-p054", "answers": false, "why": "Kraan sluiten hoort bij foutcodes, niet bij een kapot snoer."}
+{"qid": "g-handl-02-p006", "candidate": "handl-02-p055", "answers": false, "why": "Kraan sluiten bij continu instromend water, niet bij een kapot snoer."}
+{"qid": "g-handl-02-p006", "candidate": "handl-02-p056", "answers": false, "why": "Gaat over leds en etensresten; niets over kapot snoer."}
+{"qid": "g-handl-02-p006", "candidate": "handl-02-p059", "answers": false, "why": "Stekker en kraan horen hier bij demonteren, niet bij kapot snoer."}
+{"qid": "g-handl-02-p006", "candidate": "handl-02-p060", "answers": false, "why": "Kraan sluiten hoort bij transport, niet bij kapot snoer."}
+{"qid": "g-handl-02-p008", "candidate": "handl-02-p004", "answers": false, "why": "5 cm tot installatieleidingen vanwege gas en stroom; waterleiding niet genoemd."}
+{"qid": "g-handl-02-p008", "candidate": "handl-02-p009", "answers": false, "why": "Gaat over waterslangen en waterdruk; geen afstand tot waterleiding."}
+{"qid": "g-handl-02-p008", "candidate": "handl-02-p026", "answers": false, "why": "Gaat over waterontharding; geen afstand tot waterleiding."}
+{"qid": "g-handl-02-p016", "candidate": "handl-02-p011", "answers": false, "why": "Gaat over automatische deuropening, niet over zeoliet dat vocht opslaat."}
+{"qid": "g-handl-02-p016", "candidate": "handl-02-p014", "answers": false, "why": "Noemt openingen van zeolietreservoir, niet wat met het vocht gebeurt."}
+{"qid": "g-handl-02-p016", "candidate": "handl-02-p017", "answers": false, "why": "Gaat over serviesgoed bij zeolietopeningen, niet over opslag van vocht."}
+{"qid": "g-handl-02-p016", "candidate": "handl-02-p026", "answers": false, "why": "Gaat over waterontharding; niets over zeolietdroging."}
+{"qid": "g-handl-02-p016", "candidate": "handl-02-p027", "answers": false, "why": "Gaat over onthardingszout vullen; niets over zeolietdroging."}
+{"qid": "g-handl-02-p016", "candidate": "handl-02-p042", "answers": false, "why": "Gaat over basisinstellingen; niets over zeolietdroging."}
+{"qid": "g-handl-02-p050", "candidate": "handl-02-p001", "answers": false, "why": "Algemene veiligheidsinformatie; niets over zeven controleren."}
+{"qid": "g-handl-02-p050", "candidate": "handl-02-p002", "answers": false, "why": "Gaat over kinderen en veiligheid; niets over zeven."}
+{"qid": "g-handl-02-p050", "candidate": "handl-02-p018", "answers": false, "why": "Programmaoverzicht; niets over zeven controleren."}
+{"qid": "g-handl-02-p050", "candidate": "handl-02-p019", "answers": false, "why": "Gaat over testinstituten en Favourite; niets over zeven."}
+{"qid": "g-handl-02-p050", "candidate": "handl-02-p048", "answers": false, "why": "Gaat over reiniging en onderhoud, zonder controle van de zeven."}
+{"qid": "g-handl-02-p050", "candidate": "handl-02-p049", "answers": false, "why": "Zeven reinigen als stap bij machinereiniging, niet na elke afwasbeurt."}
+{"qid": "g-handl-02-p050", "candidate": "handl-02-p052", "answers": false, "why": "Alleen inleiding op storingen; niets over zeven controleren."}
+{"qid": "g-handl-02-p055", "candidate": "handl-02-p001", "answers": false, "why": "Algemene veiligheidsinformatie; geen storingscode E:9240."}
+{"qid": "g-handl-02-p055", "candidate": "handl-02-p019", "answers": false, "why": "Gaat over testinstituten en Favourite; geen storingscode."}
+{"qid": "g-handl-02-p055", "candidate": "handl-02-p039", "answers": false, "why": "Gaat over inschakelen en programma instellen; geen storingscode."}
+{"qid": "g-handl-02-p055", "candidate": "handl-02-p057", "answers": false, "why": "Noemt verkeerd geplaatste zeven bij etensresten, niet code E:9240."}
+{"qid": "g-handl-02-p055", "candidate": "handl-02-p061", "answers": false, "why": "Gaat over afvoeren en servicedienst; geen storingscode."}
+{"qid": "g-handl-02-p058", "candidate": "handl-02-p028", "answers": false, "why": "Gaat over indicatie uitschakelen, niet over sensor en zouttabletten."}
+{"qid": "g-handl-03-p004", "candidate": "handl-03-p001", "answers": false, "why": "Alleen voorwoord; niets over snoer vervangen."}
+{"qid": "g-handl-03-p004", "candidate": "handl-03-p003", "answers": false, "why": "Gaat over onderhoud en reserveonderdelen; niets over snoer vervangen."}
+{"qid": "g-handl-03-p004", "candidate": "handl-03-p005", "answers": false, "why": "Noemt vaste aansluiting van netsnoer, niet wie het mag vervangen."}
+{"qid": "g-handl-03-p004", "candidate": "handl-03-p006", "answers": false, "why": "Gaat over aansprakelijkheid; niets over snoer vervangen."}
+{"qid": "g-handl-03-p004", "candidate": "handl-03-p007", "answers": false, "why": "Gaat over plichten van gebruiker; niets over snoer vervangen."}
+{"qid": "g-handl-03-p004", "candidate": "handl-03-p028", "answers": false, "why": "Gaat over onderhoud en bijvullen; niets over snoer vervangen."}
+{"qid": "g-handl-03-p004", "candidate": "handl-03-p035", "answers": false, "why": "Gaat over aftappen en storingen; niets over snoer vervangen."}
+{"qid": "g-handl-03-p004", "candidate": "handl-03-p037", "answers": false, "why": "Gaat over problemen oplossen; niets over snoer vervangen."}
+{"qid": "g-handl-03-p004", "candidate": "handl-03-p039", "answers": false, "why": "Gaat over verwijderen van ketel en energiebesparing; niets over snoer."}
+{"qid": "g-handl-03-p016", "candidate": "handl-03-p001", "answers": false, "why": "Alleen voorwoord; niets over balkjes."}
+{"qid": "g-handl-03-p016", "candidate": "handl-03-p003", "answers": false, "why": "Gaat over onderhoud; niets over balkjes."}
+{"qid": "g-handl-03-p016", "candidate": "handl-03-p005", "answers": false, "why": "Gaat over veiligheid en waterdruk; niets over balkjes."}
+{"qid": "g-handl-03-p016", "candidate": "handl-03-p010", "answers": false, "why": "Technische specificaties; niets over balkjes op het display."}
+{"qid": "g-handl-03-p016", "candidate": "handl-03-p011", "answers": false, "why": "Technische specificaties; niets over balkjes op het display."}
+{"qid": "g-handl-03-p016", "candidate": "handl-03-p014", "answers": false, "why": "Gaat over vermogensregeling, niet over balkjes op het display."}
+{"qid": "g-handl-03-p016", "candidate": "handl-03-p027", "answers": false, "why": "Gaat over servicemelding op display; niets over balkjes."}
+{"qid": "g-handl-03-p016", "candidate": "handl-03-p032", "answers": false, "why": "Gaat over automatisch bijvullen; niets over balkjes."}
+{"qid": "g-handl-03-p016", "candidate": "handl-03-p036", "answers": false, "why": "Gaat over blokkerings- en storingscodes; niets over balkjes."}
+{"qid": "g-handl-03-p016", "candidate": "handl-03-p037", "answers": false, "why": "Gaat over problemen oplossen; niets over balkjes."}
+{"qid": "g-handl-03-p020", "candidate": "handl-03-p001", "answers": false, "why": "Alleen voorwoord; niets over ontluchtingscyclus."}
+{"qid": "g-handl-03-p020", "candidate": "handl-03-p010", "answers": false, "why": "Gaat over warmhoudfunctie en specificaties; niets over ontluchtingscyclus."}
+{"qid": "g-handl-03-p020", "candidate": "handl-03-p019", "answers": false, "why": "3 minuten gaat hier over het stand-by scherm, niet over ontluchten."}
+{"qid": "g-handl-03-p020", "candidate": "handl-03-p027", "answers": false, "why": "Gaat over klokprogramma en onderhoud; niets over ontluchtingscyclus."}
+{"qid": "g-handl-03-p020", "candidate": "handl-03-p028", "answers": false, "why": "Gaat over onderhoudsinstructies; niets over ontluchtingscyclus."}
+{"qid": "g-handl-03-p020", "candidate": "handl-03-p029", "answers": false, "why": "Gaat over bijvullen; niets over ontluchtingscyclus."}
+{"qid": "g-handl-03-p020", "candidate": "handl-03-p031", "answers": false, "why": "Gaat over handmatig vullen en ontluchten; duur automatische cyclus ontbreekt."}
+{"qid": "g-handl-03-p020", "candidate": "handl-03-p033", "answers": false, "why": "Gaat over bijvullen; niets over ontluchtingscyclus."}
+{"qid": "g-handl-03-p020", "candidate": "handl-03-p034", "answers": true, "why": "Noemt automatisch ontluchtingsprogramma van ca. 3 minuten na inschakelen."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p003", "answers": false, "why": "Gaat over onderhoud; geen normale frequentie van bijvullen."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p005", "answers": false, "why": "Zegt regelmatig waterdruk controleren, maar geen frequentie van bijvullen."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p007", "answers": false, "why": "Gaat over plichten van gebruiker; geen frequentie van bijvullen."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p010", "answers": false, "why": "Gaat over warmhoudfunctie en specificaties; geen frequentie van bijvullen."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p019", "answers": false, "why": "Gaat over uitzetten en uitlezen; geen frequentie van bijvullen."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p020", "answers": false, "why": "Gaat over opstarten en uitschakelen; geen frequentie van bijvullen."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p024", "answers": false, "why": "Gaat over temperatuurinstelling; geen frequentie van bijvullen."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p027", "answers": false, "why": "Gaat over servicemelding; geen frequentie van bijvullen."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p028", "answers": false, "why": "Noemt bijvullen onder 0,8 bar, maar geen frequentie per jaar."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p029", "answers": false, "why": "Gaat over werking van bijvulinrichting; geen frequentie per jaar."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p035", "answers": false, "why": "Gaat over aftappen en storingen; geen frequentie van bijvullen."}
+{"qid": "g-handl-03-p031", "candidate": "handl-03-p038", "answers": false, "why": "Noemt te vaak bijvullen, maar niet hoe vaak normaal is."}
+{"qid": "g-handl-03-p038", "candidate": "handl-03-p005", "answers": false, "why": "Gaat over veiligheid en waterdruk; hoofdwaterkraan ontbreekt."}
+{"qid": "g-handl-03-p038", "candidate": "handl-03-p015", "answers": false, "why": "Noemt de waarschuwing, maar niet welke kraan te controleren."}
+{"qid": "g-handl-03-p038", "candidate": "handl-03-p027", "answers": false, "why": "Gaat over onderhoud en servicemelding; geen kraan bij bijvulwaarschuwing."}
+{"qid": "g-handl-03-p038", "candidate": "handl-03-p028", "answers": false, "why": "Gaat over onderhoud; geen hoofdwaterkraan bij bijvulwaarschuwing."}
+{"qid": "g-handl-03-p038", "candidate": "handl-03-p029", "answers": false, "why": "Gaat over werking van bijvullen; geen te controleren kraan."}
+{"qid": "g-handl-03-p038", "candidate": "handl-03-p031", "answers": false, "why": "Gaat over handmatig vullen; waterkraan staat niet bij de waarschuwing."}
+{"qid": "g-handl-03-p038", "candidate": "handl-03-p032", "answers": false, "why": "Gaat over bijvullen bevestigen; geen te controleren kraan."}
+{"qid": "g-handl-03-p038", "candidate": "handl-03-p033", "answers": false, "why": "Noemt waarschuwingscodes, maar niet welke kraan te controleren."}
+{"qid": "g-handl-03-p038", "candidate": "handl-03-p039", "answers": false, "why": "Hoofdwaterkraan sluiten bij verwijderen ketel, niet bij bijvulwaarschuwing."}
+{"qid": "g-handl-04-p003", "candidate": "handl-04-p002", "answers": false, "why": "Zegt serienummer te vermelden, niet waar het te vinden is."}
+{"qid": "g-handl-04-p003", "candidate": "handl-04-p004", "answers": false, "why": "Productbeschrijving; geen plaats van het serienummer."}
+{"qid": "g-handl-04-p003", "candidate": "handl-04-p067", "answers": false, "why": "Alleen index en colofon; geen plaats van het serienummer."}
+{"qid": "g-handl-04-p012", "candidate": "handl-04-p002", "answers": false, "why": "Noemt type bronvloeistof als invulveld, niet of het wordt verbruikt."}
+{"qid": "g-handl-04-p012", "candidate": "handl-04-p004", "answers": false, "why": "Productbeschrijving; niets over verbruik van bronvloeistof."}
+{"qid": "g-handl-04-p012", "candidate": "handl-04-p006", "answers": false, "why": "Beschrijft circulatie van bronvloeistof, maar zegt niets over verbruik."}
+{"qid": "g-handl-04-p012", "candidate": "handl-04-p007", "answers": false, "why": "Gaat over koudemiddel en verwarmingsmedium, niet over verbruik van bronvloeistof."}
+{"qid": "g-handl-04-p012", "candidate": "handl-04-p062", "answers": false, "why": "Noemt circulatie in gesloten systeem, maar zegt niets over verbruik."}
+{"qid": "g-handl-04-p012", "candidate": "handl-04-p063", "answers": false, "why": "Noemt bronvloeistof in reservoirs; niets over verbruik."}
+{"qid": "g-handl-04-p012", "candidate": "handl-04-p064", "answers": false, "why": "Noemt bronvloeistof bij passieve koeling; niets over verbruik."}
+{"qid": "g-handl-04-p019", "candidate": "handl-04-p007", "answers": false, "why": "Gaat over werking en bediening; niets over ventilatiesnelheid."}
+{"qid": "g-handl-04-p019", "candidate": "handl-04-p028", "answers": true, "why": "Zegt dat ventilatiesnelheid na de terugsteltijd weer normaal is."}

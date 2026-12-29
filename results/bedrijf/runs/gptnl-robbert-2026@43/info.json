@@ -1,0 +1,24 @@
+{
+  "key": "gptnl-robbert-2026@43",
+  "base": "gptnl-robbert-2026",
+  "seed": "43",
+  "kind": "dense",
+  "path": "models/GPT-NL__GPT-NL-fine-tuned-RobBERT-2026-beta-release/seed-43",
+  "parameters": 236624640,
+  "dimension": 768,
+  "device": "mps",
+  "max_tokens": 512,
+  "max_tokens_model": 512,
+  "prompts": {
+    "query": "zoekvraag: ",
+    "document": "document: "
+  },
+  "prompts_source": "model configuration",
+  "truncated_passages": 0.0034,
+  "corpus_hash": "3f8dfc2a8440",
+  "query_hashes": {
+    "bedrijf_en": "ba1026a340cc",
+    "bedrijf_nl": "afebda906ab2"
+  },
+  "seconds": 138.9
+}

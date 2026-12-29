@@ -1,0 +1,120 @@
+{"qid": "g-pers-27-p004", "candidate": "pers-27-p017", "answers": false, "why": "Gaat over milieu en grondstoffen, niet over betalingen aan ambtenaren"}
+{"qid": "g-pers-27-p004", "candidate": "pers-27-p018", "answers": false, "why": "Gaat over het melden van zorgen, niet over faciliteringsbetalingen"}
+{"qid": "g-pers-27-p010", "candidate": "pers-27-p006", "answers": false, "why": "Onmiddellijke melding geldt hier voor financiële criminaliteit, niet voor een AI-incident"}
+{"qid": "g-pers-27-p010", "candidate": "pers-27-p008", "answers": false, "why": "Onmiddellijke melding geldt hier voor datalekken en beveiligingsincidenten, niet voor AI-incidenten"}
+{"qid": "g-pers-27-p014", "candidate": "pers-27-p003", "answers": false, "why": "Algemene normen voor leveranciers, geen minimumleeftijd genoemd"}
+{"qid": "g-pers-27-p014", "candidate": "pers-27-p007", "answers": false, "why": "Gaat over belangenconflicten en gegevensbescherming, geen minimumleeftijd"}
+{"qid": "g-pers-27-p014", "candidate": "pers-27-p013", "answers": false, "why": "Gaat over gelijke behandeling en beloning, noemt geen leeftijdsondergrens"}
+{"qid": "g-pers-27-p014", "candidate": "pers-27-p015", "answers": false, "why": "Gaat over gezondheid en veiligheid, noemt geen leeftijdsondergrens"}
+{"qid": "g-pers-27-p016", "candidate": "pers-27-p005", "answers": false, "why": "Gaat over geschenken en omkoping, geen klimaatdoel"}
+{"qid": "g-pers-27-p016", "candidate": "pers-27-p006", "answers": false, "why": "Gaat over eerlijk gedrag en financiële criminaliteit, geen klimaatdoel"}
+{"qid": "g-pers-27-p016", "candidate": "pers-27-p007", "answers": false, "why": "Gaat over belangenconflicten en vertrouwelijkheid, geen klimaatdoel"}
+{"qid": "g-pers-28-p011", "candidate": "pers-28-p001", "answers": false, "why": "Alleen een inhoudsopgave"}
+{"qid": "g-pers-28-p011", "candidate": "pers-28-p010", "answers": true, "why": "Zegt letterlijk: maak altijd een schriftelijk verslag bij mondelinge evaluaties"}
+{"qid": "g-pers-28-p011", "candidate": "pers-28-p018", "answers": false, "why": "Gaat over de klachtenregeling, niet over het verslag van evaluaties"}
+{"qid": "g-pers-28-p011", "candidate": "pers-28-p020", "answers": false, "why": "Gaat over opleiding, huisregels en incidenten, niet over mondelinge evaluaties"}
+{"qid": "g-pers-28-p012", "candidate": "pers-28-p001", "answers": false, "why": "Alleen een inhoudsopgave"}
+{"qid": "g-pers-28-p012", "candidate": "pers-28-p002", "answers": false, "why": "Algemene inleiding, geen moment voor voorlichting aan nieuwe medewerkers"}
+{"qid": "g-pers-28-p012", "candidate": "pers-28-p003", "answers": false, "why": "Noemt voorlichting als maatregel, maar niet wanneer"}
+{"qid": "g-pers-28-p012", "candidate": "pers-28-p008", "answers": false, "why": "Gaat over onderzoek naar risicofactoren, niet over voorlichting"}
+{"qid": "g-pers-28-p012", "candidate": "pers-28-p013", "answers": false, "why": "Gaat over voorlichting bij ongewenst gedrag door derden, niet intern"}
+{"qid": "g-polis-03-p034", "candidate": "polis-03-p037", "answers": false, "why": "Gaat over veranderd gebruik van de woning, niet over dubbel eigen risico"}
+{"qid": "g-polis-14-p022", "candidate": "polis-14-p051", "answers": false, "why": "Gaat over privacy en contactgegevens, niet over telefoonfraude"}
+{"qid": "g-polis-15-p014", "candidate": "polis-15-p002", "answers": false, "why": "Beschrijft de cascodekking, niet de verrekening van extra premie"}
+{"qid": "g-polis-15-p014", "candidate": "polis-15-p005", "answers": false, "why": "Gaat over extra kosten en slijtage, niet over premieverhoging"}
+{"qid": "g-polis-15-p014", "candidate": "polis-15-p015", "answers": false, "why": "Gaat over de nieuwwaarderegeling, niet over premieverrekening"}
+{"qid": "g-polis-15-p014", "candidate": "polis-15-p017", "answers": false, "why": "Gaat over de nieuwwaarderegeling, niet over premieverrekening"}
+{"qid": "g-polis-15-p028", "candidate": "polis-15-p002", "answers": false, "why": "Noemt dekking voor brand, maar niet dat hitte zonder vlammen geen brand is"}
+{"qid": "g-polis-15-p028", "candidate": "polis-15-p003", "answers": false, "why": "Voorbeeld van hitte door brand ernaast, niet hitte zonder vuur"}
+{"qid": "g-polis-15-p028", "candidate": "polis-15-p008", "answers": false, "why": "Sluit schade door warmte uit, maar zegt niet of dat brand is"}
+{"qid": "g-polis-15-p028", "candidate": "polis-15-p034", "answers": false, "why": "Begrippenlijst zonder de definitie van brand"}
+{"qid": "g-polis-16-p020", "candidate": "polis-16-p007", "answers": false, "why": "Gaat over hulpverlening, niet over waardevermindering"}
+{"qid": "g-polis-16-p020", "candidate": "polis-16-p008", "answers": false, "why": "Gaat over hulp in het buitenland, niet over waardevermindering"}
+{"qid": "g-polis-16-p020", "candidate": "polis-16-p009", "answers": false, "why": "Gaat over hulp en algemene dekking, niet over waardevermindering"}
+{"qid": "g-polis-16-p020", "candidate": "polis-16-p021", "answers": false, "why": "Gaat over total loss en nieuwwaarde, niet over waardevermindering na reparatie"}
+{"qid": "g-polis-16-p020", "candidate": "polis-16-p022", "answers": false, "why": "Gaat over de hoogte van de uitkering, noemt waardevermindering niet"}
+{"qid": "g-polis-16-p027", "candidate": "polis-16-p012", "answers": false, "why": "Gaat over materiaalfouten en wachttijd bij diefstal, niet over opzegging"}
+{"qid": "g-polis-16-p030", "candidate": "polis-16-p005", "answers": false, "why": "Zegt hoe je schade meldt, geen termijn na een aanslag"}
+{"qid": "g-polis-16-p030", "candidate": "polis-16-p009", "answers": false, "why": "Gaat over hulp en dekking, geen meldtermijn bij terrorisme"}
+{"qid": "g-polis-16-p030", "candidate": "polis-16-p011", "answers": false, "why": "Lijst van verzekerde gebeurtenissen, geen meldtermijn bij terrorisme"}
+{"qid": "g-polis-16-p030", "candidate": "polis-16-p012", "answers": false, "why": "Noemt een wachttijd bij diefstal, geen meldtermijn bij terrorisme"}
+{"qid": "g-polis-16-p030", "candidate": "polis-16-p013", "answers": false, "why": "Gaat over sleutels en onderhoud, geen meldtermijn bij terrorisme"}
+{"qid": "g-polis-16-p030", "candidate": "polis-16-p016", "answers": false, "why": "Lijst van uitsluitingen, geen meldtermijn bij terrorisme"}
+{"qid": "g-polis-16-p030", "candidate": "polis-16-p024", "answers": false, "why": "Zegt alleen zo snel mogelijk melden, niet de termijn van twee jaar"}
+{"qid": "g-polis-16-p030", "candidate": "polis-16-p025", "answers": false, "why": "Gaat over verklaringen en contractperiode, geen meldtermijn bij terrorisme"}
+{"qid": "g-polis-16-p041", "candidate": "polis-16-p019", "answers": false, "why": "Gaat over kosten van experts, niet over onderzoekskosten bij fraude"}
+{"qid": "g-polis-16-p041", "candidate": "polis-16-p020", "answers": false, "why": "Gaat over contra-expertise en schadeomvang, niet over fraude"}
+{"qid": "g-polis-17-p014", "candidate": "polis-17-p003", "answers": false, "why": "Gaat over hulpverlening, niet over nieuwe sloten"}
+{"qid": "g-polis-17-p014", "candidate": "polis-17-p005", "answers": false, "why": "Gaat over slepen en repatriëring, niet over nieuwe sloten"}
+{"qid": "g-polis-17-p014", "candidate": "polis-17-p021", "answers": false, "why": "Gaat over totaal verlies en diefstal van de camper, niet over sloten"}
+{"qid": "g-polis-17-p014", "candidate": "polis-17-p025", "answers": true, "why": "Vergoedt 50% van de kosten voor nieuwe campersloten als inboedelverzekering niet dekt"}
+{"qid": "g-polis-17-p031", "candidate": "polis-17-p003", "answers": false, "why": "Gaat over hulpverlening, niet over inventaris"}
+{"qid": "g-polis-17-p031", "candidate": "polis-17-p005", "answers": false, "why": "Gaat over slepen en repatriëring, niet over inventaris"}
+{"qid": "g-polis-17-p031", "candidate": "polis-17-p008", "answers": false, "why": "Gaat over aansprakelijkheid, niet over inventaris"}
+{"qid": "g-polis-17-p031", "candidate": "polis-17-p009", "answers": false, "why": "Noemt inventaris als verzekerd, maar zegt niets over fietsen"}
+{"qid": "g-polis-17-p033", "candidate": "polis-17-p008", "answers": false, "why": "Gaat over aansprakelijkheid, niet over ruiten"}
+{"qid": "g-polis-17-p033", "candidate": "polis-17-p010", "answers": false, "why": "Dekt ruitschade, maar zegt niet of een kunststof dakraam een ruit is"}
+{"qid": "g-polis-17-p033", "candidate": "polis-17-p015", "answers": false, "why": "Noemt dakraam alleen bij neerslagschade, niet als ruit"}
+{"qid": "g-polis-17-p033", "candidate": "polis-17-p017", "answers": false, "why": "Beschrijft de volledige cascodekking, geen definitie van ruit"}
+{"qid": "g-polis-18-p007", "candidate": "polis-18-p003", "answers": false, "why": "Definities van partijen, niets over het delen van gegevens"}
+{"qid": "g-polis-18-p007", "candidate": "polis-18-p017", "answers": false, "why": "Gaat over gebruik en aansprakelijkheid, niet over gegevens"}
+{"qid": "g-polis-18-p007", "candidate": "polis-18-p023", "answers": false, "why": "Lijst van uitsluitingen, niets over gegevens"}
+{"qid": "g-polis-18-p007", "candidate": "polis-18-p026", "answers": false, "why": "Lijst van uitsluitingen, niets over gegevens"}
+{"qid": "g-polis-18-p007", "candidate": "polis-18-p028", "answers": false, "why": "Noemt het inschakelen van een expert, niet het doorgeven van gegevens"}
+{"qid": "g-polis-18-p008", "candidate": "polis-18-p019", "answers": false, "why": "Gaat over inboedel, niet over totaal verlies van de boot"}
+{"qid": "g-polis-18-p008", "candidate": "polis-18-p020", "answers": false, "why": "Gaat over extra kosten, niet over totaal verlies"}
+{"qid": "g-polis-18-p008", "candidate": "polis-18-p022", "answers": false, "why": "Noemt totaal verlies alleen bij het eigen risico, zonder definitie"}
+{"qid": "g-polis-18-p008", "candidate": "polis-18-p026", "answers": false, "why": "Lijst van uitsluitingen, geen definitie van totaal verlies"}
+{"qid": "g-polis-18-p008", "candidate": "polis-18-p028", "answers": false, "why": "Gaat over de afwikkeling bij totaal verlies, niet wanneer daarvan sprake is"}
+{"qid": "g-polis-18-p008", "candidate": "polis-18-p029", "answers": false, "why": "Gaat over herstelkosten als er geen totaal verlies is, geen definitie"}
+{"qid": "g-polis-18-p008", "candidate": "polis-18-p030", "answers": false, "why": "Verwijst voor totaal verlies naar artikel 1.20, geeft de definitie niet"}
+{"qid": "g-polis-18-p031", "candidate": "polis-18-p003", "answers": false, "why": "Definities van partijen, niets over de contra-expert"}
+{"qid": "g-polis-18-p031", "candidate": "polis-18-p022", "answers": false, "why": "Gaat over extra kosten en eigen risico, niet over de contra-expert"}
+{"qid": "g-polis-18-p031", "candidate": "polis-18-p025", "answers": false, "why": "Uitsluitingen voor cyber en terrorisme, niet de contra-expert"}
+{"qid": "g-polis-18-p031", "candidate": "polis-18-p026", "answers": false, "why": "Lijst van uitsluitingen, niets over de contra-expert"}
+{"qid": "g-polis-18-p031", "candidate": "polis-18-p028", "answers": false, "why": "Gaat over de expert van de verzekeraar, niet over de contra-expert"}
+{"qid": "g-polis-18-p031", "candidate": "polis-18-p030", "answers": false, "why": "Gaat over schadevaststelling, niet over kosten van de contra-expert"}
+{"qid": "g-polis-18-p031", "candidate": "polis-18-p041", "answers": false, "why": "Terrorismebegrippen, niets over de contra-expert"}
+{"qid": "g-polis-18-p036", "candidate": "polis-18-p034", "answers": false, "why": "Gaat over de no-claimregeling, niet over indexering van de premie"}
+{"qid": "g-polis-18-p036", "candidate": "polis-18-p043", "answers": false, "why": "Gaat over de NHT-limiet, niet over de premie"}
+{"qid": "g-polis-18-p039", "candidate": "polis-18-p025", "answers": false, "why": "Noemt de uitsluiting terrorisme, zonder de doelen"}
+{"qid": "g-polis-18-p039", "candidate": "polis-18-p038", "answers": false, "why": "Inleiding op de terrorismedekking, zonder de doelen"}
+{"qid": "g-polis-18-p039", "candidate": "polis-18-p040", "answers": false, "why": "Noemt de doelen bij het verspreiden van stoffen, niet bij terroristische aanslagen"}
+{"qid": "g-polis-18-p039", "candidate": "polis-18-p042", "answers": false, "why": "Gaat over de begrenzing van de dekking, zonder de doelen"}
+{"qid": "g-polis-19-p005", "candidate": "polis-19-p001", "answers": false, "why": "Algemene inleiding, niets over zelfverdediging"}
+{"qid": "g-polis-19-p005", "candidate": "polis-19-p002", "answers": false, "why": "Contactgegevens en inhoudsopgave, niets over zelfverdediging"}
+{"qid": "g-polis-19-p005", "candidate": "polis-19-p006", "answers": false, "why": "Lijst van uitsluitingen, maar zelfverdediging staat er niet bij"}
+{"qid": "g-polis-19-p014", "candidate": "polis-19-p012", "answers": false, "why": "Noemt € 2.500 voor hulp bij beperkte mobiliteit, niet voor gebitsschade"}
+{"qid": "g-polis-20-p004", "candidate": "polis-20-p001", "answers": false, "why": "Voorwoord en contactgegevens, niets over emigratie"}
+{"qid": "g-polis-20-p004", "candidate": "polis-20-p002", "answers": false, "why": "Inhoudsopgave en verzekerden, niets over emigratie"}
+{"qid": "g-polis-20-p004", "candidate": "polis-20-p005", "answers": false, "why": "Gaat over het niet melden van wijzigingen, noemt emigratie niet"}
+{"qid": "g-polis-20-p004", "candidate": "polis-20-p008", "answers": false, "why": "Gaat over reisduur en gebeurtenissen, niets over emigratie"}
+{"qid": "g-polis-20-p004", "candidate": "polis-20-p011", "answers": false, "why": "Lijst van verzekerde gebeurtenissen, niets over emigratie"}
+{"qid": "g-polis-20-p004", "candidate": "polis-20-p013", "answers": false, "why": "Lijst van verzekerde gebeurtenissen, niets over emigratie"}
+{"qid": "g-polis-20-p004", "candidate": "polis-20-p016", "answers": false, "why": "Gaat over voortijdige terugkeer, niets over emigratie"}
+{"qid": "g-polis-20-p004", "candidate": "polis-20-p017", "answers": false, "why": "Gaat over terugkeer en vertraging, niets over emigratie"}
+{"qid": "g-polis-20-p004", "candidate": "polis-20-p021", "answers": false, "why": "Lijst van uitsluitingen, niets over emigratie"}
+{"qid": "g-polis-20-p004", "candidate": "polis-20-p023", "answers": false, "why": "Gaat over medereizigers en indexatie, niets over emigratie"}
+{"qid": "g-polis-20-p004", "candidate": "polis-20-p024", "answers": false, "why": "Gaat over schade melden, niets over emigratie"}
+{"qid": "g-polis-20-p007", "candidate": "polis-20-p001", "answers": false, "why": "Voorwoord en contactgegevens, geen termijn voor eerder geboekte reizen"}
+{"qid": "g-polis-20-p007", "candidate": "polis-20-p013", "answers": false, "why": "Lijst van verzekerde gebeurtenissen, geen termijn voor eerder geboekte reizen"}
+{"qid": "g-polis-20-p007", "candidate": "polis-20-p018", "answers": false, "why": "Veertien dagen bepaalt hier welke maximale reissom geldt, niet of de reis verzekerd is"}
+{"qid": "g-polis-20-p007", "candidate": "polis-20-p028", "answers": false, "why": "Gaat over vergoeding bij vertraging, geen termijn voor eerdere boeking"}
+{"qid": "g-polis-20-p007", "candidate": "polis-20-p029", "answers": false, "why": "Gaat over vergoeding bij vertraging, geen termijn voor eerdere boeking"}
+{"qid": "g-polis-20-p007", "candidate": "polis-20-p030", "answers": false, "why": "Gaat over vergoeding bij vertraging, geen termijn voor eerdere boeking"}
+{"qid": "g-polis-20-p007", "candidate": "polis-20-p031", "answers": false, "why": "Gaat over vergoeding bij vertraging, geen termijn voor eerdere boeking"}
+{"qid": "g-polis-20-p024", "candidate": "polis-20-p006", "answers": false, "why": "Gaat over verplaatsen en annuleren, niet over geld van de reisorganisatie"}
+{"qid": "g-polis-20-p024", "candidate": "polis-20-p026", "answers": false, "why": "Noemt maximaal de werkelijke schade, maar niet het aftrekken van een vergoeding"}
+{"qid": "g-polis-20-p024", "candidate": "polis-20-p027", "answers": false, "why": "Noemt maximaal de werkelijke schade, maar niet het aftrekken van een vergoeding"}
+{"qid": "g-polis-20-p024", "candidate": "polis-20-p028", "answers": false, "why": "Noemt vergoeding door de reisorganisatie alleen bij vertraging, niet bij annulering"}
+{"qid": "g-polis-20-p024", "candidate": "polis-20-p029", "answers": false, "why": "Gaat over vertraging, niet over aftrek van een vergoeding"}
+{"qid": "g-polis-20-p024", "candidate": "polis-20-p030", "answers": false, "why": "Gaat over vertraging, niet over aftrek van een vergoeding"}
+{"qid": "g-polis-20-p030", "candidate": "polis-20-p029", "answers": true, "why": "Zegt dat bij 32 uur vertraging of langer drie gemiste reisdagen worden betaald"}
+{"qid": "g-polis-20-p030", "candidate": "polis-20-p031", "answers": true, "why": "Zegt dat bij 32 uur vertraging of langer drie gemiste reisdagen worden betaald"}
+{"qid": "g-polis-21-p005", "candidate": "polis-21-p010", "answers": false, "why": "Gaat over werkgeversaansprakelijkheid, zegt niet wanneer een zzp'er ondergeschikte is"}
+{"qid": "g-polis-21-p019", "candidate": "polis-21-p012", "answers": false, "why": "Gaat over het melden van omstandigheden, niet over milieuaantasting"}
+{"qid": "g-polis-21-p019", "candidate": "polis-21-p027", "answers": false, "why": "Gaat over opzet en schadevergoeding, niet over milieuaantasting"}
+{"qid": "g-polis-21-p026", "candidate": "polis-21-p020", "answers": false, "why": "Gaat over motorrijtuigen en fietsen, noemt geen vaartuigen of motorvermogen"}
+{"qid": "g-polis-21-p034", "candidate": "polis-21-p006", "answers": false, "why": "Gaat over dekkingsgebied, geen termijn voor bezwaar"}
+{"qid": "g-polis-21-p034", "candidate": "polis-21-p027", "answers": false, "why": "Gaat over schadevergoeding en verzekerd bedrag, geen termijn voor bezwaar"}
+{"qid": "g-polis-21-p034", "candidate": "polis-21-p042", "answers": false, "why": "Begrippenlijst, geen termijn voor bezwaar"}

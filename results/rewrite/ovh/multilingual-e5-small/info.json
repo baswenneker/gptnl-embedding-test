@@ -1,0 +1,25 @@
+{
+  "key": "multilingual-e5-small",
+  "base": "multilingual-e5-small",
+  "seed": "",
+  "kind": "dense",
+  "path": "models/intfloat__multilingual-e5-small",
+  "parameters": 117653760,
+  "dimension": 384,
+  "device": "mps",
+  "max_tokens": 512,
+  "max_tokens_model": 512,
+  "prompts": {
+    "query": "query: ",
+    "document": "passage: "
+  },
+  "prompts_source": "model card",
+  "truncated_passages": 0.0003,
+  "corpus_hash": "31172c9a2295",
+  "query_hashes": {
+    "rewritten": "932a41249ff4",
+    "rewritten_2": "086e91fbe3ea",
+    "rewritten_3": "9cf2fdf2f661"
+  },
+  "seconds": 2.6
+}

@@ -1,0 +1,120 @@
+{"qid": "g-handl-14-p020", "candidate": "handl-14-p036", "answers": false, "why": "Algemene veiligheidsregels, geen reinigingsinterval voor de kneuzer met rubberen rollen"}
+{"qid": "g-handl-14-p027", "candidate": "handl-14-p001", "answers": false, "why": "Voorblad van de handleiding, niets over hydraulische slangen"}
+{"qid": "g-handl-14-p027", "candidate": "handl-14-p011", "answers": false, "why": "Snijhoogte en controle na botsing, niets over gebruiksduur slangen"}
+{"qid": "g-polis-01-p013", "candidate": "polis-01-p008", "answers": false, "why": "Zegt dat sommige schades geen gevolg hebben, verwijst naar 1.5.4"}
+{"qid": "g-polis-01-p013", "candidate": "polis-01-p010", "answers": false, "why": "Over Roy-Data en opbouw, niet wanneer jaren blijven staan"}
+{"qid": "g-polis-01-p013", "candidate": "polis-01-p012", "answers": false, "why": "Alleen een tabelkop, geen voorwaarde"}
+{"qid": "g-polis-01-p013", "candidate": "polis-01-p016", "answers": false, "why": "Over beëindigen van de verzekering, niet over behoud schadevrije jaren"}
+{"qid": "g-polis-01-p013", "candidate": "polis-01-p040", "answers": false, "why": "Over verhaalsrechtsbijstand, niet over schadevrije jaren"}
+{"qid": "g-polis-01-p013", "candidate": "polis-01-p061", "answers": false, "why": "Over terugbetalen van schade, niet over schadevrije jaren"}
+{"qid": "g-polis-01-p013", "candidate": "polis-01-p064", "answers": false, "why": "Begrippenlijst, niets over behoud van schadevrije jaren"}
+{"qid": "g-polis-01-p033", "candidate": "polis-01-p002", "answers": false, "why": "Dekkingsoverzicht zonder bedragen voor eigen risico"}
+{"qid": "g-polis-01-p033", "candidate": "polis-01-p026", "answers": false, "why": "Beperkt Casco-dekking, geen eigen risico genoemd"}
+{"qid": "g-polis-01-p033", "candidate": "polis-01-p028", "answers": false, "why": "Eigen risico van Beperkt Casco, niet van Beperkt Casco EXTRA"}
+{"qid": "g-polis-01-p033", "candidate": "polis-01-p030", "answers": false, "why": "Over vervangend vervoer, geen eigen risico bij aanrijding"}
+{"qid": "g-polis-01-p033", "candidate": "polis-01-p031", "answers": false, "why": "Noemt 50% vergoeding, geen eigen risico"}
+{"qid": "g-polis-01-p033", "candidate": "polis-01-p032", "answers": false, "why": "Alleen de kop eigen risico, het bedrag ontbreekt"}
+{"qid": "g-polis-01-p035", "candidate": "polis-01-p036", "answers": false, "why": "Allrisk-uitsluitingen, zegt niet dat zelf veroorzaakte schade gedekt is"}
+{"qid": "g-polis-01-p035", "candidate": "polis-01-p038", "answers": false, "why": "Maximale vergoedingen Allrisk, noemt zelf veroorzaakte schade niet"}
+{"qid": "g-polis-01-p038", "candidate": "polis-01-p057", "answers": true, "why": "Zegt: Allrisk nieuwwaarde bij auto's jonger dan 3 jaar, 1e eigenaar"}
+{"qid": "g-polis-01-p039", "candidate": "polis-01-p004", "answers": false, "why": "Inhoudsopgave en verzekerbare auto's, geen soort schade"}
+{"qid": "g-polis-01-p039", "candidate": "polis-01-p020", "answers": false, "why": "Over hulp en reparatie, niet over verhaalsrechtsbijstand"}
+{"qid": "g-polis-01-p039", "candidate": "polis-01-p024", "answers": false, "why": "Over kosten bij WA-dekking, niet over verhaalsrechtsbijstand"}
+{"qid": "g-polis-01-p039", "candidate": "polis-01-p025", "answers": false, "why": "WA-dekking voor schade aan anderen"}
+{"qid": "g-polis-01-p039", "candidate": "polis-01-p040", "answers": false, "why": "Noemt schade door verkeer of onheil, niet blikschade; antwoord wijkt af"}
+{"qid": "g-polis-01-p039", "candidate": "polis-01-p042", "answers": false, "why": "Over geschillen en advocaatkeuze, niet welke schade"}
+{"qid": "g-polis-01-p039", "candidate": "polis-01-p043", "answers": false, "why": "Over advocaatkosten, niet welke schade"}
+{"qid": "g-polis-01-p039", "candidate": "polis-01-p044", "answers": false, "why": "Over eigen risico externe rechtshulp, niet welke schade"}
+{"qid": "g-polis-01-p039", "candidate": "polis-01-p045", "answers": false, "why": "Over maximale kosten, niet welke schade"}
+{"qid": "g-polis-01-p039", "candidate": "polis-01-p064", "answers": false, "why": "Begrippenlijst, noemt geen schade voor verhaalsrechtsbijstand"}
+{"qid": "g-polis-02-p006", "candidate": "polis-02-p003", "answers": false, "why": "Huurdersbelang is verzekerd, maar niet dat de keuken daaronder valt"}
+{"qid": "g-polis-02-p006", "candidate": "polis-02-p007", "answers": false, "why": "Over tuin en garagebox, niet over eigen keuken van huurder"}
+{"qid": "g-polis-02-p006", "candidate": "polis-02-p009", "answers": false, "why": "Over waar de inboedel verzekerd is"}
+{"qid": "g-polis-02-p006", "candidate": "polis-02-p013", "answers": false, "why": "Over diefstal en braakschade, niet over huurdersbelang"}
+{"qid": "g-polis-02-p006", "candidate": "polis-02-p021", "answers": false, "why": "Losse tabelflarden, zegt niet dat een eigen keuken verzekerd is"}
+{"qid": "g-polis-02-p006", "candidate": "polis-02-p024", "answers": false, "why": "Over glasbreuk, niet over een eigen keuken"}
+{"qid": "g-polis-02-p006", "candidate": "polis-02-p036", "answers": false, "why": "Over opruimingskosten en vervangende woonruimte"}
+{"qid": "g-polis-02-p006", "candidate": "polis-02-p047", "answers": false, "why": "Eigen risico bij storm op huurdersbelang, niets over keuken"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p001", "answers": false, "why": "Alleen inhoudsopgave"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p009", "answers": false, "why": "Over locaties en voorwaarden, geen omschrijving van schade"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p013", "answers": false, "why": "Alleen diefstal, niet de volledige omschrijving van schade"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p021", "answers": true, "why": "Zegt: met schade bedoelen wij beschadiging, vernietiging en diefstal van inboedel"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p023", "answers": false, "why": "Uitsluitingen, geen omschrijving van het begrip schade"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p029", "answers": false, "why": "Bijzondere situaties, geen omschrijving van schade"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p039", "answers": false, "why": "Over de wijze van vergoeden, geen omschrijving van schade"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p044", "answers": false, "why": "Over asbest en glas, geen omschrijving van schade"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p046", "answers": false, "why": "Maximale vergoedingen, geen omschrijving van schade"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p047", "answers": false, "why": "Over maximum en eigen risico, geen omschrijving van schade"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p048", "answers": false, "why": "Over dubbele verzekering en wijzigingen, geen omschrijving"}
+{"qid": "g-polis-02-p011", "candidate": "polis-02-p052", "answers": false, "why": "Over verplichtingen bij schade, geen omschrijving"}
+{"qid": "g-polis-02-p041", "candidate": "polis-02-p001", "answers": false, "why": "Alleen inhoudsopgave, geen percentage"}
+{"qid": "g-polis-02-p041", "candidate": "polis-02-p039", "answers": false, "why": "Breekt af voor de regel, geen percentage"}
+{"qid": "g-polis-02-p041", "candidate": "polis-02-p040", "answers": false, "why": "Noemt 40%, maar voor herstelbare inboedel met hogere herstelkosten"}
+{"qid": "g-polis-02-p051", "candidate": "polis-02-p001", "answers": false, "why": "Alleen inhoudsopgave, noemt geen andere polis"}
+{"qid": "g-polis-02-p051", "candidate": "polis-02-p006", "answers": false, "why": "Omschrijft huurdersbelang, niet de gevolgen van een niet-gemelde wijziging"}
+{"qid": "g-polis-02-p051", "candidate": "polis-02-p009", "answers": false, "why": "Over locaties en voorwaarden, niet over niet-gemelde wijziging"}
+{"qid": "g-polis-02-p051", "candidate": "polis-02-p010", "answers": false, "why": "Over dominante oorzaak, niet over wijzigingen"}
+{"qid": "g-polis-02-p051", "candidate": "polis-02-p023", "answers": false, "why": "Uitsluitingen en glas, niet over wijzigingen"}
+{"qid": "g-polis-02-p051", "candidate": "polis-02-p028", "answers": false, "why": "Over verhuur en woningruil, niet over niet-gemelde wijziging"}
+{"qid": "g-polis-02-p051", "candidate": "polis-02-p043", "answers": false, "why": "Over vergoeding huurdersbelang, niet over wijziging of andere polis"}
+{"qid": "g-polis-02-p051", "candidate": "polis-02-p046", "answers": false, "why": "Noemt woonhuisverzekering alleen bij sleutels, ander verband"}
+{"qid": "g-polis-02-p051", "candidate": "polis-02-p050", "answers": false, "why": "Aankoop huurwoning genoemd, maar tekst breekt af voor het antwoord"}
+{"qid": "g-polis-03-p001", "candidate": "polis-03-p039", "answers": false, "why": "Alleen adres- en bedrijfsgegevens"}
+{"qid": "g-polis-03-p004", "candidate": "polis-03-p005", "answers": false, "why": "Voorbeelden van dominante oorzaak, niet hoe die wordt vastgesteld"}
+{"qid": "g-polis-03-p014", "candidate": "polis-03-p004", "answers": false, "why": "Verwijst naar 3.2 voor woning en tuin, niet voor glasdekking"}
+{"qid": "g-polis-03-p014", "candidate": "polis-03-p016", "answers": false, "why": "Glasuitsluitingen zonder verwijzing naar artikel 3.2"}
+{"qid": "g-polis-03-p016", "candidate": "polis-03-p017", "answers": false, "why": "Vorst bij verbouwing staat er niet, alleen vorst bij leegstand"}
+{"qid": "g-polis-03-p029", "candidate": "polis-03-p030", "answers": false, "why": "Andere aftrekregels, geen grens van 40% bij veroudering"}
+{"qid": "g-polis-03-p029", "candidate": "polis-03-p032", "answers": false, "why": "Over sloopwaarde en stacaravan, geen grens van 40%"}
+{"qid": "g-polis-03-p030", "candidate": "polis-03-p031", "answers": false, "why": "Zelfde grondslag, maar voor niet herstellen, niet voor overschreden termijn"}
+{"qid": "g-polis-04-p007", "candidate": "polis-04-p015", "answers": false, "why": "Over onvoorziene uitgaven, niet over incassokosten"}
+{"qid": "g-polis-04-p007", "candidate": "polis-04-p016", "answers": false, "why": "Over kosten en vakantieverblijf, niet over incassokosten"}
+{"qid": "g-polis-04-p007", "candidate": "polis-04-p018", "answers": false, "why": "Over medische kosten, niet over incassokosten"}
+{"qid": "g-polis-04-p007", "candidate": "polis-04-p027", "answers": false, "why": "Over reisrechtsbijstand, niet over incassokosten"}
+{"qid": "g-polis-04-p007", "candidate": "polis-04-p029", "answers": false, "why": "Over kosten rechtsbijstand, geen wetsartikel voor incasso"}
+{"qid": "g-polis-04-p007", "candidate": "polis-04-p034", "answers": false, "why": "Over kosten rechtsbijstand, geen wetsartikel voor incasso"}
+{"qid": "g-polis-04-p007", "candidate": "polis-04-p045", "answers": false, "why": "Vergoedingenoverzicht, niets over incassokosten"}
+{"qid": "g-polis-04-p008", "candidate": "polis-04-p019", "answers": false, "why": "Over bagagedekking, niet over kosten van een eigen expert"}
+{"qid": "g-polis-04-p008", "candidate": "polis-04-p026", "answers": false, "why": "Over rechtsbijstand, niet over een eigen schade-expert"}
+{"qid": "g-polis-04-p008", "candidate": "polis-04-p031", "answers": false, "why": "Over rechtsbijstand, niet over een eigen schade-expert"}
+{"qid": "g-polis-04-p015", "candidate": "polis-04-p013", "answers": false, "why": "Over looptijd en dekkingsgebied, niet over hotel bij garage"}
+{"qid": "g-polis-04-p015", "candidate": "polis-04-p016", "answers": false, "why": "Noemt 21 dagen voor terugkeer, niet hotel bij garage"}
+{"qid": "g-polis-04-p015", "candidate": "polis-04-p033", "answers": false, "why": "Uitsluitingen rechtsbijstand, niets over hotelverblijf"}
+{"qid": "g-polis-04-p015", "candidate": "polis-04-p035", "answers": false, "why": "Over vervangend vervoer en verblijf, geen maximum hotel bij garage"}
+{"qid": "g-polis-04-p015", "candidate": "polis-04-p036", "answers": false, "why": "Dertig dagen vervangend verblijf, een andere dekking"}
+{"qid": "g-polis-04-p025", "candidate": "polis-04-p009", "answers": false, "why": "Drie jaar geldt hier voor reageren op afwijzing, niet melden"}
+{"qid": "g-polis-04-p025", "candidate": "polis-04-p013", "answers": false, "why": "Over looptijd en dekkingsgebied, geen meldtermijn"}
+{"qid": "g-polis-04-p025", "candidate": "polis-04-p018", "answers": false, "why": "Over behandeltermijnen na ongeval, geen meldtermijn"}
+{"qid": "g-polis-04-p025", "candidate": "polis-04-p028", "answers": false, "why": "Een jaar meldtermijn voor rechtsbijstand, ander antwoord"}
+{"qid": "g-polis-04-p025", "candidate": "polis-04-p033", "answers": false, "why": "Een jaar meldtermijn voor rechtsbijstand, ander antwoord"}
+{"qid": "g-polis-04-p025", "candidate": "polis-04-p035", "answers": false, "why": "Over geschil en vervangend vervoer, geen meldtermijn"}
+{"qid": "g-polis-04-p038", "candidate": "polis-04-p018", "answers": false, "why": "Over medische kosten, niet over voertuigtransport"}
+{"qid": "g-polis-04-p038", "candidate": "polis-04-p033", "answers": false, "why": "Uitsluitingen rechtsbijstand, niet over voertuigtransport"}
+{"qid": "g-polis-04-p038", "candidate": "polis-04-p035", "answers": false, "why": "Een werkdag bij vervangend vervoer, andere dekking en termijn"}
+{"qid": "g-polis-04-p038", "candidate": "polis-04-p036", "answers": false, "why": "Over vervangend vervoer en verblijf, geen reparatietermijn"}
+{"qid": "g-polis-04-p038", "candidate": "polis-04-p037", "answers": false, "why": "Autohulpdekking, maar breekt af voor de transportvoorwaarde"}
+{"qid": "g-polis-05-p003", "candidate": "polis-05-p004", "answers": false, "why": "Zelfde logésregel, maar uit de lijst voor gezin en samenwonenden"}
+{"qid": "g-polis-05-p005", "candidate": "polis-05-p001", "answers": false, "why": "Begrippen, geen dekkingsgebied"}
+{"qid": "g-polis-05-p005", "candidate": "polis-05-p003", "answers": false, "why": "Wie verzekerd is, geen dekkingsgebied"}
+{"qid": "g-polis-05-p005", "candidate": "polis-05-p004", "answers": false, "why": "Wie verzekerd is en werk, geen dekkingsgebied"}
+{"qid": "g-polis-05-p005", "candidate": "polis-05-p008", "answers": false, "why": "Over kosten en waarborgsom, geen dekkingsgebied"}
+{"qid": "g-polis-05-p005", "candidate": "polis-05-p011", "answers": false, "why": "Noemt vakantieverblijf in buitenland, geen algemeen dekkingsgebied"}
+{"qid": "g-polis-05-p005", "candidate": "polis-05-p023", "answers": false, "why": "Over verhaalsbijstand, geen dekkingsgebied"}
+{"qid": "g-polis-05-p005", "candidate": "polis-05-p026", "answers": false, "why": "Over advocaatkosten, geen dekkingsgebied"}
+{"qid": "g-polis-05-p005", "candidate": "polis-05-p028", "answers": false, "why": "Over geschillenregeling, geen dekkingsgebied"}
+{"qid": "g-polis-05-p005", "candidate": "polis-05-p033", "answers": false, "why": "Over toepasselijk recht en privacy, geen dekkingsgebied"}
+{"qid": "g-polis-05-p010", "candidate": "polis-05-p003", "answers": false, "why": "Begrippen en verzekerden, geen bedrag voor geleende zaken"}
+{"qid": "g-polis-05-p010", "candidate": "polis-05-p009", "answers": false, "why": "Noemt zorg over andermans zaken, maar geen bedrag"}
+{"qid": "g-polis-05-p010", "candidate": "polis-05-p021", "answers": false, "why": "Over verhaalsbijstand, geen bedrag voor geleende zaken"}
+{"qid": "g-polis-05-p010", "candidate": "polis-05-p023", "answers": false, "why": "Over verhaalsbijstand, geen bedrag voor geleende zaken"}
+{"qid": "g-polis-05-p010", "candidate": "polis-05-p026", "answers": false, "why": "Bedrag gaat over procedures, niet over geleende zaken"}
+{"qid": "g-polis-06-p002", "candidate": "polis-06-p001", "answers": false, "why": "Inhoudsopgave, niets over gewijzigde voorwaarden"}
+{"qid": "g-polis-06-p002", "candidate": "polis-06-p004", "answers": false, "why": "Over gewijzigde gegevens en verzekerden, niet over gewijzigde voorwaarden"}
+{"qid": "g-polis-06-p002", "candidate": "polis-06-p005", "answers": false, "why": "Over meeverzekerden, niet over gewijzigde voorwaarden"}
+{"qid": "g-polis-06-p002", "candidate": "polis-06-p007", "answers": false, "why": "Over wachttijd en kosten, niet over gewijzigde voorwaarden"}
+{"qid": "g-polis-06-p002", "candidate": "polis-06-p010", "answers": false, "why": "Zelfde moment, maar alleen voor de eigen bijdrage"}
+{"qid": "g-polis-06-p002", "candidate": "polis-06-p021", "answers": false, "why": "Dekkingsoverzicht, niets over gewijzigde voorwaarden"}
+{"qid": "g-polis-06-p002", "candidate": "polis-06-p022", "answers": false, "why": "Dekkingsoverzicht, niets over gewijzigde voorwaarden"}
+{"qid": "g-polis-06-p003", "candidate": "polis-06-p001", "answers": false, "why": "Inhoudsopgave, niets over clausules"}
+{"qid": "g-polis-06-p003", "candidate": "polis-06-p005", "answers": false, "why": "Over meeverzekerden, niets over clausules"}
+{"qid": "g-polis-06-p003", "candidate": "polis-06-p007", "answers": false, "why": "Over wachttijd en kosten, niets over clausules"}

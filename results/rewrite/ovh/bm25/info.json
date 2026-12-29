@@ -1,0 +1,7 @@
+{
+  "key": "bm25",
+  "base": "bm25",
+  "kind": "lexical",
+  "settings": "bm25s defaults, Dutch stopwords, Dutch Snowball stemmer",
+  "seconds": 0.2
+}

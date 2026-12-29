@@ -1,0 +1,24 @@
+{
+  "key": "bge-m3",
+  "base": "bge-m3",
+  "seed": "",
+  "kind": "dense",
+  "path": "models/BAAI__bge-m3",
+  "parameters": 567754752,
+  "dimension": 1024,
+  "device": "mps",
+  "max_tokens": 1024,
+  "max_tokens_model": 8192,
+  "prompts": {
+    "query": "",
+    "document": ""
+  },
+  "prompts_source": "model configuration",
+  "truncated_passages": 0.0,
+  "corpus_hash": "3f8dfc2a8440",
+  "query_hashes": {
+    "bedrijf_en": "ba1026a340cc",
+    "bedrijf_nl": "afebda906ab2"
+  },
+  "seconds": 174.5
+}

@@ -1,0 +1,120 @@
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p024", "answers": false, "why": "reiniging melkkan en zetgroep, geen spoelingen na stilstand"}
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p026", "answers": false, "why": "ontkalking, geen spoelingen na stilstand"}
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p027", "answers": false, "why": "ontkalking, geen spoelingen na stilstand"}
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p028", "answers": false, "why": "spoelingen bij ontkalken, niet na drie dagen stilstand"}
+{"qid": "g-handl-10-p011", "candidate": "handl-10-p035", "answers": false, "why": "technische gegevens, geen spoelingen"}
+{"qid": "g-handl-10-p013", "candidate": "handl-10-p021", "answers": false, "why": "fabriekswaarden en reiniging, niets over kopjes voorverwarmen"}
+{"qid": "g-handl-10-p013", "candidate": "handl-10-p035", "answers": false, "why": "warm kopjesblad, geen methode om kopjes voor te verwarmen"}
+{"qid": "g-handl-10-p016", "candidate": "handl-10-p002", "answers": false, "why": "bedieningspaneel, knop van melkkan niet genoemd"}
+{"qid": "g-handl-10-p016", "candidate": "handl-10-p003", "answers": true, "why": "noemt E5 als knop voor verwijdering van de melkkan"}
+{"qid": "g-handl-10-p016", "candidate": "handl-10-p033", "answers": false, "why": "problemen oplossen, melkkan niet genoemd"}
+{"qid": "g-handl-10-p025", "candidate": "handl-10-p004", "answers": false, "why": "eerste gebruik en filter, zetgroep niet genoemd"}
+{"qid": "g-handl-10-p025", "candidate": "handl-10-p005", "answers": false, "why": "filter tien seconden onderdompelen, niet de zetgroep"}
+{"qid": "g-handl-10-p025", "candidate": "handl-10-p007", "answers": false, "why": "inschakelen en filter, zetgroep niet genoemd"}
+{"qid": "g-handl-10-p025", "candidate": "handl-10-p008", "answers": false, "why": "teststrookje onderdompelen, niet de zetgroep"}
+{"qid": "g-handl-10-p025", "candidate": "handl-10-p021", "answers": false, "why": "reiniging koffiedikbakje, geen weektijd zetgroep"}
+{"qid": "g-handl-10-p025", "candidate": "handl-10-p026", "answers": false, "why": "zetgroep terugplaatsen, geen weektijd"}
+{"qid": "g-handl-10-p025", "candidate": "handl-10-p027", "answers": false, "why": "ontkalking, geen weektijd zetgroep"}
+{"qid": "g-handl-10-p025", "candidate": "handl-10-p028", "answers": false, "why": "ontkalking, geen weektijd zetgroep"}
+{"qid": "g-handl-10-p025", "candidate": "handl-10-p035", "answers": false, "why": "technische gegevens, geen weektijd zetgroep"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p017", "answers": false, "why": "kaarten en printrol, geen termijn voor bonkopie"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p021", "answers": false, "why": "creditcard en reservering, geen termijn voor bonkopie"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p022", "answers": false, "why": "reservering en autorisatiecode, geen termijn voor bonkopie"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p023", "answers": false, "why": "terugbetaling, geen termijn voor bonkopie"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p024", "answers": false, "why": "mobiele betaling en annuleren, geen termijn voor bonkopie"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p025", "answers": false, "why": "annulering, geen termijn voor bonkopie"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p030", "answers": false, "why": "parametersessie, geen termijn voor bonkopie"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p032", "answers": false, "why": "totalenrapport, geen termijn voor bonkopie"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p033", "answers": false, "why": "journaal en kopiebonnen, geen termijn van 5 minuten"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p034", "answers": false, "why": "journaalinstelling, geen termijn van 5 minuten"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p040", "answers": false, "why": "storingen, geen termijn voor bonkopie"}
+{"qid": "g-handl-11-p013", "candidate": "handl-11-p045", "answers": false, "why": "printrollen bestellen, geen termijn voor bonkopie"}
+{"qid": "g-handl-11-p016", "candidate": "handl-11-p031", "answers": false, "why": "rapporten afdrukken, niets over lege printrol"}
+{"qid": "g-handl-11-p016", "candidate": "handl-11-p032", "answers": false, "why": "totalenrapport afdrukken, niets over lege printrol"}
+{"qid": "g-handl-11-p016", "candidate": "handl-11-p033", "answers": false, "why": "journaal afdrukken, niets over lege printrol"}
+{"qid": "g-handl-11-p016", "candidate": "handl-11-p044", "answers": false, "why": "supplies bestellen, niet rapporten opnieuw afdrukken"}
+{"qid": "g-handl-11-p016", "candidate": "handl-11-p045", "answers": false, "why": "printrollen bestellen, niet rapporten opnieuw afdrukken"}
+{"qid": "g-handl-11-p021", "candidate": "handl-11-p001", "answers": false, "why": "inleiding en inhoudsopgave, niets over reservering"}
+{"qid": "g-handl-11-p021", "candidate": "handl-11-p003", "answers": false, "why": "inhoudsopgave en onderdelen, niets over reservering"}
+{"qid": "g-handl-11-p021", "candidate": "handl-11-p007", "answers": false, "why": "communicatie-instellingen, niets over reservering"}
+{"qid": "g-handl-11-p021", "candidate": "handl-11-p018", "answers": false, "why": "transactietypen hangen van acquirer af, niet bedrag en duur reservering"}
+{"qid": "g-handl-11-p021", "candidate": "handl-11-p019", "answers": false, "why": "parameterrapport, geen grenzen aan reservering"}
+{"qid": "g-handl-11-p021", "candidate": "handl-11-p037", "answers": false, "why": "batterij, niets over reservering"}
+{"qid": "g-handl-11-p021", "candidate": "handl-11-p039", "answers": false, "why": "batterij, niets over reservering"}
+{"qid": "g-handl-11-p021", "candidate": "handl-11-p048", "answers": false, "why": "begrippenlijst, niets over reservering"}
+{"qid": "g-handl-11-p033", "candidate": "handl-11-p018", "answers": false, "why": "transactietypen, niets over tweede bon"}
+{"qid": "g-handl-11-p033", "candidate": "handl-11-p023", "answers": false, "why": "terugbetaling, niets over opslag tweede bon"}
+{"qid": "g-handl-11-p033", "candidate": "handl-11-p034", "answers": false, "why": "tweede bon pas bij dagafsluiting, opslag in geheugen niet genoemd"}
+{"qid": "g-handl-11-p033", "candidate": "handl-11-p040", "answers": false, "why": "storingen, niets over tweede bon"}
+{"qid": "g-handl-11-p033", "candidate": "handl-11-p044", "answers": false, "why": "terminal ID en supplies, niets over tweede bon"}
+{"qid": "g-handl-11-p033", "candidate": "handl-11-p045", "answers": false, "why": "printrollen bestellen, niets over tweede bon"}
+{"qid": "g-handl-11-p033", "candidate": "handl-11-p048", "answers": false, "why": "begrip journaal, niet waar tweede bon blijft"}
+{"qid": "g-handl-11-p035", "candidate": "handl-11-p001", "answers": false, "why": "inleiding en inhoudsopgave, geen reinigingsmiddel"}
+{"qid": "g-handl-11-p035", "candidate": "handl-11-p003", "answers": false, "why": "alleen inhoudsopgave over reinigen, geen reinigingskaart"}
+{"qid": "g-handl-11-p035", "candidate": "handl-11-p030", "answers": false, "why": "parametersessie, niets over reinigen"}
+{"qid": "g-handl-11-p035", "candidate": "handl-11-p036", "answers": true, "why": "reinigingskaarten voor chipkaartlezer en magneetkaartlezer genoemd"}
+{"qid": "g-handl-12-p005", "candidate": "handl-12-p054", "answers": false, "why": "heet tijdens gebruik, niets over risico na uitschakelen"}
+{"qid": "g-handl-12-p022", "candidate": "handl-12-p020", "answers": false, "why": "23:59 geldt voor de timer, niet voor Einde"}
+{"qid": "g-handl-12-p022", "candidate": "handl-12-p021", "answers": false, "why": "23:59 geldt voor de tijdsduur, niet voor Einde"}
+{"qid": "g-handl-12-p026", "candidate": "handl-12-p012", "answers": false, "why": "verwarmingsmethoden, geen verschil met kerntemperatuur"}
+{"qid": "g-handl-12-p026", "candidate": "handl-12-p025", "answers": false, "why": "braadthermometer plaatsen, geen 10 graden verschil genoemd"}
+{"qid": "g-handl-12-p026", "candidate": "handl-12-p058", "answers": false, "why": "bak- en braadtips, geen verschil met kerntemperatuur"}
+{"qid": "g-handl-12-p026", "candidate": "handl-12-p063", "answers": false, "why": "testgerechten, geen verschil met kerntemperatuur"}
+{"qid": "g-handl-12-p069", "candidate": "handl-12-p001", "answers": false, "why": "veiligheid, geen luchtspleet genoemd"}
+{"qid": "g-handl-12-p069", "candidate": "handl-12-p003", "answers": false, "why": "veiligheid, geen luchtspleet genoemd"}
+{"qid": "g-handl-12-p069", "candidate": "handl-12-p008", "answers": false, "why": "materiële schade, geen luchtspleet genoemd"}
+{"qid": "g-handl-12-p069", "candidate": "handl-12-p009", "answers": false, "why": "milieu en energie, geen luchtspleet genoemd"}
+{"qid": "g-handl-12-p069", "candidate": "handl-12-p048", "answers": false, "why": "apparaatdeur uitnemen, geen luchtspleet genoemd"}
+{"qid": "g-handl-12-p069", "candidate": "handl-12-p065", "answers": false, "why": "montage en meubeltemperatuur, geen luchtspleet genoemd"}
+{"qid": "g-handl-12-p069", "candidate": "handl-12-p066", "answers": false, "why": "inbouw onder werkblad, geen 4 mm luchtspleet"}
+{"qid": "g-handl-12-p069", "candidate": "handl-12-p067", "answers": false, "why": "inbouw hoge kast, geen 4 mm luchtspleet"}
+{"qid": "g-handl-13-p007", "candidate": "handl-13-p002", "answers": false, "why": "welkomsttekst, niets over banden"}
+{"qid": "g-handl-13-p007", "candidate": "handl-13-p003", "answers": false, "why": "inhoudsopgave, niets over eisen aan banden"}
+{"qid": "g-handl-13-p007", "candidate": "handl-13-p050", "answers": false, "why": "colofon, niets over banden"}
+{"qid": "g-handl-13-p032", "candidate": "handl-13-p002", "answers": false, "why": "welkomsttekst, niets over laden"}
+{"qid": "g-handl-13-p032", "candidate": "handl-13-p003", "answers": false, "why": "inhoudsopgave, niets over einde laden"}
+{"qid": "g-handl-13-p032", "candidate": "handl-13-p010", "answers": false, "why": "weergave tijdens laden, niet dat paneel uitgaat na voltooiing"}
+{"qid": "g-handl-13-p032", "candidate": "handl-13-p025", "answers": false, "why": "parkeerrem en selectiehendel, niets over einde laden"}
+{"qid": "g-handl-13-p032", "candidate": "handl-13-p027", "answers": false, "why": "paneel uit na afzetten contact, niet na laden"}
+{"qid": "g-handl-13-p032", "candidate": "handl-13-p028", "answers": false, "why": "werking tractiebatterij, geen teken van voltooid laden"}
+{"qid": "g-handl-13-p032", "candidate": "handl-13-p029", "answers": false, "why": "laden stopt automatisch, niet waaraan je dat ziet"}
+{"qid": "g-handl-13-p032", "candidate": "handl-13-p030", "answers": false, "why": "stopcontact en laadkabel, geen teken van voltooid laden"}
+{"qid": "g-handl-13-p032", "candidate": "handl-13-p047", "answers": false, "why": "12V-accu, niet laden tractiebatterij"}
+{"qid": "g-handl-13-p040", "candidate": "handl-13-p003", "answers": false, "why": "inhoudsopgave, niets over snel knipperen"}
+{"qid": "g-handl-13-p040", "candidate": "handl-13-p007", "answers": false, "why": "banden en instrumentenpaneel, niets over snel knipperen"}
+{"qid": "g-handl-13-p040", "candidate": "handl-13-p008", "answers": false, "why": "rode waarschuwingslampjes, geen richtingaanwijzer"}
+{"qid": "g-handl-13-p040", "candidate": "handl-13-p009", "answers": false, "why": "oranje waarschuwingslampjes, geen richtingaanwijzer"}
+{"qid": "g-handl-13-p040", "candidate": "handl-13-p010", "answers": false, "why": "normaal knipperen richtingaanwijzer, geen defecte lamp genoemd"}
+{"qid": "g-handl-13-p040", "candidate": "handl-13-p027", "answers": false, "why": "auto afzetten, niets over richtingaanwijzer"}
+{"qid": "g-handl-13-p044", "candidate": "handl-13-p045", "answers": false, "why": "montage bumper, verlichting als laatste; demontage niet beschreven"}
+{"qid": "g-handl-14-p003", "candidate": "handl-14-p001", "answers": false, "why": "voorblad, niets over proefdraaien"}
+{"qid": "g-handl-14-p003", "candidate": "handl-14-p002", "answers": false, "why": "instructieplicht dealer, proefdraaien niet genoemd"}
+{"qid": "g-handl-14-p003", "candidate": "handl-14-p025", "answers": false, "why": "onderhoud, niets over proefdraaien"}
+{"qid": "g-handl-14-p003", "candidate": "handl-14-p036", "answers": false, "why": "veiligheidsaanwijzingen, niets over proefdraaien bij aflevering"}
+{"qid": "g-handl-14-p004", "candidate": "handl-14-p005", "answers": false, "why": "aftakas inkorten en controleren, dwarsverbinding niet genoemd"}
+{"qid": "g-handl-14-p004", "candidate": "handl-14-p006", "answers": false, "why": "hoek en overlapping aftakas, dwarsverbinding niet genoemd"}
+{"qid": "g-handl-14-p004", "candidate": "handl-14-p007", "answers": false, "why": "beschermingen en fronthef, dwarsverbinding niet genoemd"}
+{"qid": "g-handl-14-p004", "candidate": "handl-14-p008", "answers": false, "why": "schade aan haak en kettingen, niet aan aftakas"}
+{"qid": "g-handl-14-p004", "candidate": "handl-14-p009", "answers": false, "why": "snelkoppelraam, schade aan aftakas niet genoemd"}
+{"qid": "g-handl-14-p004", "candidate": "handl-14-p010", "answers": false, "why": "aanbouwbok, schade aan aftakas niet genoemd"}
+{"qid": "g-handl-14-p004", "candidate": "handl-14-p032", "answers": false, "why": "messen en technische gegevens, geen dwarsverbinding"}
+{"qid": "g-handl-14-p004", "candidate": "handl-14-p038", "answers": false, "why": "aftakas aanpassen, dwarsverbinding niet genoemd"}
+{"qid": "g-handl-14-p004", "candidate": "handl-14-p039", "answers": false, "why": "aftakas en smeermiddelen, dwarsverbinding niet genoemd"}
+{"qid": "g-handl-14-p013", "candidate": "handl-14-p001", "answers": false, "why": "voorblad, geen draairichting"}
+{"qid": "g-handl-14-p013", "candidate": "handl-14-p002", "answers": false, "why": "productaansprakelijkheid, geen draairichting"}
+{"qid": "g-handl-14-p013", "candidate": "handl-14-p003", "answers": false, "why": "overdrachtsinstructies, geen draairichting schijven"}
+{"qid": "g-handl-14-p013", "candidate": "handl-14-p004", "answers": false, "why": "waarschuwingen en aankoppelen, geen draairichting schijven"}
+{"qid": "g-handl-14-p013", "candidate": "handl-14-p009", "answers": false, "why": "snelkoppelraam, geen draairichting"}
+{"qid": "g-handl-14-p013", "candidate": "handl-14-p011", "answers": false, "why": "instellingen en controle, geen draairichting schijven"}
+{"qid": "g-handl-14-p013", "candidate": "handl-14-p012", "answers": false, "why": "noemt draairichting aftakas, niet hoe schijven draaien"}
+{"qid": "g-handl-14-p013", "candidate": "handl-14-p014", "answers": false, "why": "maaien en zwadvormers, geen draairichting maaischijven"}
+{"qid": "g-handl-14-p013", "candidate": "handl-14-p041", "answers": false, "why": "draairichting NOVADISC in lijst, niet NOVACAT"}
+{"qid": "g-handl-14-p020", "candidate": "handl-14-p001", "answers": false, "why": "voorblad, geen reinigingsinterval"}
+{"qid": "g-handl-14-p020", "candidate": "handl-14-p012", "answers": false, "why": "gebruik en controle, geen reinigingsinterval kneuzer"}
+{"qid": "g-handl-14-p020", "candidate": "handl-14-p017", "answers": false, "why": "tandenkneuzer, geen reinigingsinterval walskneuzer"}
+{"qid": "g-handl-14-p020", "candidate": "handl-14-p018", "answers": false, "why": "werking walskneuzer, geen reinigingsinterval"}
+{"qid": "g-handl-14-p020", "candidate": "handl-14-p021", "answers": false, "why": "om de 20 uur smering kettingaandrijving, niet schoonmaken"}
+{"qid": "g-handl-14-p020", "candidate": "handl-14-p025", "answers": false, "why": "algemeen onderhoud, geen interval van 20 uur"}
+{"qid": "g-handl-14-p020", "candidate": "handl-14-p026", "answers": false, "why": "onderhoud en reinigen algemeen, geen interval kneuzer"}
+{"qid": "g-handl-14-p020", "candidate": "handl-14-p027", "answers": false, "why": "hydrauliek en oliepeil, geen reinigingsinterval kneuzer"}
+{"qid": "g-handl-14-p020", "candidate": "handl-14-p029", "answers": false, "why": "olie verversen, geen reinigingsinterval kneuzer"}

@@ -1,0 +1,282 @@
+[
+ {
+  "type": "polis",
+  "organisation": "InShared",
+  "topic": "autoverzekering",
+  "title": "Bijzondere Voorwaarden Autoverzekering InShared (VA-1026)",
+  "url": "https://www.inshared.nl/documenten/download/voorwaarden-autoverzekering.pdf",
+  "pages": 34,
+  "words": 15508,
+  "version": "2026-10"
+ },
+ {
+  "type": "polis",
+  "organisation": "Interpolis",
+  "topic": "inboedelverzekering",
+  "title": "Inboedelverzekering Verzekeringsvoorwaarden All-Risk (INB-RV-50-261)",
+  "url": "https://www.interpolis.nl/-/media/files/inb-rv-50-261.pdf",
+  "pages": 46,
+  "words": 11496,
+  "version": "2026-12"
+ },
+ {
+  "type": "polis",
+  "organisation": "Centraal Beheer",
+  "topic": "woonhuis/opstalverzekering",
+  "title": "Verzekeringsvoorwaarden Opstalverzekering (WOO-RV-51-261)",
+  "url": "https://www.centraalbeheer.nl/-/media/files/prive/verzekeringen/woonverzekering/polisvoorwaarden-opstalverzekering.pdf",
+  "pages": 33,
+  "words": 8401,
+  "version": "2026-12"
+ },
+ {
+  "type": "polis",
+  "organisation": "ANWB",
+  "topic": "doorlopende reisverzekering",
+  "title": "Voorwaarden ANWB Doorlopende Reis- en Annuleringsverzekering (DRA ANL 03-26)",
+  "url": "https://merk.anwb.nl/m/6edb8dfbb63d9c35/original/polisvoorwaarden-anwb-reis-en-annuleringsverzekering-doorlopend.pdf",
+  "pages": 37,
+  "words": 13107,
+  "version": "2026-03"
+ },
+ {
+  "type": "polis",
+  "organisation": "ZLM Verzekeringen",
+  "topic": "aansprakelijkheidsverzekering particulier",
+  "title": "Voorwaarden Aansprakelijkheidsverzekering voor particulieren",
+  "url": "https://www.zlm.nl/voorwaarden/voorwaarden_aansprakelijkheidsverzekering.pdf",
+  "pages": 20,
+  "words": 6889,
+  "version": "2026-05"
+ },
+ {
+  "type": "polis",
+  "organisation": "DAS",
+  "topic": "rechtsbijstandverzekering",
+  "title": "Bijzondere polisvoorwaarden DAS voor Particulieren Totaal - Rechtsbijstandverzekering (122)",
+  "url": "https://assets.das.nl/v3/assets/bltc9480c8ac1be880d/blt7632eafbd4ec6da9/69300875ad67797a35d34027/(01-2025)_122_BPV_DAS_voor_Particulieren_Totaal_(11.2025).pdf",
+  "pages": 19,
+  "words": 6676,
+  "version": "2025-01"
+ },
+ {
+  "type": "polis",
+  "organisation": "ANWB",
+  "topic": "fietsverzekering",
+  "title": "Voorwaarden ANWB Fietsverzekering (DRF ANC 04-26)",
+  "url": "https://merk.anwb.nl/m/6c8ee37ca4fa87b6/original/polisvoorwaarden-anwb-fietsverzekering.pdf",
+  "pages": 15,
+  "words": 6582,
+  "version": "2026-04"
+ },
+ {
+  "type": "polis",
+  "organisation": "Figo",
+  "topic": "huisdierenverzekering",
+  "title": "Polisvoorwaarden Figo Huisdierenverzekering",
+  "url": "https://figopet.nl/wp-content/uploads/sites/4/2025/09/Polisvoorwaarden-2025-09-FIGO-NL.pdf",
+  "pages": 22,
+  "words": 7783,
+  "version": "2025-09"
+ },
+ {
+  "type": "polis",
+  "organisation": "Univé",
+  "topic": "basis zorgverzekering",
+  "title": "Univé Zorg Basis polis Verzekeringsvoorwaarden 2026",
+  "url": "https://www.unive.nl/binaries/br/content/assets/particulier-sales/zorgverzekering/2026/bv-voorwaarden/voorwaarden-2026-unive-zorg-basis-polis.pdf",
+  "pages": 65,
+  "words": 29953,
+  "version": "2026"
+ },
+ {
+  "type": "polis",
+  "organisation": "VGZ",
+  "topic": "aanvullende en tandartsverzekering",
+  "title": "Verzekeringsvoorwaarden 2026 VGZ Zorgt Instap, Goed, Beter, Best en VGZ Zorgt Tand Instap, Goed, Beter, Best",
+  "url": "https://voorwaarden.vgz.nl/d9026-202511-vgz-zorgt-goed-beter-best-2026.pdf",
+  "pages": 49,
+  "words": 18159,
+  "version": "2026-01"
+ },
+ {
+  "type": "polis",
+  "organisation": "a.s.r.",
+  "topic": "uitvaartverzekering",
+  "title": "Polisvoorwaarden van De Uitvaartverzekering van a.s.r. (FU 2026.01)",
+  "url": "https://portaal.uitvaart.asr.nl/api/Download/Polisvoorwaarden?product=FUI&koopsom=false&ext=.pdf&download=true",
+  "pages": 13,
+  "words": 4651,
+  "version": "2026-01"
+ },
+ {
+  "type": "polis",
+  "organisation": "FBTO",
+  "topic": "overlijdensrisicoverzekering",
+  "title": "Voorwaarden Overlijdensrisicoverzekering ORV25 FBTO",
+  "url": "https://www.fbto.nl/-/media/documenten/orv/overlijdensrisicoverzekering-voorwaarden-orv25.pdf",
+  "pages": 39,
+  "words": 12203,
+  "version": "2025-03"
+ },
+ {
+  "type": "polis",
+  "organisation": "Movir",
+  "topic": "arbeidsongeschiktheidsverzekering (AOV) zelfstandigen",
+  "title": "Voorwaarden van verzekering Movir Momentum Sommen AOV (MM SOMMEN AOV 2025/1)",
+  "url": "https://movir-movir-p01.s3.eu-central-1.amazonaws.com/2022-06/Movir-Momentum_Voorwaarden-Sommen_digitaal_DEF_1.pdf",
+  "pages": 24,
+  "words": 12288,
+  "version": "2025"
+ },
+ {
+  "type": "polis",
+  "organisation": "Hiscox",
+  "topic": "cyberverzekering",
+  "title": "CyberClear by Hiscox Polisvoorwaarden Cyber en data risks verzekering (HCC-2022/01)",
+  "url": "https://adviseur.hiscox.nl/sites/adviseurnl/files/2022-09/Polisvoorwaarden%20CyberClear%20by%20Hiscox%20HCC-202201.pdf",
+  "pages": 28,
+  "words": 10627,
+  "version": "2022"
+ },
+ {
+  "type": "polis",
+  "organisation": "NH1816",
+  "topic": "motorverzekering casco",
+  "title": "Bijzondere Voorwaarden Cascoverzekering Motoren NH1816 (M7)",
+  "url": "https://voorwaarden.nh1816.nl/m7.pdf",
+  "pages": 18,
+  "words": 6006,
+  "version": "2025-11"
+ },
+ {
+  "type": "polis",
+  "organisation": "OHRA",
+  "topic": "caravanverzekering",
+  "title": "Voorwaarden OHRA Caravanverzekering (CR2411)",
+  "url": "https://www.Ohra.nl/binaries/content/assets/polisvoorwaarden/cr2411.pdf",
+  "pages": 23,
+  "words": 10366,
+  "version": "CR2411"
+ },
+ {
+  "type": "polis",
+  "organisation": "Aveco",
+  "topic": "camperverzekering",
+  "title": "Bijzondere Voorwaarden Camperverzekering Aveco (CAM24)",
+  "url": "https://www.avecoverzekeringen.nl/media/773/download/Bijzondere%20voorwaarden%20Aveco%20-%20camper%20CAM24.pdf",
+  "pages": 29,
+  "words": 7621,
+  "version": "CAM24"
+ },
+ {
+  "type": "polis",
+  "organisation": "Kuiper Verzekeringen",
+  "topic": "pleziervaartuigenverzekering",
+  "title": "Polisvoorwaarden Pleziervaartuigenverzekering Kuiper Verzekeringen (PLV2025)",
+  "url": "https://www.kuiperverzekeringen.nl/files/download/68e674dbc1e9c482327952.pdf",
+  "pages": 16,
+  "words": 8610,
+  "version": "PLV2025"
+ },
+ {
+  "type": "polis",
+  "organisation": "Univé",
+  "topic": "ongevallenverzekering",
+  "title": "Voorwaarden Ongevallenverzekering Univé (versie 4)",
+  "url": "https://www.unive.nl/binaries/br/content/assets/particulier-sales/ongevallenverzekering/voorwaarden-ongevallenverzekering",
+  "pages": 13,
+  "words": 3181,
+  "version": "versie 4, 04.26"
+ },
+ {
+  "type": "polis",
+  "organisation": "Promovendum",
+  "topic": "doorlopende annuleringsverzekering",
+  "title": "Specifieke Verzekeringsvoorwaarden Doorlopende Annuleringsverzekering Promovendum (P25-DLA-01)",
+  "url": "https://promovendum.nl/sites/default/files/docs/Verzekeringsvoorwaarden-doorlopende-annuleringsverzekering-P25-DLA-01.pdf",
+  "pages": 20,
+  "words": 7138,
+  "version": "P25-DLA-01"
+ },
+ {
+  "type": "polis",
+  "organisation": "a.s.r.",
+  "topic": "bedrijfsaansprakelijkheidsverzekering (AVB)",
+  "title": "Voorwaarden verzekering Aansprakelijkheid voor bedrijven a.s.r. (AVB 2024-01)",
+  "url": "https://www.cumela.nl/media/9964/download?delta=0",
+  "pages": 24,
+  "words": 8506,
+  "version": "2024-01"
+ },
+ {
+  "type": "polis",
+  "organisation": "De Vereende",
+  "topic": "beroepsaansprakelijkheidsverzekering (BAVAM)",
+  "title": "Polisvoorwaarden Beroepsaansprakelijkheid BAVAM-polis De Vereende (CM-2024)",
+  "url": "https://vereende.nl/wp-content/uploads/2025/08/dv_bavam_cm_2024.pdf",
+  "pages": 21,
+  "words": 13063,
+  "version": "CM-2024"
+ },
+ {
+  "type": "polis",
+  "organisation": "Allianz",
+  "topic": "bestuurdersaansprakelijkheidsverzekering",
+  "title": "Verzekeringsvoorwaarden Aansprakelijkheidsverzekering voor bestuurders en commissarissen Allianz (ABC25)",
+  "url": "https://www.allianz.nl/content/dam/onemarketing/benelu/allianz-nl/local/s/S1657.pdf",
+  "pages": 12,
+  "words": 8213,
+  "version": "ABC25"
+ },
+ {
+  "type": "polis",
+  "organisation": "Avéro Achmea",
+  "topic": "verzuimverzekering werkgever",
+  "title": "Verzuimverzekering Algemene Voorwaarden Avéro Achmea (INC-PV-21-261)",
+  "url": "https://www.averoachmea.nl/-/media/files/zakelijk/verzuim/voorwaarden-2026/algemene-voorwaarden--verzuimverzekering---inc-pv-21-261.pdf",
+  "pages": 23,
+  "words": 6002,
+  "version": "2025-07"
+ },
+ {
+  "type": "polis",
+  "organisation": "elipsLife",
+  "topic": "WGA-eigenrisicodragersverzekering",
+  "title": "Algemene Voorwaarden WGA-ERD elipsLife",
+  "url": "https://www.elipslife.com/nld/scmedia/Public/Downloads/Documents/Contract-and-Product/nl/2026/elipsLife-voorwaardenWGA-ERD-2026.pdf",
+  "pages": 15,
+  "words": 6275,
+  "version": "2026-07"
+ },
+ {
+  "type": "polis",
+  "organisation": "De Goudse",
+  "topic": "inventaris- en goederenverzekering",
+  "title": "Productvoorwaarden Inventaris/Goederen De Goudse (CompleetVerzekerd Mijn bedrijf)",
+  "url": "https://www.goudse.nl/-/media/files/goudse/voorwaarden/productvoorwaarden-inventaris-goederen-992193.pdf",
+  "pages": 21,
+  "words": 7046,
+  "version": "2024-10"
+ },
+ {
+  "type": "polis",
+  "organisation": "TVM",
+  "topic": "goederentransportverzekering",
+  "title": "Polisvoorwaarden Goederentransportverzekering TVM (GTP01012026)",
+  "url": "https://www.tvm.nl/sites/default/files/2025-09/GTP01012026.pdf",
+  "pages": 22,
+  "words": 8881,
+  "version": "2026-01"
+ },
+ {
+  "type": "polis",
+  "organisation": "Avéro Achmea",
+  "topic": "agrarische verzekering veehouderij en teelt",
+  "title": "BedrijfActiefPolis Agrarisch Veehouderij en Teelt in gebouwen Avéro Achmea (251-BV-62-VET-A)",
+  "url": "https://averoachmea.nl/-/media/files/zakelijk/bap-agrarisch/voorwaarden-2025/251-bv-62-vet-a.pdf",
+  "pages": 15,
+  "words": 3761,
+  "version": "2025-01"
+ }
+]

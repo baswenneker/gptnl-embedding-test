@@ -1,0 +1,4821 @@
+{
+ "window_words": 12,
+ "rows_scanned": {
+  "dpc": 127715,
+  "common-crawl": 63519,
+  "dansknaw": 57104,
+  "wikiwijs": 124501,
+  "officiele-bekendmakingen": 1826487,
+  "woogle": 4358740,
+  "rechtspraak": 918799
+ },
+ "documents": {
+  "2026D65620": {
+   "windows": 139,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65636": {
+   "windows": 12,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65637": {
+   "windows": 75,
+   "found": 4,
+   "share": 0.0533,
+   "by_subset": {
+    "officiele-bekendmakingen": 4
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Digitale leermiddelen; Brief regering; Voorhang wijziging stichting Edu-V (herdruk)"
+   }
+  },
+  "2026D65642": {
+   "windows": 149,
+   "found": 2,
+   "share": 0.0134,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1130.2j.2024.366.doc.1"
+   }
+  },
+  "2026D65651": {
+   "windows": 94,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65655": {
+   "windows": 162,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65658": {
+   "windows": 56,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65663": {
+   "windows": 289,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65665": {
+   "windows": 115,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65667": {
+   "windows": 132,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65669": {
+   "windows": 3,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65676": {
+   "windows": 41,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65678": {
+   "windows": 106,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65680": {
+   "windows": 120,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65683": {
+   "windows": 385,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65685": {
+   "windows": 256,
+   "found": 1,
+   "share": 0.0039,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Uitvoeringsprogramma vergunningverlening | toezicht | handhaving 2024-2025 Gemeenten Harlingen en Terschelling"
+   }
+  },
+  "2026D65687": {
+   "windows": 109,
+   "found": 1,
+   "share": 0.0092,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Beleidsoverzicht Technologie 1987-1988"
+   }
+  },
+  "2026D65689": {
+   "windows": 7,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65692": {
+   "windows": 1587,
+   "found": 19,
+   "share": 0.012,
+   "by_subset": {
+    "dpc": 5,
+    "officiele-bekendmakingen": 19,
+    "woogle": 16,
+    "rechtspraak": 11
+   },
+   "best_row": {
+    "found": 6,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1058.2j.2019.12.doc.1"
+   }
+  },
+  "2026D65695": {
+   "windows": 17,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65698": {
+   "windows": 12,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65700": {
+   "windows": 85,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65707": {
+   "windows": 338,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65714": {
+   "windows": 33,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65722": {
+   "windows": 111,
+   "found": 2,
+   "share": 0.018,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10001.2b.2024.26-4.doc.1"
+   }
+  },
+  "2026D65724": {
+   "windows": 61,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65726": {
+   "windows": 194,
+   "found": 7,
+   "share": 0.0361,
+   "by_subset": {
+    "officiele-bekendmakingen": 7,
+    "woogle": 4
+   },
+   "best_row": {
+    "found": 4,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Nieuwe Commissievoorstellen en initiatieven van de lidstaten van de Europese Unie; Brief regering; Fiche: Mededeling Nai"
+   }
+  },
+  "2026D65732": {
+   "windows": 290,
+   "found": 11,
+   "share": 0.0379,
+   "by_subset": {
+    "officiele-bekendmakingen": 11,
+    "woogle": 6
+   },
+   "best_row": {
+    "found": 5,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Nieuwe Commissievoorstellen en initiatieven van de lidstaten van de Europese Unie; Brief regering; Fiche: Europees actie"
+   }
+  },
+  "2026D65734": {
+   "windows": 238,
+   "found": 7,
+   "share": 0.0294,
+   "by_subset": {
+    "officiele-bekendmakingen": 6,
+    "woogle": 3,
+    "rechtspraak": 2
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Intrekking van de Archiefwet 1995 en vervanging door de Archiefwet 2021 (Archiefwet 2021); Memorie van toelichting; Memo"
+   }
+  },
+  "2026D65736": {
+   "windows": 654,
+   "found": 46,
+   "share": 0.0703,
+   "by_subset": {
+    "officiele-bekendmakingen": 45,
+    "woogle": 19,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 24,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Nieuwe Commissievoorstellen en initiatieven van de lidstaten van de Europese Unie; Brief regering; Fiche: Herziening Gem"
+   }
+  },
+  "2026D65738": {
+   "windows": 2,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65741": {
+   "windows": 148,
+   "found": 1,
+   "share": 0.0068,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Raming der voor de Eerste Kamer in 2023 benodigde uitgaven, evenals aanwijzing en raming van de ontvangsten; Brief van d"
+   }
+  },
+  "2026D65743": {
+   "windows": 10,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65746": {
+   "windows": 2,
+   "found": 1,
+   "share": 0.5,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Raad Algemene Zaken en Raad Buitenlandse Zaken; Brief regering; Verslag Raad Buitenlandse Zaken van 19 november 2018"
+   }
+  },
+  "2026D65749": {
+   "windows": 67,
+   "found": 1,
+   "share": 0.0149,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1013.2e-b.2023.583.doc.1"
+   }
+  },
+  "2026D65751": {
+   "windows": 105,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65753": {
+   "windows": 35,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65756": {
+   "windows": 19,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65759": {
+   "windows": 240,
+   "found": 3,
+   "share": 0.0125,
+   "by_subset": {
+    "officiele-bekendmakingen": 3
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Advies Raad van State inzake het voorstel van wet houdende regels omtrent productie, transport en levering van warmte (W"
+   }
+  },
+  "2026D65762": {
+   "windows": 108,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65764": {
+   "windows": 42,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65767": {
+   "windows": 420,
+   "found": 1,
+   "share": 0.0024,
+   "by_subset": {
+    "dpc": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "dpc: dpc.parquet/103350 | <urn:uuid:17db17fc-d35b-499f-ab58-39d2293ea783>"
+   }
+  },
+  "2026D65815": {
+   "windows": 5,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65831": {
+   "windows": 34,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65846": {
+   "windows": 103,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65855": {
+   "windows": 114,
+   "found": 6,
+   "share": 0.0526,
+   "by_subset": {
+    "officiele-bekendmakingen": 3,
+    "woogle": 6
+   },
+   "best_row": {
+    "found": 6,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1058.2j.2024.55.doc.1"
+   }
+  },
+  "2026D65860": {
+   "windows": 128,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65878": {
+   "windows": 286,
+   "found": 2,
+   "share": 0.007,
+   "by_subset": {
+    "dpc": 2,
+    "officiele-bekendmakingen": 2,
+    "woogle": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10008.2e.2019.3539.doc.1"
+   }
+  },
+  "2026D65897": {
+   "windows": 140,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65899": {
+   "windows": 10,
+   "found": 1,
+   "share": 0.1,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1018.2e-b.2024.108.doc.1"
+   }
+  },
+  "2026D65902": {
+   "windows": 50,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65922": {
+   "windows": 123,
+   "found": 1,
+   "share": 0.0081,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10002.2b.1997.59-4344-4361.doc.1"
+   }
+  },
+  "2026D65928": {
+   "windows": 8,
+   "found": 2,
+   "share": 0.25,
+   "by_subset": {
+    "officiele-bekendmakingen": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Nieuwe Commissievoorstellen en initiatieven van de lidstaten van de Europese Unie; Brief regering; Rapportages lopende E"
+   }
+  },
+  "2026D65934": {
+   "windows": 82,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65936": {
+   "windows": 6,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65958": {
+   "windows": 8,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65963": {
+   "windows": 72,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65969": {
+   "windows": 139,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D65993": {
+   "windows": 12,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66004": {
+   "windows": 171,
+   "found": 3,
+   "share": 0.0175,
+   "by_subset": {
+    "officiele-bekendmakingen": 3
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaa"
+   }
+  },
+  "2026D66006": {
+   "windows": 51,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66021": {
+   "windows": 19,
+   "found": 1,
+   "share": 0.0526,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.pv28.2i.2021.2.bijlage.3"
+   }
+  },
+  "2026D66030": {
+   "windows": 69,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66034": {
+   "windows": 27,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66077": {
+   "windows": 87,
+   "found": 8,
+   "share": 0.092,
+   "by_subset": {
+    "officiele-bekendmakingen": 8
+   },
+   "best_row": {
+    "found": 7,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Antwoord op vragen van het lid Dijk over het tekort aan het medicijn prednisolon"
+   }
+  },
+  "2026D66095": {
+   "windows": 241,
+   "found": 1,
+   "share": 0.0041,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1034.2e-b.2024.235.doc.1"
+   }
+  },
+  "2026D66100": {
+   "windows": 10,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66104": {
+   "windows": 10,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66113": {
+   "windows": 141,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66115": {
+   "windows": 41,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66134": {
+   "windows": 448,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66137": {
+   "windows": 134,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66139": {
+   "windows": 169,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66143": {
+   "windows": 5,
+   "found": 1,
+   "share": 0.2,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Problematiek rondom stikstof en PFAS; Brief regering; Reactie op verzoek commissie over de uitspraak van de Rechtbank Mi"
+   }
+  },
+  "2026D66148": {
+   "windows": 124,
+   "found": 2,
+   "share": 0.0161,
+   "by_subset": {
+    "officiele-bekendmakingen": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Wetenschapsbudget; Brief regering; Reactie op verzoek commissie over het artikel ‘Groen licht voor Einstein Telescoop’"
+   }
+  },
+  "2026D66155": {
+   "windows": 88,
+   "found": 7,
+   "share": 0.0795,
+   "by_subset": {
+    "officiele-bekendmakingen": 6,
+    "woogle": 3
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10002.2b.2022.12-3.doc.1"
+   }
+  },
+  "2026D66172": {
+   "windows": 59,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66177": {
+   "windows": 20,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66180": {
+   "windows": 145,
+   "found": 1,
+   "share": 0.0069,
+   "by_subset": {
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RVS:2024:896 Raad van State , 13-03-2024 / 202304212/1/V3"
+   }
+  },
+  "2026D66182": {
+   "windows": 57,
+   "found": 5,
+   "share": 0.0877,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 3
+   },
+   "best_row": {
+    "found": 3,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1090.2g.2023.17.doc.1"
+   }
+  },
+  "2026D66187": {
+   "windows": 29,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66191": {
+   "windows": 260,
+   "found": 1,
+   "share": 0.0038,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaten van het Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur (XIV) en het "
+   }
+  },
+  "2026D66199": {
+   "windows": 42,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66201": {
+   "windows": 62,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66203": {
+   "windows": 33,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66205": {
+   "windows": 180,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66218": {
+   "windows": 155,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66221": {
+   "windows": 25,
+   "found": 6,
+   "share": 0.24,
+   "by_subset": {
+    "officiele-bekendmakingen": 6
+   },
+   "best_row": {
+    "found": 6,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2025; "
+   }
+  },
+  "2026D66229": {
+   "windows": 41,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66232": {
+   "windows": 7,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66235": {
+   "windows": 144,
+   "found": 1,
+   "share": 0.0069,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Voorbereidingsbesluit Waterstofnetwerk Noordzeekanaalgebied"
+   }
+  },
+  "2026D66237": {
+   "windows": 84,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66255": {
+   "windows": 16,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66259": {
+   "windows": 35,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66261": {
+   "windows": 28,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66263": {
+   "windows": 22,
+   "found": 10,
+   "share": 0.4545,
+   "by_subset": {
+    "officiele-bekendmakingen": 10
+   },
+   "best_row": {
+    "found": 5,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Kabinetsaanpak Klimaatbeleid; Brief regering; Aankondiging verlenging subsidieregelingen m.b.t. energie-innovatie"
+   }
+  },
+  "2026D66270": {
+   "windows": 30,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66272": {
+   "windows": 21,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66277": {
+   "windows": 25,
+   "found": 2,
+   "share": 0.08,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1025.2j.2023.52.doc.1"
+   }
+  },
+  "2026D66280": {
+   "windows": 31,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66287": {
+   "windows": 99,
+   "found": 14,
+   "share": 0.1414,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 13,
+    "woogle": 10,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 5,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaat van het Ministerie van Buitenlandse Zaken (V) voor het jaar 2025; Brief regering; Re"
+   }
+  },
+  "2026D66296": {
+   "windows": 18,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66300": {
+   "windows": 58,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66303": {
+   "windows": 38,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66310": {
+   "windows": 142,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66313": {
+   "windows": 10,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66321": {
+   "windows": 112,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66323": {
+   "windows": 171,
+   "found": 2,
+   "share": 0.0117,
+   "by_subset": {
+    "dpc": 1,
+    "woogle": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1130.2j.2018.382.doc.1"
+   }
+  },
+  "2026D66330": {
+   "windows": 36,
+   "found": 4,
+   "share": 0.1111,
+   "by_subset": {
+    "officiele-bekendmakingen": 4,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaat voor Buitenlandse Handel en Ontwikkelingshulp (XVII) voor het jaar 2025; Brief reger"
+   }
+  },
+  "2026D66332": {
+   "windows": 17,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66334": {
+   "windows": 32,
+   "found": 2,
+   "share": 0.0625,
+   "by_subset": {
+    "officiele-bekendmakingen": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2025; Brief regeri"
+   }
+  },
+  "2026D66340": {
+   "windows": 86,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66356": {
+   "windows": 27,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66359": {
+   "windows": 157,
+   "found": 1,
+   "share": 0.0064,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Zelfstandige bestuursorganen; Brief van de minister voor MZS over kaderwetevaluatie Zorginstituut Nederland 2014-2019"
+   }
+  },
+  "2026D66363": {
+   "windows": 99,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66373": {
+   "windows": 32,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66376": {
+   "windows": 98,
+   "found": 10,
+   "share": 0.102,
+   "by_subset": {
+    "officiele-bekendmakingen": 10
+   },
+   "best_row": {
+    "found": 10,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Structuur van de uitvoering werk en inkomen (SUWI); Brief regering; Voortgang werkagenda SUWI"
+   }
+  },
+  "2026D66383": {
+   "windows": 40,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66387": {
+   "windows": 7,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66397": {
+   "windows": 9,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66405": {
+   "windows": 81,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66407": {
+   "windows": 4,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66411": {
+   "windows": 356,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66423": {
+   "windows": 45,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66433": {
+   "windows": 6,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66481": {
+   "windows": 489,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66485": {
+   "windows": 266,
+   "found": 3,
+   "share": 0.0113,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 2,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Arbeidsmarktbeleid; Brief regering; Onderzoeken naar de no-riskpolis"
+   }
+  },
+  "2026D66501": {
+   "windows": 13,
+   "found": 4,
+   "share": 0.3077,
+   "by_subset": {
+    "officiele-bekendmakingen": 4,
+    "woogle": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1018.2e-b.2023.194.doc.1"
+   }
+  },
+  "2026D66522": {
+   "windows": 92,
+   "found": 1,
+   "share": 0.0109,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Structuurvisie Ondergrond; Brief regering; Eindrapportage van Ecorys over 'Totaalrapport kosten en baten Basisregistrati"
+   }
+  },
+  "2026D66561": {
+   "windows": 120,
+   "found": 10,
+   "share": 0.0833,
+   "by_subset": {
+    "officiele-bekendmakingen": 10
+   },
+   "best_row": {
+    "found": 10,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaa"
+   }
+  },
+  "2026D66570": {
+   "windows": 276,
+   "found": 1,
+   "share": 0.0036,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1073.2j.2021.104.doc.1"
+   }
+  },
+  "2026D66584": {
+   "windows": 10,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66647": {
+   "windows": 5,
+   "found": 1,
+   "share": 0.2,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vreemdelingenbeleid; Brief regering; Publicatie besluit Woo-verzoek inzake nareis op nareis"
+   }
+  },
+  "2026D66654": {
+   "windows": 9,
+   "found": 6,
+   "share": 0.6667,
+   "by_subset": {
+    "officiele-bekendmakingen": 6
+   },
+   "best_row": {
+    "found": 6,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaat van het Defensiematerieelbegrotingsfonds voor het jaar 2025; Brief regering; Veegbri"
+   }
+  },
+  "2026D66666": {
+   "windows": 86,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66670": {
+   "windows": 14,
+   "found": 1,
+   "share": 0.0714,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaten van het Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur (XIV) en het "
+   }
+  },
+  "2026D66673": {
+   "windows": 41,
+   "found": 1,
+   "share": 0.0244,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1025.2e-b.2022.521.doc.1"
+   }
+  },
+  "2026D66699": {
+   "windows": 241,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66728": {
+   "windows": 47,
+   "found": 1,
+   "share": 0.0213,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1058.2j.2011.63.doc.1"
+   }
+  },
+  "2026D66741": {
+   "windows": 40,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66745": {
+   "windows": 410,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66765": {
+   "windows": 133,
+   "found": 2,
+   "share": 0.015,
+   "by_subset": {
+    "officiele-bekendmakingen": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Preventief gezondheidsbeleid; Brief regering; Diverse onderwerpen met betrekking tot het vaccinatiebeleid"
+   }
+  },
+  "2026D66770": {
+   "windows": 71,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66800": {
+   "windows": 134,
+   "found": 2,
+   "share": 0.0149,
+   "by_subset": {
+    "officiele-bekendmakingen": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Politie; Brief regering; Zichtbaarheid en nabijheid waaronder huisvesting"
+   }
+  },
+  "2026D66853": {
+   "windows": 11,
+   "found": 1,
+   "share": 0.0909,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaat van het gemeentefonds voor het jaar 2025; Brief regering; Septembercirculaires Gemee"
+   }
+  },
+  "2026D66859": {
+   "windows": 85,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66890": {
+   "windows": 219,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66892": {
+   "windows": 133,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66897": {
+   "windows": 164,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66905": {
+   "windows": 35,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66910": {
+   "windows": 401,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66912": {
+   "windows": 22,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66916": {
+   "windows": 230,
+   "found": 1,
+   "share": 0.0043,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Hulpmiddelenbeleid in de gezondheidszorg; Brief regering; Voortgang beschikbaarheid medische hulpmiddelen"
+   }
+  },
+  "2026D66919": {
+   "windows": 6,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66923": {
+   "windows": 348,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66943": {
+   "windows": 78,
+   "found": 2,
+   "share": 0.0256,
+   "by_subset": {
+    "common-crawl": 1,
+    "dpc": 2,
+    "officiele-bekendmakingen": 2,
+    "woogle": 2,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10008.2e.2023.145.doc.1"
+   }
+  },
+  "2026D66946": {
+   "windows": 58,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66950": {
+   "windows": 22,
+   "found": 14,
+   "share": 0.6364,
+   "by_subset": {
+    "officiele-bekendmakingen": 14,
+    "woogle": 9,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 10,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Wijziging van de Wet basisregistratie personen in verband met de invoering van een centrale voorziening ter ondersteunin"
+   }
+  },
+  "2026D66960": {
+   "windows": 235,
+   "found": 2,
+   "share": 0.0085,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1058.2j.2023.140.doc.1"
+   }
+  },
+  "2026D66969": {
+   "windows": 89,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66977": {
+   "windows": 70,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D66997": {
+   "windows": 9,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67013": {
+   "windows": 71,
+   "found": 4,
+   "share": 0.0563,
+   "by_subset": {
+    "officiele-bekendmakingen": 4
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vreemdelingenbeleid; Brief regering; Verdeelbesluiten die zijn genomen in het kader van de Wet gemeentelijke taak mogeli"
+   }
+  },
+  "2026D67081": {
+   "windows": 179,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67106": {
+   "windows": 117,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67121": {
+   "windows": 20,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67150": {
+   "windows": 63,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67152": {
+   "windows": 30,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67160": {
+   "windows": 63,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67166": {
+   "windows": 240,
+   "found": 1,
+   "share": 0.0042,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | VTH Beleidsplan 2025-2028 Gemeente Bladel"
+   }
+  },
+  "2026D67169": {
+   "windows": 28,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67175": {
+   "windows": 50,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67177": {
+   "windows": 59,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67181": {
+   "windows": 22,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67188": {
+   "windows": 128,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67193": {
+   "windows": 70,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67195": {
+   "windows": 291,
+   "found": 3,
+   "share": 0.0103,
+   "by_subset": {
+    "officiele-bekendmakingen": 3,
+    "woogle": 2
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Hoger Onderwijs-, Onderzoek- en Wetenschapsbeleid; Brief regering; Beleidsreactie Midterm-evaluatie nationaal actieplan "
+   }
+  },
+  "2026D67203": {
+   "windows": 460,
+   "found": 1,
+   "share": 0.0022,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.ws0655.2k.2022.444.doc.2"
+   }
+  },
+  "2026D67216": {
+   "windows": 64,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67221": {
+   "windows": 2,
+   "found": 1,
+   "share": 0.5,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Raad Algemene Zaken en Raad Buitenlandse Zaken; Brief van de minister voor Buitenlandse Handel en Ontwikkelingssamenwerk"
+   }
+  },
+  "2026D67233": {
+   "windows": 165,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67237": {
+   "windows": 31,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67242": {
+   "windows": 416,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67262": {
+   "windows": 24,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67271": {
+   "windows": 187,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67287": {
+   "windows": 171,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67290": {
+   "windows": 209,
+   "found": 1,
+   "share": 0.0048,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Antwoord op vragen van de leden Dobbe en Westerveld over het opleggen van budgetplafonds aan Pro Persona door de zorgver"
+   }
+  },
+  "2026D67303": {
+   "windows": 106,
+   "found": 2,
+   "share": 0.0189,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1058.2j.2020.424.doc.1"
+   }
+  },
+  "2026D67304": {
+   "windows": 81,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67306": {
+   "windows": 5,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67310": {
+   "windows": 126,
+   "found": 2,
+   "share": 0.0159,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1058.2j.2015.621.doc.1"
+   }
+  },
+  "2026D67319": {
+   "windows": 30,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67324": {
+   "windows": 64,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67327": {
+   "windows": 225,
+   "found": 1,
+   "share": 0.0044,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1073.2j.2021.47.doc.1"
+   }
+  },
+  "2026D67337": {
+   "windows": 14,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67355": {
+   "windows": 99,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67358": {
+   "windows": 239,
+   "found": 1,
+   "share": 0.0042,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Regeling van de Minister voor Milieu en Wonen van 12 december 2019, nr. IENW/BSK-2019/235039, houdende regelen ter uitvo"
+   }
+  },
+  "2026D67371": {
+   "windows": 12,
+   "found": 8,
+   "share": 0.6667,
+   "by_subset": {
+    "officiele-bekendmakingen": 8
+   },
+   "best_row": {
+    "found": 8,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Raad voor Economische en Financiële Zaken; Brief regering; Voorlopige beoordeling RRF betaalverzoek Roemenië"
+   }
+  },
+  "2026D67390": {
+   "windows": 12,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67408": {
+   "windows": 155,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67416": {
+   "windows": 66,
+   "found": 1,
+   "share": 0.0152,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Belastingdienst; Brief regering; Reactie op brief van LAS Legal inzake aanmaningskosten en invorderingsrente"
+   }
+  },
+  "2026D67424": {
+   "windows": 62,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67426": {
+   "windows": 8,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67429": {
+   "windows": 94,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67431": {
+   "windows": 148,
+   "found": 1,
+   "share": 0.0068,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Antwoord op vragen van het lid Hijink over het bericht ‘Bernhoven in zwaar weer: ontslag voor 120 man en aansluiting bij"
+   }
+  },
+  "2026D67439": {
+   "windows": 84,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67442": {
+   "windows": 17,
+   "found": 5,
+   "share": 0.2941,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 5
+   },
+   "best_row": {
+    "found": 5,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1130.2j.2020.121.doc.1"
+   }
+  },
+  "2026D67451": {
+   "windows": 5,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67462": {
+   "windows": 345,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67496": {
+   "windows": 8,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67501": {
+   "windows": 22,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67505": {
+   "windows": 37,
+   "found": 1,
+   "share": 0.027,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBDHA:2020:2773 Rechtbank Den Haag , 06-02-2020 / C/09/587416 / KG ZA 20-87"
+   }
+  },
+  "2026D67507": {
+   "windows": 104,
+   "found": 1,
+   "share": 0.0096,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1130.2e-b.2023.745.doc.1"
+   }
+  },
+  "2026D67521": {
+   "windows": 134,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67528": {
+   "windows": 6,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67552": {
+   "windows": 372,
+   "found": 1,
+   "share": 0.0027,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Werken in het onderwijs; Brief regering; Lerarenstrategie december 2024"
+   }
+  },
+  "2026D67563": {
+   "windows": 240,
+   "found": 1,
+   "share": 0.0042,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10002.2b.2023.15-12.doc.1"
+   }
+  },
+  "2026D67568": {
+   "windows": 88,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67574": {
+   "windows": 179,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67589": {
+   "windows": 81,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67623": {
+   "windows": 338,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67630": {
+   "windows": 247,
+   "found": 1,
+   "share": 0.004,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10002.2b.2023.71-9.doc.1"
+   }
+  },
+  "2026D67638": {
+   "windows": 251,
+   "found": 22,
+   "share": 0.0876,
+   "by_subset": {
+    "officiele-bekendmakingen": 22,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 22,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Arbeidsmarktbeleid en opleidingen zorgsector; Brief regering; Arbeidsmarktprognose zorg en welzijn 2024"
+   }
+  },
+  "2026D67642": {
+   "windows": 130,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67645": {
+   "windows": 586,
+   "found": 2,
+   "share": 0.0034,
+   "by_subset": {
+    "common-crawl": 1,
+    "dpc": 2,
+    "wikiwijs": 1,
+    "officiele-bekendmakingen": 1,
+    "woogle": 2,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10260.2e.2014.12.doc.1"
+   }
+  },
+  "2026D67651": {
+   "windows": 431,
+   "found": 1,
+   "share": 0.0023,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.pv20.2i.2023.62.doc.310"
+   }
+  },
+  "2026D67670": {
+   "windows": 88,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67674": {
+   "windows": 76,
+   "found": 1,
+   "share": 0.0132,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10008.2e.2019.949.doc.1"
+   }
+  },
+  "2026D67679": {
+   "windows": 57,
+   "found": 3,
+   "share": 0.0526,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1090.2g.2019.5.doc.1"
+   }
+  },
+  "2026D67683": {
+   "windows": 21,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67688": {
+   "windows": 10,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67690": {
+   "windows": 46,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67695": {
+   "windows": 108,
+   "found": 2,
+   "share": 0.0185,
+   "by_subset": {
+    "officiele-bekendmakingen": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Stimulering duurzame energieproductie; Brief regering; Resultaten SCE 2024 en openstelling 2025"
+   }
+  },
+  "2026D67698": {
+   "windows": 9,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67709": {
+   "windows": 277,
+   "found": 1,
+   "share": 0.0036,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10002.2b.2022.39-48.doc.1"
+   }
+  },
+  "2026D67713": {
+   "windows": 113,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67717": {
+   "windows": 68,
+   "found": 3,
+   "share": 0.0441,
+   "by_subset": {
+    "officiele-bekendmakingen": 3
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Structuurvisie A4 Burgerveen-N14; Brief regering; Ontwerp-Structuurvisie A4 Burgerveen-N14"
+   }
+  },
+  "2026D67724": {
+   "windows": 110,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67732": {
+   "windows": 7,
+   "found": 2,
+   "share": 0.2857,
+   "by_subset": {
+    "woogle": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1018.2e-b.2024.19.doc.1"
+   }
+  },
+  "2026D67738": {
+   "windows": 206,
+   "found": 1,
+   "share": 0.0049,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Thuiszorg en wijkverpleging; Lijst van vragen en antwoorden; Lijst van vragen en antwoorden over de evaluatie experiment"
+   }
+  },
+  "2026D67744": {
+   "windows": 39,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67748": {
+   "windows": 6,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67758": {
+   "windows": 43,
+   "found": 1,
+   "share": 0.0233,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Wijziging van de Wet langdurige zorg, de Wet financiering sociale verzekeringen, de Wet marktordening gezondheidszorg en"
+   }
+  },
+  "2026D67760": {
+   "windows": 16,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67765": {
+   "windows": 158,
+   "found": 2,
+   "share": 0.0127,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1013.2e-b.2024.146.doc.1"
+   }
+  },
+  "2026D67772": {
+   "windows": 60,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67776": {
+   "windows": 149,
+   "found": 1,
+   "share": 0.0067,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Veldzicht en de uitvoering van de motie Van Nispen c.s. (Kamerstuk 24587-995)"
+   }
+  },
+  "2026D67778": {
+   "windows": 58,
+   "found": 1,
+   "share": 0.0172,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1025.2j.2022.125.doc.1"
+   }
+  },
+  "2026D67791": {
+   "windows": 100,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67802": {
+   "windows": 165,
+   "found": 1,
+   "share": 0.0061,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Dierenwelzijn; Motie; Motie van de leden Graus en Van Campen over meer ruimte bieden aan melkvee- en pluimveehouders die"
+   }
+  },
+  "2026D67806": {
+   "windows": 60,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67825": {
+   "windows": 35,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67834": {
+   "windows": 413,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67837": {
+   "windows": 40,
+   "found": 1,
+   "share": 0.025,
+   "by_subset": {
+    "dpc": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "dpc: dpc.parquet/76118 | <urn:uuid:bac10d9b-30a2-43fd-bd41-42437f412373>"
+   }
+  },
+  "2026D67843": {
+   "windows": 346,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67850": {
+   "windows": 46,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67870": {
+   "windows": 246,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67963": {
+   "windows": 110,
+   "found": 1,
+   "share": 0.0091,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Internationale klimaatafspraken; Brief regering; Inzet van Nederland voor de 24e Conferentie van Partijen (COP24) bij he"
+   }
+  },
+  "2026D67965": {
+   "windows": 171,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67968": {
+   "windows": 104,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67976": {
+   "windows": 165,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67978": {
+   "windows": 440,
+   "found": 5,
+   "share": 0.0114,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 5
+   },
+   "best_row": {
+    "found": 4,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10008.2e.2019.3900.doc.1"
+   }
+  },
+  "2026D67981": {
+   "windows": 140,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67983": {
+   "windows": 39,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67985": {
+   "windows": 65,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67987": {
+   "windows": 100,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67991": {
+   "windows": 42,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67993": {
+   "windows": 112,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D67996": {
+   "windows": 308,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68006": {
+   "windows": 206,
+   "found": 3,
+   "share": 0.0146,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1058.2i.2023.54.doc.3"
+   }
+  },
+  "2026D68011": {
+   "windows": 165,
+   "found": 1,
+   "share": 0.0061,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Milieuraad; Brief regering; Geannoteerde agenda informele Milieu- en Transportraad 29 en 30 oktober 2018"
+   }
+  },
+  "2026D68014": {
+   "windows": 646,
+   "found": 2,
+   "share": 0.0031,
+   "by_subset": {
+    "common-crawl": 1,
+    "dpc": 1,
+    "officiele-bekendmakingen": 2,
+    "woogle": 2,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.pv25.2k.2024.1502.doc.2"
+   }
+  },
+  "2026D68018": {
+   "windows": 10,
+   "found": 1,
+   "share": 0.1,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2025; Brief regeri"
+   }
+  },
+  "2026D68022": {
+   "windows": 232,
+   "found": 2,
+   "share": 0.0086,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1034.2e-b.2024.457.doc.1"
+   }
+  },
+  "2026D68024": {
+   "windows": 209,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68026": {
+   "windows": 233,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68029": {
+   "windows": 39,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68031": {
+   "windows": 266,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68035": {
+   "windows": 120,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68045": {
+   "windows": 110,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68049": {
+   "windows": 44,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68050": {
+   "windows": 19,
+   "found": 1,
+   "share": 0.0526,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1130.2j.2022.392.doc.1"
+   }
+  },
+  "2026D68054": {
+   "windows": 258,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68059": {
+   "windows": 355,
+   "found": 2,
+   "share": 0.0056,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1073.2j.2014.34.doc.2"
+   }
+  },
+  "2026D68063": {
+   "windows": 190,
+   "found": 2,
+   "share": 0.0105,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1073.2j.2020.10.doc.1"
+   }
+  },
+  "2026D68065": {
+   "windows": 63,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68067": {
+   "windows": 127,
+   "found": 1,
+   "share": 0.0079,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10002.2b.2012.69-3.doc.1"
+   }
+  },
+  "2026D68069": {
+   "windows": 69,
+   "found": 1,
+   "share": 0.0145,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Regeling van de Minister van Justitie en Veiligheid en de Staatssecretaris van Justitie en Veiligheid van 24 november 20"
+   }
+  },
+  "2026D68070": {
+   "windows": 190,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68077": {
+   "windows": 95,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68080": {
+   "windows": 31,
+   "found": 3,
+   "share": 0.0968,
+   "by_subset": {
+    "officiele-bekendmakingen": 3,
+    "woogle": 2,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 2,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaten van het Ministerie van Defensie (X) voor het jaar 2022; Brief regering; Jaarplan 20"
+   }
+  },
+  "2026D68083": {
+   "windows": 5,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68085": {
+   "windows": 300,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68090": {
+   "windows": 426,
+   "found": 1,
+   "share": 0.0023,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1130.2j.2022.104.doc.1"
+   }
+  },
+  "2026D68092": {
+   "windows": 19,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68095": {
+   "windows": 486,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68101": {
+   "windows": 308,
+   "found": 2,
+   "share": 0.0065,
+   "by_subset": {
+    "officiele-bekendmakingen": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Regels omtrent de basisregistratie grootschalige topografie (Wet basisregistratie grootschalige topografie); Brief reger"
+   }
+  },
+  "2026D68106": {
+   "windows": 90,
+   "found": 5,
+   "share": 0.0556,
+   "by_subset": {
+    "officiele-bekendmakingen": 5
+   },
+   "best_row": {
+    "found": 4,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Antwoord op vragen van de leden Dobbe en Dijk over het bericht «Blokkade in Amsterdamse zorgketen door omzetplafonds vvt"
+   }
+  },
+  "2026D68108": {
+   "windows": 190,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68111": {
+   "windows": 5,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68112": {
+   "windows": 12,
+   "found": 6,
+   "share": 0.5,
+   "by_subset": {
+    "officiele-bekendmakingen": 6,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 5,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Nationale Omgevingsvisie; Brief regering; Ontwerpbesluit tot wijziging van het Besluit kwaliteit leefomgeving, het Omgev"
+   }
+  },
+  "2026D68114": {
+   "windows": 16,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68119": {
+   "windows": 353,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68133": {
+   "windows": 44,
+   "found": 1,
+   "share": 0.0227,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Milieuraad; Brief regering; Verslag Raad Algemene Zaken (RAZ) Cohesie 28 november 2024"
+   }
+  },
+  "2026D68135": {
+   "windows": 406,
+   "found": 1,
+   "share": 0.0025,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10136.2e.2006.5.doc.2"
+   }
+  },
+  "2026D68141": {
+   "windows": 5,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68144": {
+   "windows": 47,
+   "found": 1,
+   "share": 0.0213,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1058.2i.2020.87.misc.4"
+   }
+  },
+  "2026D68146": {
+   "windows": 4,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68149": {
+   "windows": 71,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68161": {
+   "windows": 127,
+   "found": 4,
+   "share": 0.0315,
+   "by_subset": {
+    "officiele-bekendmakingen": 4
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Justitiële Inrichtingen; Motie; Motie van het lid Lahlah over een overgangsperiode van een jaar om een plan te kunnen op"
+   }
+  },
+  "2026D68164": {
+   "windows": 111,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68166": {
+   "windows": 390,
+   "found": 2,
+   "share": 0.0051,
+   "by_subset": {
+    "officiele-bekendmakingen": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaten van Koninkrijksrelaties (IV) en het BES-fonds (H) voor het jaar 2025; Brief regerin"
+   }
+  },
+  "2026D68172": {
+   "windows": 525,
+   "found": 4,
+   "share": 0.0076,
+   "by_subset": {
+    "officiele-bekendmakingen": 3,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBNNE:2020:4599 Rechtbank Noord-Nederland , 24-12-2020 / 18/141690-20"
+   }
+  },
+  "2026D68179": {
+   "windows": 55,
+   "found": 2,
+   "share": 0.0364,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1153.2j.2016.25.doc.2"
+   }
+  },
+  "2026D68183": {
+   "windows": 78,
+   "found": 9,
+   "share": 0.1154,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 8,
+    "woogle": 3,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 4,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Antwoord op vragen van het lid Diederik van Dijk over het bericht ‘Hamas’s extensive network in Europe exposed in a new "
+   }
+  },
+  "2026D68187": {
+   "windows": 223,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68192": {
+   "windows": 209,
+   "found": 2,
+   "share": 0.0096,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 1,
+    "woogle": 1,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1073.2i.2020.19.misc.5"
+   }
+  },
+  "2026D68194": {
+   "windows": 15,
+   "found": 5,
+   "share": 0.3333,
+   "by_subset": {
+    "officiele-bekendmakingen": 5
+   },
+   "best_row": {
+    "found": 5,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2025; Brief regeri"
+   }
+  },
+  "2026D68198": {
+   "windows": 67,
+   "found": 1,
+   "share": 0.0149,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Terrorismebestrijding; Brief regering; Dreigingsbeeld Terrorisme Nederland december 2024"
+   }
+  },
+  "2026D68202": {
+   "windows": 5,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68204": {
+   "windows": 290,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68206": {
+   "windows": 146,
+   "found": 4,
+   "share": 0.0274,
+   "by_subset": {
+    "officiele-bekendmakingen": 3,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vreemdelingenbeleid; Brief regering; Verzamelbrief opvang Oekraïne"
+   }
+  },
+  "2026D68217": {
+   "windows": 220,
+   "found": 2,
+   "share": 0.0091,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 2,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Informatie- en communicatietechnologie (ICT); Brief regering; Verzamelbrief digitalisering december 2024"
+   }
+  },
+  "2026D68225": {
+   "windows": 135,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68228": {
+   "windows": 216,
+   "found": 3,
+   "share": 0.0139,
+   "by_subset": {
+    "officiele-bekendmakingen": 3
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Racisme en Discriminatie; Verslag van een schriftelijk overleg; Verslag van een schriftelijk overleg over voortgang aanp"
+   }
+  },
+  "2026D68232": {
+   "windows": 114,
+   "found": 1,
+   "share": 0.0088,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1153.2i.2023.874.doc.1"
+   }
+  },
+  "2026D68233": {
+   "windows": 203,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68237": {
+   "windows": 28,
+   "found": 1,
+   "share": 0.0357,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Waterbeleid; Brief van de minister van I&W ter aanbieding van het rapport Drinkwaterkwaliteit 2023"
+   }
+  },
+  "2026D68240": {
+   "windows": 124,
+   "found": 3,
+   "share": 0.0242,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1034.2j.2023.412.doc.1"
+   }
+  },
+  "2026D68243": {
+   "windows": 6,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68245": {
+   "windows": 146,
+   "found": 3,
+   "share": 0.0205,
+   "by_subset": {
+    "dpc": 2,
+    "officiele-bekendmakingen": 3,
+    "woogle": 3
+   },
+   "best_row": {
+    "found": 3,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1109.2j.2023.164.doc.1"
+   }
+  },
+  "2026D68249": {
+   "windows": 126,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68251": {
+   "windows": 28,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68252": {
+   "windows": 84,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68256": {
+   "windows": 151,
+   "found": 4,
+   "share": 0.0265,
+   "by_subset": {
+    "officiele-bekendmakingen": 4
+   },
+   "best_row": {
+    "found": 4,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Justitiële Inrichtingen; Brief regering; Samenwerkingsconvenant COA en Veldzicht"
+   }
+  },
+  "2026D68259": {
+   "windows": 54,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68261": {
+   "windows": 7,
+   "found": 1,
+   "share": 0.1429,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaa"
+   }
+  },
+  "2026D68265": {
+   "windows": 26,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68267": {
+   "windows": 18,
+   "found": 1,
+   "share": 0.0556,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Antwoord op vragen van de leden Van der Burg en Meulenkamp over het bericht ‘Ondanks weren vissersschepen: ‘Nederlandse "
+   }
+  },
+  "2026D68277": {
+   "windows": 48,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68281": {
+   "windows": 98,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68283": {
+   "windows": 60,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68285": {
+   "windows": 51,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68287": {
+   "windows": 532,
+   "found": 42,
+   "share": 0.0789,
+   "by_subset": {
+    "officiele-bekendmakingen": 37,
+    "woogle": 16,
+    "rechtspraak": 3
+   },
+   "best_row": {
+    "found": 20,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Nieuwe Commissievoorstellen en initiatieven van de lidstaten van de Europese Unie; Brief regering; Fiche: Verordening id"
+   }
+  },
+  "2026D68290": {
+   "windows": 613,
+   "found": 34,
+   "share": 0.0555,
+   "by_subset": {
+    "officiele-bekendmakingen": 34,
+    "woogle": 14,
+    "rechtspraak": 3
+   },
+   "best_row": {
+    "found": 20,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Nieuwe Commissievoorstellen en initiatieven van de lidstaten van de Europese Unie; Brief regering; Fiche: Voorstel Commi"
+   }
+  },
+  "2026D68292": {
+   "windows": 50,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68294": {
+   "windows": 342,
+   "found": 28,
+   "share": 0.0819,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 26,
+    "woogle": 10,
+    "rechtspraak": 3
+   },
+   "best_row": {
+    "found": 17,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Nieuwe Commissievoorstellen en initiatieven van de lidstaten van de Europese Unie; Brief regering; Fiche: Verordening id"
+   }
+  },
+  "2026D68295": {
+   "windows": 76,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68297": {
+   "windows": 510,
+   "found": 38,
+   "share": 0.0745,
+   "by_subset": {
+    "officiele-bekendmakingen": 37,
+    "woogle": 19,
+    "rechtspraak": 2
+   },
+   "best_row": {
+    "found": 23,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Nieuwe Commissievoorstellen en initiatieven van de lidstaten van de Europese Unie; Brief regering; Fiche: Verordening id"
+   }
+  },
+  "2026D68299": {
+   "windows": 219,
+   "found": 13,
+   "share": 0.0594,
+   "by_subset": {
+    "officiele-bekendmakingen": 13,
+    "woogle": 11,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 6,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Nieuwe Commissievoorstellen en initiatieven van de lidstaten van de Europese Unie; Brief regering; Fiche: Mededeling Duu"
+   }
+  },
+  "2026D68300": {
+   "windows": 161,
+   "found": 1,
+   "share": 0.0062,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1013.2e-b.2024.117.doc.1"
+   }
+  },
+  "2026D68302": {
+   "windows": 2,
+   "found": 1,
+   "share": 0.5,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Raad Algemene Zaken en Raad Buitenlandse Zaken; Brief regering; Verslag Raad Algemene Zaken van 24 maart 2020"
+   }
+  },
+  "2026D68305": {
+   "windows": 71,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68332": {
+   "windows": 85,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68336": {
+   "windows": 81,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68347": {
+   "windows": 113,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68351": {
+   "windows": 5,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68383": {
+   "windows": 215,
+   "found": 1,
+   "share": 0.0047,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Verslag van een mondeling overleg van de vaste Commissies voor Buitenlandse Zaken en voor Kernenergie met de Ministers v"
+   }
+  },
+  "2026D68475": {
+   "windows": 41,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68489": {
+   "windows": 5,
+   "found": 1,
+   "share": 0.2,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | (Glas)tuinbouw; Brief regering; Energiemonitor Glastuinbouw 2023"
+   }
+  },
+  "2026D68509": {
+   "windows": 3,
+   "found": 1,
+   "share": 0.3333,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Huurbeleid; Brief regering; Uitkomsten bestuurlijk overleg huisuitzettingen"
+   }
+  },
+  "2026D68512": {
+   "windows": 203,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "2026D68518": {
+   "windows": 23,
+   "found": 7,
+   "share": 0.3043,
+   "by_subset": {
+    "officiele-bekendmakingen": 7
+   },
+   "best_row": {
+    "found": 7,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Verbetering verantwoording en begroting; Brief regering; Interim rapport ADR ministerie van Infrastructuur en Waterstaat"
+   }
+  },
+  "2026D68564": {
+   "windows": 94,
+   "found": 2,
+   "share": 0.0213,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 1,
+    "rechtspraak": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10008.2e.2022.494.doc.1"
+   }
+  },
+  "2026D68672": {
+   "windows": 281,
+   "found": 1,
+   "share": 0.0036,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vaststelling van de begrotingsstaat van het Ministerie van Volkshuisvesting en Ruimtelijke Ordening (XXII) voor het jaar"
+   }
+  },
+  "cao-01": {
+   "windows": 1651,
+   "found": 531,
+   "share": 0.3216,
+   "by_subset": {
+    "officiele-bekendmakingen": 513,
+    "woogle": 20,
+    "rechtspraak": 114
+   },
+   "best_row": {
+    "found": 485,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 25 augustus 2022 tot algemeenverbindendverklaring van b"
+   }
+  },
+  "cao-02": {
+   "windows": 1684,
+   "found": 645,
+   "share": 0.383,
+   "by_subset": {
+    "officiele-bekendmakingen": 587,
+    "woogle": 47,
+    "rechtspraak": 152
+   },
+   "best_row": {
+    "found": 560,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 11 juli 2024 tot algemeenverbindendverklaring van bepal"
+   }
+  },
+  "cao-03": {
+   "windows": 2165,
+   "found": 1447,
+   "share": 0.6684,
+   "by_subset": {
+    "officiele-bekendmakingen": 1446,
+    "woogle": 17,
+    "rechtspraak": 47
+   },
+   "best_row": {
+    "found": 1427,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 8 september 2022 tot algemeenverbindendverklaring van b"
+   }
+  },
+  "cao-04": {
+   "windows": 2362,
+   "found": 1559,
+   "share": 0.66,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 1268,
+    "woogle": 1181,
+    "rechtspraak": 444
+   },
+   "best_row": {
+    "found": 811,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 11 februari 2019 tot algemeen verbindendverklaring van "
+   }
+  },
+  "cao-05": {
+   "windows": 2432,
+   "found": 31,
+   "share": 0.0127,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 8,
+    "woogle": 24,
+    "rechtspraak": 3
+   },
+   "best_row": {
+    "found": 8,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1073.2j.2020.57.doc.1"
+   }
+  },
+  "cao-06": {
+   "windows": 3187,
+   "found": 1982,
+   "share": 0.6219,
+   "by_subset": {
+    "officiele-bekendmakingen": 1952,
+    "woogle": 76,
+    "rechtspraak": 212
+   },
+   "best_row": {
+    "found": 1898,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 21 oktober 2024 tot algemeenverbindendverklaring van be"
+   }
+  },
+  "cao-07": {
+   "windows": 3120,
+   "found": 11,
+   "share": 0.0035,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 7,
+    "rechtspraak": 5
+   },
+   "best_row": {
+    "found": 3,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1073.2j.2024.27.doc.1"
+   }
+  },
+  "cao-15": {
+   "windows": 1026,
+   "found": 33,
+   "share": 0.0322,
+   "by_subset": {
+    "officiele-bekendmakingen": 26,
+    "woogle": 7,
+    "rechtspraak": 8
+   },
+   "best_row": {
+    "found": 10,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 24 september 2024 tot algemeenverbindendverklaring van "
+   }
+  },
+  "cao-16": {
+   "windows": 617,
+   "found": 62,
+   "share": 0.1005,
+   "by_subset": {
+    "officiele-bekendmakingen": 60,
+    "woogle": 5,
+    "rechtspraak": 8
+   },
+   "best_row": {
+    "found": 16,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 18 juli 2024 tot algemeenverbindendverklaring van bepal"
+   }
+  },
+  "cao-17": {
+   "windows": 780,
+   "found": 532,
+   "share": 0.6821,
+   "by_subset": {
+    "officiele-bekendmakingen": 529,
+    "woogle": 36,
+    "rechtspraak": 32
+   },
+   "best_row": {
+    "found": 524,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 10 juli 2024 tot algemeenverbindendverklaring van bepal"
+   }
+  },
+  "cao-18": {
+   "windows": 1300,
+   "found": 187,
+   "share": 0.1438,
+   "by_subset": {
+    "officiele-bekendmakingen": 158,
+    "woogle": 17,
+    "rechtspraak": 61
+   },
+   "best_row": {
+    "found": 54,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 10 juli 2019 tot algemeenverbindendverklaring van bepal"
+   }
+  },
+  "cao-19": {
+   "windows": 1135,
+   "found": 17,
+   "share": 0.015,
+   "by_subset": {
+    "officiele-bekendmakingen": 6,
+    "woogle": 10,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 4,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1073.2j.2023.107.doc.1"
+   }
+  },
+  "cao-20": {
+   "windows": 500,
+   "found": 1,
+   "share": 0.002,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Subsidieregeling Gemeentelijke Monumenten"
+   }
+  },
+  "cao-21": {
+   "windows": 811,
+   "found": 21,
+   "share": 0.0259,
+   "by_subset": {
+    "officiele-bekendmakingen": 20,
+    "rechtspraak": 2
+   },
+   "best_row": {
+    "found": 14,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 13 juni 2019 tot algemeen verbindendverklaring van bepa"
+   }
+  },
+  "cao-22": {
+   "windows": 1379,
+   "found": 42,
+   "share": 0.0305,
+   "by_subset": {
+    "officiele-bekendmakingen": 25,
+    "woogle": 11,
+    "rechtspraak": 16
+   },
+   "best_row": {
+    "found": 6,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 5 augustus 2020 tot algemeenverbindendverklaring van be"
+   }
+  },
+  "cao-23": {
+   "windows": 762,
+   "found": 7,
+   "share": 0.0092,
+   "by_subset": {
+    "officiele-bekendmakingen": 7,
+    "woogle": 2
+   },
+   "best_row": {
+    "found": 3,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Regeling van de Minister van Volksgezondheid, Welzijn en Sport, van 16 oktober 2012, nr. CZ-3131585, houdende nieuwe eis"
+   }
+  },
+  "handl-01": {
+   "windows": 1090,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-02": {
+   "windows": 1036,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-03": {
+   "windows": 687,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-04": {
+   "windows": 1149,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-05": {
+   "windows": 1676,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-06": {
+   "windows": 444,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-07": {
+   "windows": 307,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-08": {
+   "windows": 2439,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-09": {
+   "windows": 581,
+   "found": 1,
+   "share": 0.0017,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.ws0652.2k.2023.1336.doc.4"
+   }
+  },
+  "handl-10": {
+   "windows": 589,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-11": {
+   "windows": 842,
+   "found": 3,
+   "share": 0.0036,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 3
+   },
+   "best_row": {
+    "found": 3,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1073.2j.2015.52.doc.1"
+   }
+  },
+  "handl-12": {
+   "windows": 1072,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-13": {
+   "windows": 796,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-14": {
+   "windows": 775,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-15": {
+   "windows": 405,
+   "found": 1,
+   "share": 0.0025,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1045.2j.2024.245.doc.1"
+   }
+  },
+  "handl-16": {
+   "windows": 300,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-17": {
+   "windows": 606,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-18": {
+   "windows": 533,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-19": {
+   "windows": 891,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-20": {
+   "windows": 331,
+   "found": 1,
+   "share": 0.003,
+   "by_subset": {
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Voorstel van wet van de leden Voordewind, Alkaya, Van den Hul en Van den Nieuwenhuijzen houdende regels voor gepaste zor"
+   }
+  },
+  "handl-21": {
+   "windows": 347,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-22": {
+   "windows": 492,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-23": {
+   "windows": 440,
+   "found": 1,
+   "share": 0.0023,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.ws0652.2k.2023.1336.doc.4"
+   }
+  },
+  "handl-24": {
+   "windows": 429,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-25": {
+   "windows": 330,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-26": {
+   "windows": 618,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "handl-27": {
+   "windows": 437,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-01": {
+   "windows": 1101,
+   "found": 42,
+   "share": 0.0381,
+   "by_subset": {
+    "dpc": 2,
+    "officiele-bekendmakingen": 33,
+    "woogle": 2,
+    "rechtspraak": 13
+   },
+   "best_row": {
+    "found": 23,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 29 april 2019 tot algemeen verbindendverklaring van bep"
+   }
+  },
+  "pers-02": {
+   "windows": 881,
+   "found": 1,
+   "share": 0.0011,
+   "by_subset": {
+    "dpc": 1,
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1073.2j.2015.29.doc.1"
+   }
+  },
+  "pers-03": {
+   "windows": 1093,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-04": {
+   "windows": 312,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-05": {
+   "windows": 345,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-06": {
+   "windows": 369,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-07": {
+   "windows": 212,
+   "found": 24,
+   "share": 0.1132,
+   "by_subset": {
+    "dpc": 17,
+    "officiele-bekendmakingen": 20,
+    "woogle": 10,
+    "rechtspraak": 9
+   },
+   "best_row": {
+    "found": 16,
+    "row": "dpc: dpc.parquet/125019 | <urn:uuid:cb27db1e-75fa-4ee3-bd26-bc21b92bf427>"
+   }
+  },
+  "pers-08": {
+   "windows": 233,
+   "found": 55,
+   "share": 0.2361,
+   "by_subset": {
+    "dpc": 23,
+    "officiele-bekendmakingen": 51,
+    "woogle": 20,
+    "rechtspraak": 10
+   },
+   "best_row": {
+    "found": 34,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Regeling melden vermoeden misstand RAV Brabant Midden-West-Noord 2024"
+   }
+  },
+  "pers-09": {
+   "windows": 241,
+   "found": 18,
+   "share": 0.0747,
+   "by_subset": {
+    "dpc": 2,
+    "officiele-bekendmakingen": 18,
+    "woogle": 5,
+    "rechtspraak": 2
+   },
+   "best_row": {
+    "found": 6,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Regeling van de Minister van Economische Zaken van 4 maart 2013, nr. WJZ/12097016, houdende de aanwijzing van vertrouwen"
+   }
+  },
+  "pers-10": {
+   "windows": 273,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-11": {
+   "windows": 308,
+   "found": 4,
+   "share": 0.013,
+   "by_subset": {
+    "officiele-bekendmakingen": 4,
+    "woogle": 1,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 2,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Privacyreglement e-mail- en internetgebruik"
+   }
+  },
+  "pers-12": {
+   "windows": 467,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-13": {
+   "windows": 248,
+   "found": 6,
+   "share": 0.0242,
+   "by_subset": {
+    "officiele-bekendmakingen": 6
+   },
+   "best_row": {
+    "found": 6,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 29 januari 2020 tot algemeenverbindendverklaring van be"
+   }
+  },
+  "pers-14": {
+   "windows": 344,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-15": {
+   "windows": 975,
+   "found": 31,
+   "share": 0.0318,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 23,
+    "woogle": 7,
+    "rechtspraak": 9
+   },
+   "best_row": {
+    "found": 16,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Wijziging van de Pensioenwet, de Wet inkomstenbelasting 2001 en enige andere wetten in verband met herziening van het pe"
+   }
+  },
+  "pers-16": {
+   "windows": 1245,
+   "found": 41,
+   "share": 0.0329,
+   "by_subset": {
+    "officiele-bekendmakingen": 17,
+    "woogle": 14,
+    "rechtspraak": 20
+   },
+   "best_row": {
+    "found": 4,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBDHA:2021:8666 Rechtbank Den Haag , 01-06-2021 / AWB - 20 _ 3452"
+   }
+  },
+  "pers-17": {
+   "windows": 819,
+   "found": 9,
+   "share": 0.011,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 1,
+    "woogle": 1,
+    "rechtspraak": 8
+   },
+   "best_row": {
+    "found": 3,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:GHARL:2023:7302 Gerechtshof Arnhem-Leeuwarden , 29-08-2023 / 200.307.611"
+   }
+  },
+  "pers-18": {
+   "windows": 680,
+   "found": 4,
+   "share": 0.0059,
+   "by_subset": {
+    "officiele-bekendmakingen": 2,
+    "woogle": 2,
+    "rechtspraak": 4
+   },
+   "best_row": {
+    "found": 2,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1058.2j.2016.184.doc.1"
+   }
+  },
+  "pers-19": {
+   "windows": 432,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-20": {
+   "windows": 785,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-21": {
+   "windows": 526,
+   "found": 1,
+   "share": 0.0019,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10004.2j.1993.150.doc.22"
+   }
+  },
+  "pers-22": {
+   "windows": 585,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-23": {
+   "windows": 268,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-24": {
+   "windows": 583,
+   "found": 3,
+   "share": 0.0051,
+   "by_subset": {
+    "officiele-bekendmakingen": 3,
+    "woogle": 3,
+    "rechtspraak": 3
+   },
+   "best_row": {
+    "found": 3,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.ws0652.2k.2023.1242.doc.5"
+   }
+  },
+  "pers-25": {
+   "windows": 1053,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-26": {
+   "windows": 477,
+   "found": 1,
+   "share": 0.0021,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:OGEAA:2018:306 Gerecht in Eerste Aanleg van Aruba , 16-05-2018 / K.G. no. AUA201801135 en AUA201801074"
+   }
+  },
+  "pers-27": {
+   "windows": 260,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "pers-28": {
+   "windows": 311,
+   "found": 1,
+   "share": 0.0032,
+   "by_subset": {
+    "woogle": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1073.2i.2021.69.misc.2"
+   }
+  },
+  "polis-01": {
+   "windows": 969,
+   "found": 33,
+   "share": 0.0341,
+   "by_subset": {
+    "rechtspraak": 33
+   },
+   "best_row": {
+    "found": 17,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBMNE:2016:3869 Rechtbank Midden-Nederland , 13-07-2016 / 4602222"
+   }
+  },
+  "polis-02": {
+   "windows": 872,
+   "found": 5,
+   "share": 0.0057,
+   "by_subset": {
+    "rechtspraak": 5
+   },
+   "best_row": {
+    "found": 3,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBGEL:2021:1103 Rechtbank Gelderland , 10-03-2021 / C/05/362165 / HZ ZA 19-136"
+   }
+  },
+  "polis-03": {
+   "windows": 632,
+   "found": 5,
+   "share": 0.0079,
+   "by_subset": {
+    "rechtspraak": 5
+   },
+   "best_row": {
+    "found": 4,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBGEL:2021:1103 Rechtbank Gelderland , 10-03-2021 / C/05/362165 / HZ ZA 19-136"
+   }
+  },
+  "polis-04": {
+   "windows": 961,
+   "found": 7,
+   "share": 0.0073,
+   "by_subset": {
+    "rechtspraak": 7
+   },
+   "best_row": {
+    "found": 4,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBNHO:2024:9683 Rechtbank Noord-Holland , 04-09-2024 / 10975159 \\ CV EXPL  24-646"
+   }
+  },
+  "polis-05": {
+   "windows": 546,
+   "found": 13,
+   "share": 0.0238,
+   "by_subset": {
+    "rechtspraak": 13
+   },
+   "best_row": {
+    "found": 8,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBDHA:2024:18998 Rechtbank Den Haag , 19-07-2024 / C/09/666306 / KG ZA 24-442"
+   }
+  },
+  "polis-06": {
+   "windows": 484,
+   "found": 5,
+   "share": 0.0103,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1,
+    "rechtspraak": 5
+   },
+   "best_row": {
+    "found": 2,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBOBR:2024:3758 Rechtbank Oost-Brabant , 24-07-2024 / C/01/396064 / HA ZA 23-534"
+   }
+  },
+  "polis-07": {
+   "windows": 498,
+   "found": 5,
+   "share": 0.01,
+   "by_subset": {
+    "rechtspraak": 5
+   },
+   "best_row": {
+    "found": 1,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBZWB:2024:3109 Rechtbank Zeeland-West-Brabant , 08-05-2024 / 10898772 CV EXPL  24-300 (T)"
+   }
+  },
+  "polis-08": {
+   "windows": 616,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "polis-09": {
+   "windows": 2194,
+   "found": 178,
+   "share": 0.0811,
+   "by_subset": {
+    "dpc": 6,
+    "officiele-bekendmakingen": 23,
+    "woogle": 20,
+    "rechtspraak": 151
+   },
+   "best_row": {
+    "found": 42,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBGEL:2023:1993 Rechtbank Gelderland , 29-03-2023 / 10099148"
+   }
+  },
+  "polis-10": {
+   "windows": 1275,
+   "found": 37,
+   "share": 0.029,
+   "by_subset": {
+    "dpc": 2,
+    "officiele-bekendmakingen": 2,
+    "woogle": 4,
+    "rechtspraak": 33
+   },
+   "best_row": {
+    "found": 14,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBGEL:2020:7136 Rechtbank Gelderland , 10-12-2020 / C/05/376373 / KG ZA 20-352"
+   }
+  },
+  "polis-11": {
+   "windows": 366,
+   "found": 2,
+   "share": 0.0055,
+   "by_subset": {
+    "rechtspraak": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBGEL:2023:1202 Rechtbank Gelderland , 08-03-2023 / C/05/402822 / HA ZA 22-170"
+   }
+  },
+  "polis-12": {
+   "windows": 900,
+   "found": 3,
+   "share": 0.0033,
+   "by_subset": {
+    "rechtspraak": 3
+   },
+   "best_row": {
+    "found": 3,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBZWB:2023:6408 Rechtbank Zeeland-West-Brabant , 06-09-2023 / C/02/402275 / HA ZA 22-548"
+   }
+  },
+  "polis-13": {
+   "windows": 992,
+   "found": 72,
+   "share": 0.0726,
+   "by_subset": {
+    "officiele-bekendmakingen": 72,
+    "woogle": 1,
+    "rechtspraak": 4
+   },
+   "best_row": {
+    "found": 72,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 11 maart 2021 tot algemeenverbindendverklaring van bepa"
+   }
+  },
+  "polis-14": {
+   "windows": 859,
+   "found": 3,
+   "share": 0.0035,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "rechtspraak": 3
+   },
+   "best_row": {
+    "found": 1,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBROT:2024:5133 Rechtbank Rotterdam , 10-05-2024 / C/10/677448 / KG ZA 24-341"
+   }
+  },
+  "polis-15": {
+   "windows": 455,
+   "found": 14,
+   "share": 0.0308,
+   "by_subset": {
+    "woogle": 3,
+    "rechtspraak": 13
+   },
+   "best_row": {
+    "found": 9,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:HR:2008:BC2793 Hoge Raad , 16-05-2008 / C06/263HR"
+   }
+  },
+  "polis-16": {
+   "windows": 824,
+   "found": 94,
+   "share": 0.1141,
+   "by_subset": {
+    "officiele-bekendmakingen": 76,
+    "woogle": 2,
+    "rechtspraak": 22
+   },
+   "best_row": {
+    "found": 75,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 11 maart 2021 tot algemeenverbindendverklaring van bepa"
+   }
+  },
+  "polis-17": {
+   "windows": 541,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "polis-18": {
+   "windows": 713,
+   "found": 72,
+   "share": 0.101,
+   "by_subset": {
+    "officiele-bekendmakingen": 72,
+    "woogle": 1,
+    "rechtspraak": 3
+   },
+   "best_row": {
+    "found": 72,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 11 maart 2021 tot algemeenverbindendverklaring van bepa"
+   }
+  },
+  "polis-19": {
+   "windows": 244,
+   "found": 1,
+   "share": 0.0041,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBSGR:2000:AA8314 Rechtbank 's-Gravenhage , 05-10-2000 / AWB 00/04792 MAWKMA"
+   }
+  },
+  "polis-20": {
+   "windows": 515,
+   "found": 1,
+   "share": 0.0019,
+   "by_subset": {
+    "rechtspraak": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBGEL:2021:1103 Rechtbank Gelderland , 10-03-2021 / C/05/362165 / HZ ZA 19-136"
+   }
+  },
+  "polis-21": {
+   "windows": 632,
+   "found": 16,
+   "share": 0.0253,
+   "by_subset": {
+    "rechtspraak": 16
+   },
+   "best_row": {
+    "found": 9,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBNHO:2020:1324 Rechtbank Noord-Holland , 19-02-2020 / C/15/273593 / HA ZA 18-301"
+   }
+  },
+  "polis-22": {
+   "windows": 1050,
+   "found": 85,
+   "share": 0.081,
+   "by_subset": {
+    "officiele-bekendmakingen": 72,
+    "woogle": 1,
+    "rechtspraak": 18
+   },
+   "best_row": {
+    "found": 71,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 11 maart 2021 tot algemeenverbindendverklaring van bepa"
+   }
+  },
+  "polis-23": {
+   "windows": 677,
+   "found": 102,
+   "share": 0.1507,
+   "by_subset": {
+    "officiele-bekendmakingen": 89,
+    "woogle": 8,
+    "rechtspraak": 25
+   },
+   "best_row": {
+    "found": 80,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 11 maart 2021 tot algemeenverbindendverklaring van bepa"
+   }
+  },
+  "polis-24": {
+   "windows": 438,
+   "found": 2,
+   "share": 0.0046,
+   "by_subset": {
+    "officiele-bekendmakingen": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Vervanging van de Wet toezicht verzekeringsbedrijf door de Wet toezicht verzekeringsbedrijf 1993"
+   }
+  },
+  "polis-25": {
+   "windows": 503,
+   "found": 6,
+   "share": 0.0119,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 5
+   },
+   "best_row": {
+    "found": 4,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 14 januari 2019 tot algemeen verbindendverklaring van b"
+   }
+  },
+  "polis-26": {
+   "windows": 556,
+   "found": 4,
+   "share": 0.0072,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "rechtspraak": 3
+   },
+   "best_row": {
+    "found": 1,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBZWB:2017:8750 Rechtbank Zeeland-West-Brabant , 12-07-2017 / C/02/324893 / HA ZA 16-886"
+   }
+  },
+  "polis-27": {
+   "windows": 701,
+   "found": 88,
+   "share": 0.1255,
+   "by_subset": {
+    "officiele-bekendmakingen": 78,
+    "woogle": 1,
+    "rechtspraak": 16
+   },
+   "best_row": {
+    "found": 77,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Besluit van de Minister van Sociale Zaken en Werkgelegenheid van 11 maart 2021 tot algemeenverbindendverklaring van bepa"
+   }
+  },
+  "polis-28": {
+   "windows": 256,
+   "found": 3,
+   "share": 0.0117,
+   "by_subset": {
+    "rechtspraak": 3
+   },
+   "best_row": {
+    "found": 1,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBROT:2017:9013 Rechtbank Rotterdam , 17-11-2017 / C/10/536799 / KG ZA 17-1129"
+   }
+  },
+  "voorw-01": {
+   "windows": 697,
+   "found": 59,
+   "share": 0.0846,
+   "by_subset": {
+    "rechtspraak": 59
+   },
+   "best_row": {
+    "found": 59,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBAMS:2024:4263 Rechtbank Amsterdam , 04-07-2024 / 10646281 \\ CV EXPL  23-10871"
+   }
+  },
+  "voorw-02": {
+   "windows": 440,
+   "found": 3,
+   "share": 0.0068,
+   "by_subset": {
+    "officiele-bekendmakingen": 3,
+    "woogle": 3
+   },
+   "best_row": {
+    "found": 2,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1045.2j.2023.127.doc.1"
+   }
+  },
+  "voorw-03": {
+   "windows": 912,
+   "found": 4,
+   "share": 0.0044,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1,
+    "rechtspraak": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1034.2j.2015.44.doc.1"
+   }
+  },
+  "voorw-04": {
+   "windows": 396,
+   "found": 9,
+   "share": 0.0227,
+   "by_subset": {
+    "rechtspraak": 9
+   },
+   "best_row": {
+    "found": 6,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBAMS:2020:1970 Rechtbank Amsterdam , 19-03-2020 / 7951239  CV EXPL 19-16853"
+   }
+  },
+  "voorw-05": {
+   "windows": 1069,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "voorw-06": {
+   "windows": 365,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "voorw-07": {
+   "windows": 825,
+   "found": 48,
+   "share": 0.0582,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 2,
+    "woogle": 3,
+    "rechtspraak": 47
+   },
+   "best_row": {
+    "found": 19,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBROT:2023:11933 Rechtbank Rotterdam , 15-12-2023 / 10488622 / CV EXPL 23-12447"
+   }
+  },
+  "voorw-08": {
+   "windows": 469,
+   "found": 3,
+   "share": 0.0064,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1,
+    "rechtspraak": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.oorg10004.2i.2023.37.doc.426"
+   }
+  },
+  "voorw-09": {
+   "windows": 508,
+   "found": 8,
+   "share": 0.0157,
+   "by_subset": {
+    "dpc": 1,
+    "rechtspraak": 7
+   },
+   "best_row": {
+    "found": 5,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBROT:2023:1811 Rechtbank Rotterdam , 27-01-2023 / 10003087"
+   }
+  },
+  "voorw-10": {
+   "windows": 816,
+   "found": 365,
+   "share": 0.4473,
+   "by_subset": {
+    "officiele-bekendmakingen": 164,
+    "woogle": 332,
+    "rechtspraak": 292
+   },
+   "best_row": {
+    "found": 136,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Algemene huurvoorwaarden binnensportaccommodaties gemeente Kampen"
+   }
+  },
+  "voorw-11": {
+   "windows": 621,
+   "found": 1,
+   "share": 0.0016,
+   "by_subset": {
+    "wikiwijs": 1,
+    "officiele-bekendmakingen": 1
+   },
+   "best_row": {
+    "found": 1,
+    "row": "wikiwijs: 01JX7CEXWH0G77WXSQQTR6KBVH_gptnl | Digitaal brevet 'Medewerker'"
+   }
+  },
+  "voorw-12": {
+   "windows": 581,
+   "found": 141,
+   "share": 0.2427,
+   "by_subset": {
+    "officiele-bekendmakingen": 5,
+    "woogle": 135,
+    "rechtspraak": 20
+   },
+   "best_row": {
+    "found": 52,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.gm0518.2i.2021.22.bijlage.6"
+   }
+  },
+  "voorw-13": {
+   "windows": 677,
+   "found": 38,
+   "share": 0.0561,
+   "by_subset": {
+    "common-crawl": 1,
+    "officiele-bekendmakingen": 4,
+    "woogle": 10,
+    "rechtspraak": 29
+   },
+   "best_row": {
+    "found": 10,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:GHAMS:2017:200 Gerechtshof Amsterdam , 24-01-2017 / 200.188.850/01"
+   }
+  },
+  "voorw-14": {
+   "windows": 529,
+   "found": 2,
+   "share": 0.0038,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 1,
+    "rechtspraak": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBROT:2023:3022 Rechtbank Rotterdam , 05-04-2023 / C/10/642868 / HA ZA 22-638"
+   }
+  },
+  "voorw-15": {
+   "windows": 332,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "voorw-16": {
+   "windows": 281,
+   "found": 16,
+   "share": 0.0569,
+   "by_subset": {
+    "officiele-bekendmakingen": 9,
+    "woogle": 5,
+    "rechtspraak": 12
+   },
+   "best_row": {
+    "found": 7,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:GHDHA:2020:1181 Gerechtshof Den Haag , 16-06-2020 / 200.260.656/01"
+   }
+  },
+  "voorw-17": {
+   "windows": 431,
+   "found": 4,
+   "share": 0.0093,
+   "by_subset": {
+    "woogle": 1,
+    "rechtspraak": 4
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.mnre1058.2i.2021.62.misc.2"
+   }
+  },
+  "voorw-18": {
+   "windows": 821,
+   "found": 106,
+   "share": 0.1291,
+   "by_subset": {
+    "dpc": 1,
+    "officiele-bekendmakingen": 39,
+    "woogle": 18,
+    "rechtspraak": 63
+   },
+   "best_row": {
+    "found": 39,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Wet van 6 december 2017 tot wijziging van Boek 7 van het Burgerlijk Wetboek, de Wet handhaving consumentenbescherming en"
+   }
+  },
+  "voorw-19": {
+   "windows": 336,
+   "found": 15,
+   "share": 0.0446,
+   "by_subset": {
+    "officiele-bekendmakingen": 1,
+    "woogle": 2,
+    "rechtspraak": 13
+   },
+   "best_row": {
+    "found": 9,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBZWB:2023:6225 Rechtbank Zeeland-West-Brabant , 23-08-2023 / 10100840 CV EXPL 22-2350 (E)"
+   }
+  },
+  "voorw-20": {
+   "windows": 285,
+   "found": 3,
+   "share": 0.0105,
+   "by_subset": {
+    "woogle": 1,
+    "rechtspraak": 2
+   },
+   "best_row": {
+    "found": 1,
+    "row": "woogle: 01JPWCYGR3787GZ956P4M6RPER_gptnl | nl.gm0344.2k.2022.6892.doc.4"
+   }
+  },
+  "voorw-21": {
+   "windows": 623,
+   "found": 7,
+   "share": 0.0112,
+   "by_subset": {
+    "woogle": 1,
+    "rechtspraak": 7
+   },
+   "best_row": {
+    "found": 6,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBLIM:2021:1816 Rechtbank Limburg , 12-02-2021 / C/03/286124 / KG ZA 20-503"
+   }
+  },
+  "voorw-22": {
+   "windows": 392,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "voorw-23": {
+   "windows": 286,
+   "found": 5,
+   "share": 0.0175,
+   "by_subset": {
+    "rechtspraak": 5
+   },
+   "best_row": {
+    "found": 5,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:GHDHA:2013:3176 Gerechtshof Den Haag , 30-07-2013 / BK-12/00722"
+   }
+  },
+  "voorw-24": {
+   "windows": 298,
+   "found": 0,
+   "share": 0.0,
+   "by_subset": {},
+   "best_row": null
+  },
+  "voorw-25": {
+   "windows": 392,
+   "found": 26,
+   "share": 0.0663,
+   "by_subset": {
+    "common-crawl": 1,
+    "officiele-bekendmakingen": 11,
+    "woogle": 3,
+    "rechtspraak": 14
+   },
+   "best_row": {
+    "found": 8,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBNHO:2024:6603 Rechtbank Noord-Holland , 26-06-2024 / 10774526 \\ CV EXPL  23-4740"
+   }
+  },
+  "voorw-26": {
+   "windows": 327,
+   "found": 2,
+   "share": 0.0061,
+   "by_subset": {
+    "rechtspraak": 2
+   },
+   "best_row": {
+    "found": 2,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBOBR:2022:5400 Rechtbank Oost-Brabant , 08-12-2022 / 10136220 \\ CV EXPL  22-4439"
+   }
+  },
+  "voorw-27": {
+   "windows": 748,
+   "found": 11,
+   "share": 0.0147,
+   "by_subset": {
+    "officiele-bekendmakingen": 9,
+    "woogle": 10,
+    "rechtspraak": 6
+   },
+   "best_row": {
+    "found": 8,
+    "row": "officiele-bekendmakingen: 01JV9X0ANFM2MTFYTA01KS8MBC_gptnl | Standplaatsenbeleid 2018"
+   }
+  },
+  "voorw-28": {
+   "windows": 607,
+   "found": 17,
+   "share": 0.028,
+   "by_subset": {
+    "rechtspraak": 17
+   },
+   "best_row": {
+    "found": 8,
+    "row": "rechtspraak: 01JVTC53JA6SVW0Z6SFNWQW5AJ_gptnl | ECLI:NL:RBZWB:2022:2894 Rechtbank Zeeland-West-Brabant , 25-05-2022 / 9279541 CV EXPL 21-1786"
+   }
+  }
+ }
+}

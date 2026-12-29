@@ -1,0 +1,25 @@
+{
+  "key": "gptnl-e5-small@43",
+  "base": "gptnl-e5-small",
+  "seed": "43",
+  "kind": "dense",
+  "path": "models/GPT-NL__GPT-NL-fine-tuned-multilingual-e5-small-beta-release/seed-43",
+  "parameters": 117653760,
+  "dimension": 384,
+  "device": "mps",
+  "max_tokens": 512,
+  "max_tokens_model": 512,
+  "prompts": {
+    "query": "query: ",
+    "document": "passage: "
+  },
+  "prompts_source": "model configuration",
+  "truncated_passages": 0.0003,
+  "corpus_hash": "31172c9a2295",
+  "query_hashes": {
+    "rewritten": "932a41249ff4",
+    "rewritten_2": "086e91fbe3ea",
+    "rewritten_3": "9cf2fdf2f661"
+  },
+  "seconds": 2.3
+}

@@ -1,0 +1,24 @@
+{
+  "key": "robbert-2026-retrieval",
+  "base": "robbert-2026-retrieval",
+  "seed": "",
+  "kind": "dense",
+  "path": "models/pdelobelle__robbert-2026-retrieval",
+  "parameters": 236624640,
+  "dimension": 768,
+  "device": "mps",
+  "max_tokens": 512,
+  "max_tokens_model": 512,
+  "prompts": {
+    "query": "query: ",
+    "document": "document: "
+  },
+  "prompts_source": "model configuration",
+  "truncated_passages": 0.0034,
+  "corpus_hash": "3f8dfc2a8440",
+  "query_hashes": {
+    "bedrijf_en": "ba1026a340cc",
+    "bedrijf_nl": "afebda906ab2"
+  },
+  "seconds": 138.8
+}

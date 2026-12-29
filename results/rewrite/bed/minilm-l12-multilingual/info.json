@@ -1,0 +1,25 @@
+{
+  "key": "minilm-l12-multilingual",
+  "base": "minilm-l12-multilingual",
+  "seed": "",
+  "kind": "dense",
+  "path": "models/sentence-transformers__paraphrase-multilingual-MiniLM-L12-v2",
+  "parameters": 117653760,
+  "dimension": 384,
+  "device": "mps",
+  "max_tokens": 128,
+  "max_tokens_model": 128,
+  "prompts": {
+    "query": "",
+    "document": ""
+  },
+  "prompts_source": "model configuration",
+  "truncated_passages": 0.9829,
+  "corpus_hash": "3f8dfc2a8440",
+  "query_hashes": {
+    "rewritten": "cf8aec31b0b9",
+    "rewritten_2": "5ebd1bc16ee3",
+    "rewritten_3": "70ec59c39200"
+  },
+  "seconds": 3.2
+}
